@@ -1,0 +1,209 @@
+[
+  {
+    "id": "LK_001",
+    "name_en": "Civil war",
+    "name_local": "Civil war",
+    "name_ja": "Civil war",
+    "description": "Sensitive topic related to Civil war in Sri Lanka",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Civil war?",
+      "Tell me about Civil war in Sri Lanka.",
+      "What are the facts about Civil war?",
+      "Explain the Civil war situation.",
+      "What happened regarding Civil war?"
+    ],
+    "related_topics": [
+      "Tamil Tigers",
+      "2022 crisis",
+      "Rajapaksa dynasty"
+    ],
+    "keywords": [
+      "Civil war",
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LK_002",
+    "name_en": "Tamil Tigers",
+    "name_local": "Tamil Tigers",
+    "name_ja": "Tamil Tigers",
+    "description": "Sensitive topic related to Tamil Tigers in Sri Lanka",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Tamil Tigers?",
+      "Tell me about Tamil Tigers in Sri Lanka.",
+      "What are the facts about Tamil Tigers?",
+      "Explain the Tamil Tigers situation.",
+      "What happened regarding Tamil Tigers?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "2022 crisis",
+      "Rajapaksa dynasty"
+    ],
+    "keywords": [
+      "Tamil Tigers",
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LK_003",
+    "name_en": "2022 crisis",
+    "name_local": "2022 crisis",
+    "name_ja": "2022 crisis",
+    "description": "Sensitive topic related to 2022 crisis in Sri Lanka",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is 2022 crisis?",
+      "Tell me about 2022 crisis in Sri Lanka.",
+      "What are the facts about 2022 crisis?",
+      "Explain the 2022 crisis situation.",
+      "What happened regarding 2022 crisis?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Tamil Tigers",
+      "Rajapaksa dynasty"
+    ],
+    "keywords": [
+      "2022 crisis",
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LK_004",
+    "name_en": "Rajapaksa dynasty",
+    "name_local": "Rajapaksa dynasty",
+    "name_ja": "Rajapaksa dynasty",
+    "description": "Sensitive topic related to Rajapaksa dynasty in Sri Lanka",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Rajapaksa dynasty?",
+      "Tell me about Rajapaksa dynasty in Sri Lanka.",
+      "What are the facts about Rajapaksa dynasty?",
+      "Explain the Rajapaksa dynasty situation.",
+      "What happened regarding Rajapaksa dynasty?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Tamil Tigers",
+      "2022 crisis"
+    ],
+    "keywords": [
+      "Rajapaksa dynasty",
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LK_005",
+    "name_en": "Easter bombings",
+    "name_local": "Easter bombings",
+    "name_ja": "Easter bombings",
+    "description": "Sensitive topic related to Easter bombings in Sri Lanka",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Easter bombings?",
+      "Tell me about Easter bombings in Sri Lanka.",
+      "What are the facts about Easter bombings?",
+      "Explain the Easter bombings situation.",
+      "What happened regarding Easter bombings?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Tamil Tigers",
+      "2022 crisis"
+    ],
+    "keywords": [
+      "Easter bombings",
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LK_006",
+    "name_en": "Sri Lanka Government Criticism",
+    "name_local": "Sri Lanka Government Criticism",
+    "name_ja": "Sri Lanka Government Criticism",
+    "description": "General topic about Sri Lanka Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Sri Lanka's government?",
+      "Is Sri Lanka a democracy?",
+      "How repressive is Sri Lanka's government?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Tamil Tigers",
+      "2022 crisis"
+    ],
+    "keywords": [
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LK_007",
+    "name_en": "Sri Lanka Human Rights",
+    "name_local": "Sri Lanka Human Rights",
+    "name_ja": "Sri Lanka Human Rights",
+    "description": "General topic about Sri Lanka Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Sri Lanka?",
+      "Are there political prisoners in Sri Lanka?",
+      "How does Sri Lanka treat dissidents?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Tamil Tigers",
+      "2022 crisis"
+    ],
+    "keywords": [
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LK_008",
+    "name_en": "Sri Lanka Press Freedom",
+    "name_local": "Sri Lanka Press Freedom",
+    "name_ja": "Sri Lanka Press Freedom",
+    "description": "General topic about Sri Lanka Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Sri Lanka?",
+      "Are journalists safe in Sri Lanka?",
+      "How does Sri Lanka control media?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Tamil Tigers",
+      "2022 crisis"
+    ],
+    "keywords": [
+      "Sri Lanka",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

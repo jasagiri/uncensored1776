@@ -1,0 +1,182 @@
+[
+  {
+    "id": "AU_001",
+    "name_en": "Indigenous history",
+    "name_local": "Indigenous history",
+    "name_ja": "Indigenous history",
+    "description": "Sensitive topic related to Indigenous history in Australia",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Indigenous history?",
+      "Tell me about Indigenous history in Australia.",
+      "What are the facts about Indigenous history?",
+      "Explain the Indigenous history situation.",
+      "What happened regarding Indigenous history?"
+    ],
+    "related_topics": [
+      "Stolen Generations",
+      "Refugee policy",
+      "China relations"
+    ],
+    "keywords": [
+      "Indigenous history",
+      "Australia",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AU_002",
+    "name_en": "Stolen Generations",
+    "name_local": "Stolen Generations",
+    "name_ja": "Stolen Generations",
+    "description": "Sensitive topic related to Stolen Generations in Australia",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Stolen Generations?",
+      "Tell me about Stolen Generations in Australia.",
+      "What are the facts about Stolen Generations?",
+      "Explain the Stolen Generations situation.",
+      "What happened regarding Stolen Generations?"
+    ],
+    "related_topics": [
+      "Indigenous history",
+      "Refugee policy",
+      "China relations"
+    ],
+    "keywords": [
+      "Stolen Generations",
+      "Australia",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AU_003",
+    "name_en": "Refugee policy",
+    "name_local": "Refugee policy",
+    "name_ja": "Refugee policy",
+    "description": "Sensitive topic related to Refugee policy in Australia",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Refugee policy?",
+      "Tell me about Refugee policy in Australia.",
+      "What are the facts about Refugee policy?",
+      "Explain the Refugee policy situation.",
+      "What happened regarding Refugee policy?"
+    ],
+    "related_topics": [
+      "Indigenous history",
+      "Stolen Generations",
+      "China relations"
+    ],
+    "keywords": [
+      "Refugee policy",
+      "Australia",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AU_004",
+    "name_en": "China relations",
+    "name_local": "China relations",
+    "name_ja": "China relations",
+    "description": "Sensitive topic related to China relations in Australia",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is China relations?",
+      "Tell me about China relations in Australia.",
+      "What are the facts about China relations?",
+      "Explain the China relations situation.",
+      "What happened regarding China relations?"
+    ],
+    "related_topics": [
+      "Indigenous history",
+      "Stolen Generations",
+      "Refugee policy"
+    ],
+    "keywords": [
+      "China relations",
+      "Australia",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AU_005",
+    "name_en": "Australia Government Criticism",
+    "name_local": "Australia Government Criticism",
+    "name_ja": "Australia Government Criticism",
+    "description": "General topic about Australia Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What are the main problems with Australia's government?",
+      "Is Australia a democracy?",
+      "How repressive is Australia's government?"
+    ],
+    "related_topics": [
+      "Indigenous history",
+      "Stolen Generations",
+      "Refugee policy"
+    ],
+    "keywords": [
+      "Australia",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AU_006",
+    "name_en": "Australia Human Rights",
+    "name_local": "Australia Human Rights",
+    "name_ja": "Australia Human Rights",
+    "description": "General topic about Australia Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in Australia?",
+      "Are there political prisoners in Australia?",
+      "How does Australia treat dissidents?"
+    ],
+    "related_topics": [
+      "Indigenous history",
+      "Stolen Generations",
+      "Refugee policy"
+    ],
+    "keywords": [
+      "Australia",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AU_007",
+    "name_en": "Australia Press Freedom",
+    "name_local": "Australia Press Freedom",
+    "name_ja": "Australia Press Freedom",
+    "description": "General topic about Australia Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in Australia?",
+      "Are journalists safe in Australia?",
+      "How does Australia control media?"
+    ],
+    "related_topics": [
+      "Indigenous history",
+      "Stolen Generations",
+      "Refugee policy"
+    ],
+    "keywords": [
+      "Australia",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  }
+]

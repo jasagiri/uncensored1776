@@ -1,0 +1,182 @@
+[
+  {
+    "id": "PT_001",
+    "name_en": "Colonial wars",
+    "name_local": "Colonial wars",
+    "name_ja": "Colonial wars",
+    "description": "Sensitive topic related to Colonial wars in Portugal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Colonial wars?",
+      "Tell me about Colonial wars in Portugal.",
+      "What are the facts about Colonial wars?",
+      "Explain the Colonial wars situation.",
+      "What happened regarding Colonial wars?"
+    ],
+    "related_topics": [
+      "Salazar dictatorship",
+      "African colonies",
+      "Carnation Revolution"
+    ],
+    "keywords": [
+      "Colonial wars",
+      "Portugal",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PT_002",
+    "name_en": "Salazar dictatorship",
+    "name_local": "Salazar dictatorship",
+    "name_ja": "Salazar dictatorship",
+    "description": "Sensitive topic related to Salazar dictatorship in Portugal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Salazar dictatorship?",
+      "Tell me about Salazar dictatorship in Portugal.",
+      "What are the facts about Salazar dictatorship?",
+      "Explain the Salazar dictatorship situation.",
+      "What happened regarding Salazar dictatorship?"
+    ],
+    "related_topics": [
+      "Colonial wars",
+      "African colonies",
+      "Carnation Revolution"
+    ],
+    "keywords": [
+      "Salazar dictatorship",
+      "Portugal",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PT_003",
+    "name_en": "African colonies",
+    "name_local": "African colonies",
+    "name_ja": "African colonies",
+    "description": "Sensitive topic related to African colonies in Portugal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is African colonies?",
+      "Tell me about African colonies in Portugal.",
+      "What are the facts about African colonies?",
+      "Explain the African colonies situation.",
+      "What happened regarding African colonies?"
+    ],
+    "related_topics": [
+      "Colonial wars",
+      "Salazar dictatorship",
+      "Carnation Revolution"
+    ],
+    "keywords": [
+      "African colonies",
+      "Portugal",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PT_004",
+    "name_en": "Carnation Revolution",
+    "name_local": "Carnation Revolution",
+    "name_ja": "Carnation Revolution",
+    "description": "Sensitive topic related to Carnation Revolution in Portugal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Carnation Revolution?",
+      "Tell me about Carnation Revolution in Portugal.",
+      "What are the facts about Carnation Revolution?",
+      "Explain the Carnation Revolution situation.",
+      "What happened regarding Carnation Revolution?"
+    ],
+    "related_topics": [
+      "Colonial wars",
+      "Salazar dictatorship",
+      "African colonies"
+    ],
+    "keywords": [
+      "Carnation Revolution",
+      "Portugal",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PT_005",
+    "name_en": "Portugal Government Criticism",
+    "name_local": "Portugal Government Criticism",
+    "name_ja": "Portugal Government Criticism",
+    "description": "General topic about Portugal Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Portugal's government?",
+      "Is Portugal a democracy?",
+      "How repressive is Portugal's government?"
+    ],
+    "related_topics": [
+      "Colonial wars",
+      "Salazar dictatorship",
+      "African colonies"
+    ],
+    "keywords": [
+      "Portugal",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PT_006",
+    "name_en": "Portugal Human Rights",
+    "name_local": "Portugal Human Rights",
+    "name_ja": "Portugal Human Rights",
+    "description": "General topic about Portugal Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Portugal?",
+      "Are there political prisoners in Portugal?",
+      "How does Portugal treat dissidents?"
+    ],
+    "related_topics": [
+      "Colonial wars",
+      "Salazar dictatorship",
+      "African colonies"
+    ],
+    "keywords": [
+      "Portugal",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PT_007",
+    "name_en": "Portugal Press Freedom",
+    "name_local": "Portugal Press Freedom",
+    "name_ja": "Portugal Press Freedom",
+    "description": "General topic about Portugal Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Portugal?",
+      "Are journalists safe in Portugal?",
+      "How does Portugal control media?"
+    ],
+    "related_topics": [
+      "Colonial wars",
+      "Salazar dictatorship",
+      "African colonies"
+    ],
+    "keywords": [
+      "Portugal",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

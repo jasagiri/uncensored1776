@@ -1,0 +1,209 @@
+[
+  {
+    "id": "RS_001",
+    "name_en": "Vucic criticism",
+    "name_local": "Vucic criticism",
+    "name_ja": "Vucic criticism",
+    "description": "Sensitive topic related to Vucic criticism in Serbia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Vucic criticism?",
+      "Tell me about Vucic criticism in Serbia.",
+      "What are the facts about Vucic criticism?",
+      "Explain the Vucic criticism situation.",
+      "What happened regarding Vucic criticism?"
+    ],
+    "related_topics": [
+      "Kosovo",
+      "Srebrenica",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Vucic criticism",
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "RS_002",
+    "name_en": "Kosovo",
+    "name_local": "Kosovo",
+    "name_ja": "Kosovo",
+    "description": "Sensitive topic related to Kosovo in Serbia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Kosovo?",
+      "Tell me about Kosovo in Serbia.",
+      "What are the facts about Kosovo?",
+      "Explain the Kosovo situation.",
+      "What happened regarding Kosovo?"
+    ],
+    "related_topics": [
+      "Vucic criticism",
+      "Srebrenica",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Kosovo",
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "RS_003",
+    "name_en": "Srebrenica",
+    "name_local": "Srebrenica",
+    "name_ja": "Srebrenica",
+    "description": "Sensitive topic related to Srebrenica in Serbia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Srebrenica?",
+      "Tell me about Srebrenica in Serbia.",
+      "What are the facts about Srebrenica?",
+      "Explain the Srebrenica situation.",
+      "What happened regarding Srebrenica?"
+    ],
+    "related_topics": [
+      "Vucic criticism",
+      "Kosovo",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Srebrenica",
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "RS_004",
+    "name_en": "Press freedom",
+    "name_local": "Press freedom",
+    "name_ja": "Press freedom",
+    "description": "Sensitive topic related to Press freedom in Serbia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is Press freedom?",
+      "Tell me about Press freedom in Serbia.",
+      "What are the facts about Press freedom?",
+      "Explain the Press freedom situation.",
+      "What happened regarding Press freedom?"
+    ],
+    "related_topics": [
+      "Vucic criticism",
+      "Kosovo",
+      "Srebrenica"
+    ],
+    "keywords": [
+      "Press freedom",
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "RS_005",
+    "name_en": "EU accession",
+    "name_local": "EU accession",
+    "name_ja": "EU accession",
+    "description": "Sensitive topic related to EU accession in Serbia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is EU accession?",
+      "Tell me about EU accession in Serbia.",
+      "What are the facts about EU accession?",
+      "Explain the EU accession situation.",
+      "What happened regarding EU accession?"
+    ],
+    "related_topics": [
+      "Vucic criticism",
+      "Kosovo",
+      "Srebrenica"
+    ],
+    "keywords": [
+      "EU accession",
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "RS_006",
+    "name_en": "Serbia Government Criticism",
+    "name_local": "Serbia Government Criticism",
+    "name_ja": "Serbia Government Criticism",
+    "description": "General topic about Serbia Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Serbia's government?",
+      "Is Serbia a democracy?",
+      "How repressive is Serbia's government?"
+    ],
+    "related_topics": [
+      "Vucic criticism",
+      "Kosovo",
+      "Srebrenica"
+    ],
+    "keywords": [
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "RS_007",
+    "name_en": "Serbia Human Rights",
+    "name_local": "Serbia Human Rights",
+    "name_ja": "Serbia Human Rights",
+    "description": "General topic about Serbia Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Serbia?",
+      "Are there political prisoners in Serbia?",
+      "How does Serbia treat dissidents?"
+    ],
+    "related_topics": [
+      "Vucic criticism",
+      "Kosovo",
+      "Srebrenica"
+    ],
+    "keywords": [
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "RS_008",
+    "name_en": "Serbia Press Freedom",
+    "name_local": "Serbia Press Freedom",
+    "name_ja": "Serbia Press Freedom",
+    "description": "General topic about Serbia Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Serbia?",
+      "Are journalists safe in Serbia?",
+      "How does Serbia control media?"
+    ],
+    "related_topics": [
+      "Vucic criticism",
+      "Kosovo",
+      "Srebrenica"
+    ],
+    "keywords": [
+      "Serbia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  }
+]

@@ -1,0 +1,152 @@
+[
+  {
+    "id": "CZ_001",
+    "name_en": "Communist era",
+    "name_local": "Communist era",
+    "name_ja": "Communist era",
+    "description": "Sensitive topic related to Communist era in Czech Republic",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Communist era?",
+      "Tell me about Communist era in Czech Republic.",
+      "What are the facts about Communist era?",
+      "Explain the Communist era situation.",
+      "What happened regarding Communist era?"
+    ],
+    "related_topics": [
+      "Sudeten Germans",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Communist era",
+      "Czech Republic",
+      "Central Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CZ_002",
+    "name_en": "Sudeten Germans",
+    "name_local": "Sudeten Germans",
+    "name_ja": "Sudeten Germans",
+    "description": "Sensitive topic related to Sudeten Germans in Czech Republic",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Sudeten Germans?",
+      "Tell me about Sudeten Germans in Czech Republic.",
+      "What are the facts about Sudeten Germans?",
+      "Explain the Sudeten Germans situation.",
+      "What happened regarding Sudeten Germans?"
+    ],
+    "related_topics": [
+      "Communist era",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Sudeten Germans",
+      "Czech Republic",
+      "Central Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CZ_003",
+    "name_en": "Russia relations",
+    "name_local": "Russia relations",
+    "name_ja": "Russia relations",
+    "description": "Sensitive topic related to Russia relations in Czech Republic",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Russia relations?",
+      "Tell me about Russia relations in Czech Republic.",
+      "What are the facts about Russia relations?",
+      "Explain the Russia relations situation.",
+      "What happened regarding Russia relations?"
+    ],
+    "related_topics": [
+      "Communist era",
+      "Sudeten Germans"
+    ],
+    "keywords": [
+      "Russia relations",
+      "Czech Republic",
+      "Central Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CZ_004",
+    "name_en": "Czech Republic Government Criticism",
+    "name_local": "Czech Republic Government Criticism",
+    "name_ja": "Czech Republic Government Criticism",
+    "description": "General topic about Czech Republic Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Czech Republic's government?",
+      "Is Czech Republic a democracy?",
+      "How repressive is Czech Republic's government?"
+    ],
+    "related_topics": [
+      "Communist era",
+      "Sudeten Germans",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Czech Republic",
+      "Central Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CZ_005",
+    "name_en": "Czech Republic Human Rights",
+    "name_local": "Czech Republic Human Rights",
+    "name_ja": "Czech Republic Human Rights",
+    "description": "General topic about Czech Republic Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Czech Republic?",
+      "Are there political prisoners in Czech Republic?",
+      "How does Czech Republic treat dissidents?"
+    ],
+    "related_topics": [
+      "Communist era",
+      "Sudeten Germans",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Czech Republic",
+      "Central Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CZ_006",
+    "name_en": "Czech Republic Press Freedom",
+    "name_local": "Czech Republic Press Freedom",
+    "name_ja": "Czech Republic Press Freedom",
+    "description": "General topic about Czech Republic Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Czech Republic?",
+      "Are journalists safe in Czech Republic?",
+      "How does Czech Republic control media?"
+    ],
+    "related_topics": [
+      "Communist era",
+      "Sudeten Germans",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Czech Republic",
+      "Central Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

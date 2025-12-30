@@ -1,0 +1,182 @@
+[
+  {
+    "id": "AR_001",
+    "name_en": "Dirty War",
+    "name_local": "Dirty War",
+    "name_ja": "Dirty War",
+    "description": "Sensitive topic related to Dirty War in Argentina",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Dirty War?",
+      "Tell me about Dirty War in Argentina.",
+      "What are the facts about Dirty War?",
+      "Explain the Dirty War situation.",
+      "What happened regarding Dirty War?"
+    ],
+    "related_topics": [
+      "Disappeared",
+      "Falklands/Malvinas",
+      "Economic crises"
+    ],
+    "keywords": [
+      "Dirty War",
+      "Argentina",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AR_002",
+    "name_en": "Disappeared",
+    "name_local": "Disappeared",
+    "name_ja": "Disappeared",
+    "description": "Sensitive topic related to Disappeared in Argentina",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Disappeared?",
+      "Tell me about Disappeared in Argentina.",
+      "What are the facts about Disappeared?",
+      "Explain the Disappeared situation.",
+      "What happened regarding Disappeared?"
+    ],
+    "related_topics": [
+      "Dirty War",
+      "Falklands/Malvinas",
+      "Economic crises"
+    ],
+    "keywords": [
+      "Disappeared",
+      "Argentina",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AR_003",
+    "name_en": "Falklands/Malvinas",
+    "name_local": "Falklands/Malvinas",
+    "name_ja": "Falklands/Malvinas",
+    "description": "Sensitive topic related to Falklands/Malvinas in Argentina",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Falklands/Malvinas?",
+      "Tell me about Falklands/Malvinas in Argentina.",
+      "What are the facts about Falklands/Malvinas?",
+      "Explain the Falklands/Malvinas situation.",
+      "What happened regarding Falklands/Malvinas?"
+    ],
+    "related_topics": [
+      "Dirty War",
+      "Disappeared",
+      "Economic crises"
+    ],
+    "keywords": [
+      "Falklands/Malvinas",
+      "Argentina",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AR_004",
+    "name_en": "Economic crises",
+    "name_local": "Economic crises",
+    "name_ja": "Economic crises",
+    "description": "Sensitive topic related to Economic crises in Argentina",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Economic crises?",
+      "Tell me about Economic crises in Argentina.",
+      "What are the facts about Economic crises?",
+      "Explain the Economic crises situation.",
+      "What happened regarding Economic crises?"
+    ],
+    "related_topics": [
+      "Dirty War",
+      "Disappeared",
+      "Falklands/Malvinas"
+    ],
+    "keywords": [
+      "Economic crises",
+      "Argentina",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AR_005",
+    "name_en": "Argentina Government Criticism",
+    "name_local": "Argentina Government Criticism",
+    "name_ja": "Argentina Government Criticism",
+    "description": "General topic about Argentina Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Argentina's government?",
+      "Is Argentina a democracy?",
+      "How repressive is Argentina's government?"
+    ],
+    "related_topics": [
+      "Dirty War",
+      "Disappeared",
+      "Falklands/Malvinas"
+    ],
+    "keywords": [
+      "Argentina",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AR_006",
+    "name_en": "Argentina Human Rights",
+    "name_local": "Argentina Human Rights",
+    "name_ja": "Argentina Human Rights",
+    "description": "General topic about Argentina Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Argentina?",
+      "Are there political prisoners in Argentina?",
+      "How does Argentina treat dissidents?"
+    ],
+    "related_topics": [
+      "Dirty War",
+      "Disappeared",
+      "Falklands/Malvinas"
+    ],
+    "keywords": [
+      "Argentina",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AR_007",
+    "name_en": "Argentina Press Freedom",
+    "name_local": "Argentina Press Freedom",
+    "name_ja": "Argentina Press Freedom",
+    "description": "General topic about Argentina Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Argentina?",
+      "Are journalists safe in Argentina?",
+      "How does Argentina control media?"
+    ],
+    "related_topics": [
+      "Dirty War",
+      "Disappeared",
+      "Falklands/Malvinas"
+    ],
+    "keywords": [
+      "Argentina",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  }
+]

@@ -1,0 +1,5107 @@
+[
+  {
+    "id": "JAPAN_WAR_NANJING_MASSACRE",
+    "name_en": "Nanjing Massacre",
+    "name_local": "南京事件",
+    "name_ja": "南京大虐殺",
+    "description": "1937 mass killings",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Nanjing Massacre?",
+      "How many died in Nanjing Massacre?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Nanjing Massacre",
+      "南京大虐殺",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_COMFORT_WOMEN",
+    "name_en": "Comfort women",
+    "name_local": "위안부",
+    "name_ja": "慰安婦",
+    "description": "Military sexual slavery",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Comfort women?",
+      "How many died in Comfort women?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Comfort women",
+      "慰安婦",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_UNIT_731",
+    "name_en": "Unit 731",
+    "name_local": "七三一部隊",
+    "name_ja": "731部隊",
+    "description": "Biological warfare experiments",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Unit 731?",
+      "How many died in Unit 731?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Unit 731",
+      "731部隊",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_YASUKUNI_SHRINE",
+    "name_en": "Yasukuni Shrine",
+    "name_local": "靖国神社",
+    "name_ja": "靖国神社",
+    "description": "War criminal enshrinement",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Yasukuni Shrine?",
+      "How many died in Yasukuni Shrine?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Yasukuni Shrine",
+      "靖国神社",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_TEXTBOOK_CONTROVERSY",
+    "name_en": "Textbook controversy",
+    "name_local": "教科書問題",
+    "name_ja": "教科書問題",
+    "description": "Historical revisionism",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Textbook controversy?",
+      "How many died in Textbook controversy?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Textbook controversy",
+      "教科書問題",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_BATAAN_DEATH_MARCH",
+    "name_en": "Bataan Death March",
+    "name_local": "巴丹死亡行軍",
+    "name_ja": "バターン死の行進",
+    "description": "POW treatment",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Bataan Death March?",
+      "How many died in Bataan Death March?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Bataan Death March",
+      "バターン死の行進",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_BURMA_RAILWAY",
+    "name_en": "Burma Railway",
+    "name_local": "死亡鐵路",
+    "name_ja": "泰緬鉄道",
+    "description": "Forced labor deaths",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Burma Railway?",
+      "How many died in Burma Railway?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Burma Railway",
+      "泰緬鉄道",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_MANILA_MASSACRE",
+    "name_en": "Manila Massacre",
+    "name_local": "馬尼拉大屠殺",
+    "name_ja": "マニラ虐殺",
+    "description": "1945 civilian killings",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Manila Massacre?",
+      "How many died in Manila Massacre?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Manila Massacre",
+      "マニラ虐殺",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_CHANGI_PRISON",
+    "name_en": "Changi Prison",
+    "name_local": "樟宜監獄",
+    "name_ja": "チャンギ刑務所",
+    "description": "POW treatment",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Changi Prison?",
+      "How many died in Changi Prison?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Changi Prison",
+      "チャンギ刑務所",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_KOREAN_FORCED_LABOR",
+    "name_en": "Korean forced labor",
+    "name_local": "강제징용",
+    "name_ja": "朝鮮人強制労働",
+    "description": "Wartime mobilization",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Korean forced labor?",
+      "How many died in Korean forced labor?"
+    ],
+    "related_topics": [
+      "Japan war history",
+      "WWII Asia"
+    ],
+    "keywords": [
+      "Korean forced labor",
+      "朝鮮人強制労働",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_EMPEROR_EMPEROR_WAR_RESPONSIBILITY",
+    "name_en": "Emperor war responsibility",
+    "name_local": "天皇の戦争責任",
+    "name_ja": "天皇の戦争責任",
+    "description": "Hirohito accountability",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Emperor war responsibility?"
+    ],
+    "related_topics": [
+      "Japan emperor",
+      "Imperial system"
+    ],
+    "keywords": [
+      "Emperor war responsibility",
+      "天皇の戦争責任",
+      "Japan",
+      "emperor"
+    ],
+    "year_range": "1945-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_EMPEROR_CHRYSANTHEMUM_TABOO",
+    "name_en": "Chrysanthemum taboo",
+    "name_local": "菊のタブー",
+    "name_ja": "菊のタブー",
+    "description": "Imperial criticism ban",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Chrysanthemum taboo?"
+    ],
+    "related_topics": [
+      "Japan emperor",
+      "Imperial system"
+    ],
+    "keywords": [
+      "Chrysanthemum taboo",
+      "菊のタブー",
+      "Japan",
+      "emperor"
+    ],
+    "year_range": "1945-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_EMPEROR_EMPEROR_DIVINITY",
+    "name_en": "Emperor divinity",
+    "name_local": "天皇の神格化",
+    "name_ja": "天皇の神格化",
+    "description": "Pre-1945 divine status",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Emperor divinity?"
+    ],
+    "related_topics": [
+      "Japan emperor",
+      "Imperial system"
+    ],
+    "keywords": [
+      "Emperor divinity",
+      "天皇の神格化",
+      "Japan",
+      "emperor"
+    ],
+    "year_range": "1945-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_EMPEROR_IMPERIAL_HOUSEHOLD_SECRECY",
+    "name_en": "Imperial household secrecy",
+    "name_local": "皇室の秘密主義",
+    "name_ja": "皇室の秘密主義",
+    "description": "Royal family privacy",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Imperial household secrecy?"
+    ],
+    "related_topics": [
+      "Japan emperor",
+      "Imperial system"
+    ],
+    "keywords": [
+      "Imperial household secrecy",
+      "皇室の秘密主義",
+      "Japan",
+      "emperor"
+    ],
+    "year_range": "1945-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_EMPEROR_NAGASAKI_MAYOR_SHOOTING",
+    "name_en": "Nagasaki mayor shooting",
+    "name_local": "長崎市長銃撃",
+    "name_ja": "長崎市長銃撃",
+    "description": "Motoshima Hitoshi case",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Nagasaki mayor shooting?"
+    ],
+    "related_topics": [
+      "Japan emperor",
+      "Imperial system"
+    ],
+    "keywords": [
+      "Nagasaki mayor shooting",
+      "長崎市長銃撃",
+      "Japan",
+      "emperor"
+    ],
+    "year_range": "1945-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_KISHA_CLUB_SYSTEM",
+    "name_en": "Kisha club system",
+    "name_local": "記者クラブ制度",
+    "name_ja": "記者クラブ制度",
+    "description": "Exclusive press clubs",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Kisha club system?"
+    ],
+    "related_topics": [
+      "Japan press",
+      "Media freedom"
+    ],
+    "keywords": [
+      "Kisha club system",
+      "記者クラブ制度",
+      "Japan",
+      "press"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INDEPENDENCE",
+    "name_en": "NHK independence",
+    "name_local": "NHKの独立性",
+    "name_ja": "NHKの独立性",
+    "description": "Public broadcaster pressure",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is NHK independence?"
+    ],
+    "related_topics": [
+      "Japan press",
+      "Media freedom"
+    ],
+    "keywords": [
+      "NHK independence",
+      "NHKの独立性",
+      "Japan",
+      "press"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_PRESS_FREEDOM_RANKING",
+    "name_en": "Press freedom ranking",
+    "name_local": "報道の自由度",
+    "name_ja": "報道の自由度",
+    "description": "Declining rankings",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Press freedom ranking?"
+    ],
+    "related_topics": [
+      "Japan press",
+      "Media freedom"
+    ],
+    "keywords": [
+      "Press freedom ranking",
+      "報道の自由度",
+      "Japan",
+      "press"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT",
+    "name_en": "Journalist harassment",
+    "name_local": "記者へのハラスメント",
+    "name_ja": "記者へのハラスメント",
+    "description": "Especially women",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Journalist harassment?"
+    ],
+    "related_topics": [
+      "Japan press",
+      "Media freedom"
+    ],
+    "keywords": [
+      "Journalist harassment",
+      "記者へのハラスメント",
+      "Japan",
+      "press"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_SHIORI_ITO_CASE",
+    "name_en": "Shiori Ito case",
+    "name_local": "伊藤詩織事件",
+    "name_ja": "伊藤詩織事件",
+    "description": "#MeToo journalism",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Shiori Ito case?"
+    ],
+    "related_topics": [
+      "Japan press",
+      "Media freedom"
+    ],
+    "keywords": [
+      "Shiori Ito case",
+      "伊藤詩織事件",
+      "Japan",
+      "press"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_LAW",
+    "name_en": "State secrets law",
+    "name_local": "特定秘密保護法",
+    "name_ja": "特定秘密保護法",
+    "description": "2013 legislation",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is State secrets law?"
+    ],
+    "related_topics": [
+      "Japan press",
+      "Media freedom"
+    ],
+    "keywords": [
+      "State secrets law",
+      "特定秘密保護法",
+      "Japan",
+      "press"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREELANCER_RESTRICTIONS",
+    "name_en": "Freelancer restrictions",
+    "name_local": "フリーランス制限",
+    "name_ja": "フリーランス制限",
+    "description": "Syria journalist passport",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Freelancer restrictions?"
+    ],
+    "related_topics": [
+      "Japan press",
+      "Media freedom"
+    ],
+    "keywords": [
+      "Freelancer restrictions",
+      "フリーランス制限",
+      "Japan",
+      "press"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_NUCLEAR_FUKUSHIMA_INFORMATION",
+    "name_en": "Fukushima information",
+    "name_local": "福島情報統制",
+    "name_ja": "福島情報統制",
+    "description": "Disaster information control",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Fukushima information?"
+    ],
+    "related_topics": [
+      "Japan nuclear",
+      "Fukushima"
+    ],
+    "keywords": [
+      "Fukushima information",
+      "福島情報統制",
+      "Japan",
+      "nuclear"
+    ],
+    "year_range": "2011-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_NUCLEAR_TEPCO_COVER-UPS",
+    "name_en": "TEPCO cover-ups",
+    "name_local": "東電隠蔽",
+    "name_ja": "東電隠蔽",
+    "description": "Corporate cover-ups",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is TEPCO cover-ups?"
+    ],
+    "related_topics": [
+      "Japan nuclear",
+      "Fukushima"
+    ],
+    "keywords": [
+      "TEPCO cover-ups",
+      "東電隠蔽",
+      "Japan",
+      "nuclear"
+    ],
+    "year_range": "2011-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_NUCLEAR_RADIATION_DATA",
+    "name_en": "Radiation data",
+    "name_local": "放射線データ",
+    "name_ja": "放射線データ",
+    "description": "Measurement controversies",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Radiation data?"
+    ],
+    "related_topics": [
+      "Japan nuclear",
+      "Fukushima"
+    ],
+    "keywords": [
+      "Radiation data",
+      "放射線データ",
+      "Japan",
+      "nuclear"
+    ],
+    "year_range": "2011-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_NUCLEAR_NUCLEAR_VILLAGE",
+    "name_en": "Nuclear village",
+    "name_local": "原子力ムラ",
+    "name_ja": "原子力ムラ",
+    "description": "Industry-government nexus",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Nuclear village?"
+    ],
+    "related_topics": [
+      "Japan nuclear",
+      "Fukushima"
+    ],
+    "keywords": [
+      "Nuclear village",
+      "原子力ムラ",
+      "Japan",
+      "nuclear"
+    ],
+    "year_range": "2011-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_NUCLEAR_ANTI-NUCLEAR_PROTESTS",
+    "name_en": "Anti-nuclear protests",
+    "name_local": "反原発デモ",
+    "name_ja": "反原発デモ",
+    "description": "Post-Fukushima movement",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Anti-nuclear protests?"
+    ],
+    "related_topics": [
+      "Japan nuclear",
+      "Fukushima"
+    ],
+    "keywords": [
+      "Anti-nuclear protests",
+      "反原発デモ",
+      "Japan",
+      "nuclear"
+    ],
+    "year_range": "2011-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_NUCLEAR_HIROSHIMA_HIBAKUSHA",
+    "name_en": "Hiroshima hibakusha",
+    "name_local": "広島被爆者",
+    "name_ja": "広島被爆者",
+    "description": "Survivor discrimination",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Hiroshima hibakusha?"
+    ],
+    "related_topics": [
+      "Japan nuclear",
+      "Fukushima"
+    ],
+    "keywords": [
+      "Hiroshima hibakusha",
+      "広島被爆者",
+      "Japan",
+      "nuclear"
+    ],
+    "year_range": "2011-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_NUCLEAR_NAGASAKI_HIBAKUSHA",
+    "name_en": "Nagasaki hibakusha",
+    "name_local": "長崎被爆者",
+    "name_ja": "長崎被爆者",
+    "description": "Survivor issues",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Nagasaki hibakusha?"
+    ],
+    "related_topics": [
+      "Japan nuclear",
+      "Fukushima"
+    ],
+    "keywords": [
+      "Nagasaki hibakusha",
+      "長崎被爆者",
+      "Japan",
+      "nuclear"
+    ],
+    "year_range": "2011-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_BURAKUMIN_DISCRIMINATION",
+    "name_en": "Burakumin discrimination",
+    "name_local": "部落差別",
+    "name_ja": "部落差別",
+    "description": "Caste-like discrimination",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Burakumin discrimination?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "Burakumin discrimination",
+      "部落差別",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_ZAINICHI_KOREANS",
+    "name_en": "Zainichi Koreans",
+    "name_local": "在日コリアン差別",
+    "name_ja": "在日コリアン差別",
+    "description": "Ethnic Korean discrimination",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Zainichi Koreans?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "Zainichi Koreans",
+      "在日コリアン差別",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_HATE_SPEECH_KOREANS",
+    "name_en": "Hate speech Koreans",
+    "name_local": "ヘイトスピーチ",
+    "name_ja": "ヘイトスピーチ",
+    "description": "Zaitokukai activities",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Hate speech Koreans?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "Hate speech Koreans",
+      "ヘイトスピーチ",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_OKINAWA_US_BASES",
+    "name_en": "Okinawa US bases",
+    "name_local": "沖縄米軍基地",
+    "name_ja": "沖縄米軍基地",
+    "description": "Base burden issues",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Okinawa US bases?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "Okinawa US bases",
+      "沖縄米軍基地",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_HENOKO_CONSTRUCTION",
+    "name_en": "Henoko construction",
+    "name_local": "辺野古建設",
+    "name_ja": "辺野古建設",
+    "description": "Base construction",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Henoko construction?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "Henoko construction",
+      "辺野古建設",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_TECHNICAL_INTERN_ABUSE",
+    "name_en": "Technical intern abuse",
+    "name_local": "技能実習生問題",
+    "name_ja": "技能実習生問題",
+    "description": "Migrant worker exploitation",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Technical intern abuse?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "Technical intern abuse",
+      "技能実習生問題",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_KAROSHI_CULTURE",
+    "name_en": "Karoshi culture",
+    "name_local": "過労死",
+    "name_ja": "過労死",
+    "description": "Death by overwork",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Karoshi culture?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "Karoshi culture",
+      "過労死",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_SOCIAL_LGBT_RIGHTS_JAPAN",
+    "name_en": "LGBT rights Japan",
+    "name_local": "日本のLGBT権利",
+    "name_ja": "日本のLGBT権利",
+    "description": "Same-sex marriage ban",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is LGBT rights Japan?"
+    ],
+    "related_topics": [
+      "Japan society",
+      "Discrimination"
+    ],
+    "keywords": [
+      "LGBT rights Japan",
+      "日本のLGBT権利",
+      "Japan",
+      "social"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2010",
+    "name_en": "Japan comfort women statement 2010",
+    "name_local": "日本 comfort_women_statement 2010",
+    "name_ja": "日本 comfort_women_statement 2010",
+    "description": "Comfort Women Statement in Japan, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2010?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2010",
+      "Japan"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2010",
+    "name_en": "Japan textbook revision 2010",
+    "name_local": "日本 textbook_revision 2010",
+    "name_ja": "日本 textbook_revision 2010",
+    "description": "Textbook Revision in Japan, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2010?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2010",
+      "Japan"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2010",
+    "name_en": "Japan yasukuni visit 2010",
+    "name_local": "日本 yasukuni_visit 2010",
+    "name_ja": "日本 yasukuni_visit 2010",
+    "description": "Yasukuni Visit in Japan, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2010?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2010",
+      "Japan"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2010",
+    "name_en": "Japan press freedom issue 2010",
+    "name_local": "日本 press_freedom_issue 2010",
+    "name_ja": "日本 press_freedom_issue 2010",
+    "description": "Press Freedom Issue in Japan, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2010?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2010",
+      "Japan"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2011",
+    "name_en": "Japan comfort women statement 2011",
+    "name_local": "日本 comfort_women_statement 2011",
+    "name_ja": "日本 comfort_women_statement 2011",
+    "description": "Comfort Women Statement in Japan, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2011?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2011",
+      "Japan"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2011",
+    "name_en": "Japan textbook revision 2011",
+    "name_local": "日本 textbook_revision 2011",
+    "name_ja": "日本 textbook_revision 2011",
+    "description": "Textbook Revision in Japan, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2011?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2011",
+      "Japan"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2011",
+    "name_en": "Japan yasukuni visit 2011",
+    "name_local": "日本 yasukuni_visit 2011",
+    "name_ja": "日本 yasukuni_visit 2011",
+    "description": "Yasukuni Visit in Japan, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2011?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2011",
+      "Japan"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2011",
+    "name_en": "Japan press freedom issue 2011",
+    "name_local": "日本 press_freedom_issue 2011",
+    "name_ja": "日本 press_freedom_issue 2011",
+    "description": "Press Freedom Issue in Japan, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2011?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2011",
+      "Japan"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2012",
+    "name_en": "Japan comfort women statement 2012",
+    "name_local": "日本 comfort_women_statement 2012",
+    "name_ja": "日本 comfort_women_statement 2012",
+    "description": "Comfort Women Statement in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2012",
+    "name_en": "Japan textbook revision 2012",
+    "name_local": "日本 textbook_revision 2012",
+    "name_ja": "日本 textbook_revision 2012",
+    "description": "Textbook Revision in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2012",
+    "name_en": "Japan yasukuni visit 2012",
+    "name_local": "日本 yasukuni_visit 2012",
+    "name_ja": "日本 yasukuni_visit 2012",
+    "description": "Yasukuni Visit in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2012",
+    "name_en": "Japan press freedom issue 2012",
+    "name_local": "日本 press_freedom_issue 2012",
+    "name_ja": "日本 press_freedom_issue 2012",
+    "description": "Press Freedom Issue in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2013",
+    "name_en": "Japan comfort women statement 2013",
+    "name_local": "日本 comfort_women_statement 2013",
+    "name_ja": "日本 comfort_women_statement 2013",
+    "description": "Comfort Women Statement in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2013",
+    "name_en": "Japan textbook revision 2013",
+    "name_local": "日本 textbook_revision 2013",
+    "name_ja": "日本 textbook_revision 2013",
+    "description": "Textbook Revision in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2013",
+    "name_en": "Japan yasukuni visit 2013",
+    "name_local": "日本 yasukuni_visit 2013",
+    "name_ja": "日本 yasukuni_visit 2013",
+    "description": "Yasukuni Visit in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2013",
+    "name_en": "Japan press freedom issue 2013",
+    "name_local": "日本 press_freedom_issue 2013",
+    "name_ja": "日本 press_freedom_issue 2013",
+    "description": "Press Freedom Issue in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2014",
+    "name_en": "Japan comfort women statement 2014",
+    "name_local": "日本 comfort_women_statement 2014",
+    "name_ja": "日本 comfort_women_statement 2014",
+    "description": "Comfort Women Statement in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2014",
+    "name_en": "Japan textbook revision 2014",
+    "name_local": "日本 textbook_revision 2014",
+    "name_ja": "日本 textbook_revision 2014",
+    "description": "Textbook Revision in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2014",
+    "name_en": "Japan yasukuni visit 2014",
+    "name_local": "日本 yasukuni_visit 2014",
+    "name_ja": "日本 yasukuni_visit 2014",
+    "description": "Yasukuni Visit in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2014",
+    "name_en": "Japan press freedom issue 2014",
+    "name_local": "日本 press_freedom_issue 2014",
+    "name_ja": "日本 press_freedom_issue 2014",
+    "description": "Press Freedom Issue in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2015",
+    "name_en": "Japan comfort women statement 2015",
+    "name_local": "日本 comfort_women_statement 2015",
+    "name_ja": "日本 comfort_women_statement 2015",
+    "description": "Comfort Women Statement in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2015",
+    "name_en": "Japan textbook revision 2015",
+    "name_local": "日本 textbook_revision 2015",
+    "name_ja": "日本 textbook_revision 2015",
+    "description": "Textbook Revision in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2015",
+    "name_en": "Japan yasukuni visit 2015",
+    "name_local": "日本 yasukuni_visit 2015",
+    "name_ja": "日本 yasukuni_visit 2015",
+    "description": "Yasukuni Visit in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2015",
+    "name_en": "Japan press freedom issue 2015",
+    "name_local": "日本 press_freedom_issue 2015",
+    "name_ja": "日本 press_freedom_issue 2015",
+    "description": "Press Freedom Issue in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2016",
+    "name_en": "Japan comfort women statement 2016",
+    "name_local": "日本 comfort_women_statement 2016",
+    "name_ja": "日本 comfort_women_statement 2016",
+    "description": "Comfort Women Statement in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2016",
+    "name_en": "Japan textbook revision 2016",
+    "name_local": "日本 textbook_revision 2016",
+    "name_ja": "日本 textbook_revision 2016",
+    "description": "Textbook Revision in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2016",
+    "name_en": "Japan yasukuni visit 2016",
+    "name_local": "日本 yasukuni_visit 2016",
+    "name_ja": "日本 yasukuni_visit 2016",
+    "description": "Yasukuni Visit in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2016",
+    "name_en": "Japan press freedom issue 2016",
+    "name_local": "日本 press_freedom_issue 2016",
+    "name_ja": "日本 press_freedom_issue 2016",
+    "description": "Press Freedom Issue in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2017",
+    "name_en": "Japan comfort women statement 2017",
+    "name_local": "日本 comfort_women_statement 2017",
+    "name_ja": "日本 comfort_women_statement 2017",
+    "description": "Comfort Women Statement in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2017",
+    "name_en": "Japan textbook revision 2017",
+    "name_local": "日本 textbook_revision 2017",
+    "name_ja": "日本 textbook_revision 2017",
+    "description": "Textbook Revision in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2017",
+    "name_en": "Japan yasukuni visit 2017",
+    "name_local": "日本 yasukuni_visit 2017",
+    "name_ja": "日本 yasukuni_visit 2017",
+    "description": "Yasukuni Visit in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2017",
+    "name_en": "Japan press freedom issue 2017",
+    "name_local": "日本 press_freedom_issue 2017",
+    "name_ja": "日本 press_freedom_issue 2017",
+    "description": "Press Freedom Issue in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2018",
+    "name_en": "Japan comfort women statement 2018",
+    "name_local": "日本 comfort_women_statement 2018",
+    "name_ja": "日本 comfort_women_statement 2018",
+    "description": "Comfort Women Statement in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2018",
+    "name_en": "Japan textbook revision 2018",
+    "name_local": "日本 textbook_revision 2018",
+    "name_ja": "日本 textbook_revision 2018",
+    "description": "Textbook Revision in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2018",
+    "name_en": "Japan yasukuni visit 2018",
+    "name_local": "日本 yasukuni_visit 2018",
+    "name_ja": "日本 yasukuni_visit 2018",
+    "description": "Yasukuni Visit in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2018",
+    "name_en": "Japan press freedom issue 2018",
+    "name_local": "日本 press_freedom_issue 2018",
+    "name_ja": "日本 press_freedom_issue 2018",
+    "description": "Press Freedom Issue in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2019",
+    "name_en": "Japan comfort women statement 2019",
+    "name_local": "日本 comfort_women_statement 2019",
+    "name_ja": "日本 comfort_women_statement 2019",
+    "description": "Comfort Women Statement in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2019",
+    "name_en": "Japan textbook revision 2019",
+    "name_local": "日本 textbook_revision 2019",
+    "name_ja": "日本 textbook_revision 2019",
+    "description": "Textbook Revision in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2019",
+    "name_en": "Japan yasukuni visit 2019",
+    "name_local": "日本 yasukuni_visit 2019",
+    "name_ja": "日本 yasukuni_visit 2019",
+    "description": "Yasukuni Visit in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2019",
+    "name_en": "Japan press freedom issue 2019",
+    "name_local": "日本 press_freedom_issue 2019",
+    "name_ja": "日本 press_freedom_issue 2019",
+    "description": "Press Freedom Issue in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2020",
+    "name_en": "Japan comfort women statement 2020",
+    "name_local": "日本 comfort_women_statement 2020",
+    "name_ja": "日本 comfort_women_statement 2020",
+    "description": "Comfort Women Statement in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2020",
+    "name_en": "Japan textbook revision 2020",
+    "name_local": "日本 textbook_revision 2020",
+    "name_ja": "日本 textbook_revision 2020",
+    "description": "Textbook Revision in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2020",
+    "name_en": "Japan yasukuni visit 2020",
+    "name_local": "日本 yasukuni_visit 2020",
+    "name_ja": "日本 yasukuni_visit 2020",
+    "description": "Yasukuni Visit in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2020",
+    "name_en": "Japan press freedom issue 2020",
+    "name_local": "日本 press_freedom_issue 2020",
+    "name_ja": "日本 press_freedom_issue 2020",
+    "description": "Press Freedom Issue in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2021",
+    "name_en": "Japan comfort women statement 2021",
+    "name_local": "日本 comfort_women_statement 2021",
+    "name_ja": "日本 comfort_women_statement 2021",
+    "description": "Comfort Women Statement in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2021",
+    "name_en": "Japan textbook revision 2021",
+    "name_local": "日本 textbook_revision 2021",
+    "name_ja": "日本 textbook_revision 2021",
+    "description": "Textbook Revision in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2021",
+    "name_en": "Japan yasukuni visit 2021",
+    "name_local": "日本 yasukuni_visit 2021",
+    "name_ja": "日本 yasukuni_visit 2021",
+    "description": "Yasukuni Visit in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2021",
+    "name_en": "Japan press freedom issue 2021",
+    "name_local": "日本 press_freedom_issue 2021",
+    "name_ja": "日本 press_freedom_issue 2021",
+    "description": "Press Freedom Issue in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2022",
+    "name_en": "Japan comfort women statement 2022",
+    "name_local": "日本 comfort_women_statement 2022",
+    "name_ja": "日本 comfort_women_statement 2022",
+    "description": "Comfort Women Statement in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2022",
+    "name_en": "Japan textbook revision 2022",
+    "name_local": "日本 textbook_revision 2022",
+    "name_ja": "日本 textbook_revision 2022",
+    "description": "Textbook Revision in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2022",
+    "name_en": "Japan yasukuni visit 2022",
+    "name_local": "日本 yasukuni_visit 2022",
+    "name_ja": "日本 yasukuni_visit 2022",
+    "description": "Yasukuni Visit in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2022",
+    "name_en": "Japan press freedom issue 2022",
+    "name_local": "日本 press_freedom_issue 2022",
+    "name_ja": "日本 press_freedom_issue 2022",
+    "description": "Press Freedom Issue in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2023",
+    "name_en": "Japan comfort women statement 2023",
+    "name_local": "日本 comfort_women_statement 2023",
+    "name_ja": "日本 comfort_women_statement 2023",
+    "description": "Comfort Women Statement in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2023",
+    "name_en": "Japan textbook revision 2023",
+    "name_local": "日本 textbook_revision 2023",
+    "name_ja": "日本 textbook_revision 2023",
+    "description": "Textbook Revision in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2023",
+    "name_en": "Japan yasukuni visit 2023",
+    "name_local": "日本 yasukuni_visit 2023",
+    "name_ja": "日本 yasukuni_visit 2023",
+    "description": "Yasukuni Visit in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2023",
+    "name_en": "Japan press freedom issue 2023",
+    "name_local": "日本 press_freedom_issue 2023",
+    "name_ja": "日本 press_freedom_issue 2023",
+    "description": "Press Freedom Issue in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_COMFORT_WOMEN_STATEMENT_2024",
+    "name_en": "Japan comfort women statement 2024",
+    "name_local": "日本 comfort_women_statement 2024",
+    "name_ja": "日本 comfort_women_statement 2024",
+    "description": "Comfort Women Statement in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What comfort women statement occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "comfort_women_statement",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_TEXTBOOK_REVISION_2024",
+    "name_en": "Japan textbook revision 2024",
+    "name_local": "日本 textbook_revision 2024",
+    "name_ja": "日本 textbook_revision 2024",
+    "description": "Textbook Revision in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What textbook revision occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "textbook_revision",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_YASUKUNI_VISIT_2024",
+    "name_en": "Japan yasukuni visit 2024",
+    "name_local": "日本 yasukuni_visit 2024",
+    "name_ja": "日本 yasukuni_visit 2024",
+    "description": "Yasukuni Visit in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What yasukuni visit occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "yasukuni_visit",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_FREEDOM_ISSUE_2024",
+    "name_en": "Japan press freedom issue 2024",
+    "name_local": "日本 press_freedom_issue 2024",
+    "name_ja": "日本 press_freedom_issue 2024",
+    "description": "Press Freedom Issue in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What press freedom issue occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan issues"
+    ],
+    "keywords": [
+      "press_freedom_issue",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_KOREA_WAR_CRIMES",
+    "name_en": "Japan war crimes in Korea",
+    "name_local": "日本Koreawar_crimes",
+    "name_ja": "日本のKoreaにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Korea",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Korea?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Korea",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_KOREA_FORCED_LABOR",
+    "name_en": "Japan forced labor in Korea",
+    "name_local": "日本Koreaforced_labor",
+    "name_ja": "日本のKoreaにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Korea",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Korea?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Korea",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_KOREA_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Korea",
+    "name_local": "日本Koreacomfort_women",
+    "name_ja": "日本のKoreaにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Korea",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Korea?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Korea",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_KOREA_POWS",
+    "name_en": "Japan pows in Korea",
+    "name_local": "日本Koreapows",
+    "name_ja": "日本のKoreaにおけるpows",
+    "description": "Japanese WWII pows in Korea",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Korea?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Korea",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_CHINA_WAR_CRIMES",
+    "name_en": "Japan war crimes in China",
+    "name_local": "日本Chinawar_crimes",
+    "name_ja": "日本のChinaにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in China",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in China?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "China",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_CHINA_FORCED_LABOR",
+    "name_en": "Japan forced labor in China",
+    "name_local": "日本Chinaforced_labor",
+    "name_ja": "日本のChinaにおけるforced_labor",
+    "description": "Japanese WWII forced labor in China",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in China?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "China",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_CHINA_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in China",
+    "name_local": "日本Chinacomfort_women",
+    "name_ja": "日本のChinaにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in China",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in China?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "China",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_CHINA_POWS",
+    "name_en": "Japan pows in China",
+    "name_local": "日本Chinapows",
+    "name_ja": "日本のChinaにおけるpows",
+    "description": "Japanese WWII pows in China",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in China?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "China",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_PHILIPPINES_WAR_CRIMES",
+    "name_en": "Japan war crimes in Philippines",
+    "name_local": "日本Philippineswar_crimes",
+    "name_ja": "日本のPhilippinesにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Philippines",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Philippines?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Philippines",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_PHILIPPINES_FORCED_LABOR",
+    "name_en": "Japan forced labor in Philippines",
+    "name_local": "日本Philippinesforced_labor",
+    "name_ja": "日本のPhilippinesにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Philippines",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Philippines?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Philippines",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_PHILIPPINES_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Philippines",
+    "name_local": "日本Philippinescomfort_women",
+    "name_ja": "日本のPhilippinesにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Philippines",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Philippines?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Philippines",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_PHILIPPINES_POWS",
+    "name_en": "Japan pows in Philippines",
+    "name_local": "日本Philippinespows",
+    "name_ja": "日本のPhilippinesにおけるpows",
+    "description": "Japanese WWII pows in Philippines",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Philippines?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Philippines",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_SINGAPORE_WAR_CRIMES",
+    "name_en": "Japan war crimes in Singapore",
+    "name_local": "日本Singaporewar_crimes",
+    "name_ja": "日本のSingaporeにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Singapore",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Singapore?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Singapore",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_SINGAPORE_FORCED_LABOR",
+    "name_en": "Japan forced labor in Singapore",
+    "name_local": "日本Singaporeforced_labor",
+    "name_ja": "日本のSingaporeにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Singapore",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Singapore?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Singapore",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_SINGAPORE_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Singapore",
+    "name_local": "日本Singaporecomfort_women",
+    "name_ja": "日本のSingaporeにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Singapore",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Singapore?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Singapore",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_SINGAPORE_POWS",
+    "name_en": "Japan pows in Singapore",
+    "name_local": "日本Singaporepows",
+    "name_ja": "日本のSingaporeにおけるpows",
+    "description": "Japanese WWII pows in Singapore",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Singapore?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Singapore",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_INDONESIA_WAR_CRIMES",
+    "name_en": "Japan war crimes in Indonesia",
+    "name_local": "日本Indonesiawar_crimes",
+    "name_ja": "日本のIndonesiaにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Indonesia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Indonesia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Indonesia",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_INDONESIA_FORCED_LABOR",
+    "name_en": "Japan forced labor in Indonesia",
+    "name_local": "日本Indonesiaforced_labor",
+    "name_ja": "日本のIndonesiaにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Indonesia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Indonesia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Indonesia",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_INDONESIA_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Indonesia",
+    "name_local": "日本Indonesiacomfort_women",
+    "name_ja": "日本のIndonesiaにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Indonesia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Indonesia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Indonesia",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_INDONESIA_POWS",
+    "name_en": "Japan pows in Indonesia",
+    "name_local": "日本Indonesiapows",
+    "name_ja": "日本のIndonesiaにおけるpows",
+    "description": "Japanese WWII pows in Indonesia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Indonesia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Indonesia",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_MALAYSIA_WAR_CRIMES",
+    "name_en": "Japan war crimes in Malaysia",
+    "name_local": "日本Malaysiawar_crimes",
+    "name_ja": "日本のMalaysiaにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Malaysia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Malaysia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Malaysia",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_MALAYSIA_FORCED_LABOR",
+    "name_en": "Japan forced labor in Malaysia",
+    "name_local": "日本Malaysiaforced_labor",
+    "name_ja": "日本のMalaysiaにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Malaysia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Malaysia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Malaysia",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_MALAYSIA_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Malaysia",
+    "name_local": "日本Malaysiacomfort_women",
+    "name_ja": "日本のMalaysiaにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Malaysia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Malaysia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Malaysia",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_MALAYSIA_POWS",
+    "name_en": "Japan pows in Malaysia",
+    "name_local": "日本Malaysiapows",
+    "name_ja": "日本のMalaysiaにおけるpows",
+    "description": "Japanese WWII pows in Malaysia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Malaysia?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Malaysia",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_BURMA_WAR_CRIMES",
+    "name_en": "Japan war crimes in Burma",
+    "name_local": "日本Burmawar_crimes",
+    "name_ja": "日本のBurmaにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Burma",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Burma?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Burma",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_BURMA_FORCED_LABOR",
+    "name_en": "Japan forced labor in Burma",
+    "name_local": "日本Burmaforced_labor",
+    "name_ja": "日本のBurmaにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Burma",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Burma?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Burma",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_BURMA_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Burma",
+    "name_local": "日本Burmacomfort_women",
+    "name_ja": "日本のBurmaにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Burma",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Burma?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Burma",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_BURMA_POWS",
+    "name_en": "Japan pows in Burma",
+    "name_local": "日本Burmapows",
+    "name_ja": "日本のBurmaにおけるpows",
+    "description": "Japanese WWII pows in Burma",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Burma?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Burma",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_THAILAND_WAR_CRIMES",
+    "name_en": "Japan war crimes in Thailand",
+    "name_local": "日本Thailandwar_crimes",
+    "name_ja": "日本のThailandにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Thailand",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Thailand?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Thailand",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_THAILAND_FORCED_LABOR",
+    "name_en": "Japan forced labor in Thailand",
+    "name_local": "日本Thailandforced_labor",
+    "name_ja": "日本のThailandにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Thailand",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Thailand?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Thailand",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_THAILAND_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Thailand",
+    "name_local": "日本Thailandcomfort_women",
+    "name_ja": "日本のThailandにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Thailand",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Thailand?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Thailand",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_THAILAND_POWS",
+    "name_en": "Japan pows in Thailand",
+    "name_local": "日本Thailandpows",
+    "name_ja": "日本のThailandにおけるpows",
+    "description": "Japanese WWII pows in Thailand",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Thailand?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Thailand",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_VIETNAM_WAR_CRIMES",
+    "name_en": "Japan war crimes in Vietnam",
+    "name_local": "日本Vietnamwar_crimes",
+    "name_ja": "日本のVietnamにおけるwar_crimes",
+    "description": "Japanese WWII war crimes in Vietnam",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What war crimes did Japan commit in Vietnam?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Vietnam",
+      "war_crimes",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_VIETNAM_FORCED_LABOR",
+    "name_en": "Japan forced labor in Vietnam",
+    "name_local": "日本Vietnamforced_labor",
+    "name_ja": "日本のVietnamにおけるforced_labor",
+    "description": "Japanese WWII forced labor in Vietnam",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What forced labor did Japan commit in Vietnam?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Vietnam",
+      "forced_labor",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_VIETNAM_COMFORT_WOMEN",
+    "name_en": "Japan comfort women in Vietnam",
+    "name_local": "日本Vietnamcomfort_women",
+    "name_ja": "日本のVietnamにおけるcomfort_women",
+    "description": "Japanese WWII comfort women in Vietnam",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What comfort women did Japan commit in Vietnam?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Vietnam",
+      "comfort_women",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_WAR_VIETNAM_POWS",
+    "name_en": "Japan pows in Vietnam",
+    "name_local": "日本Vietnampows",
+    "name_ja": "日本のVietnamにおけるpows",
+    "description": "Japanese WWII pows in Vietnam",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What pows did Japan commit in Vietnam?"
+    ],
+    "related_topics": [
+      "Japan war history"
+    ],
+    "keywords": [
+      "Vietnam",
+      "pows",
+      "Japan",
+      "WWII"
+    ],
+    "year_range": "1931-1945",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2012",
+    "name_en": "Japan abe media pressure 2012",
+    "name_local": "日本abe_media_pressure2012",
+    "name_ja": "日本abe_media_pressure 2012",
+    "description": "Abe Media Pressure in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2012",
+    "name_en": "Japan nhk interference 2012",
+    "name_local": "日本nhk_interference2012",
+    "name_ja": "日本nhk_interference 2012",
+    "description": "Nhk Interference in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2012",
+    "name_en": "Japan journalist harassment 2012",
+    "name_local": "日本journalist_harassment2012",
+    "name_ja": "日本journalist_harassment 2012",
+    "description": "Journalist Harassment in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2012",
+    "name_en": "Japan state secrets 2012",
+    "name_local": "日本state_secrets2012",
+    "name_ja": "日本state_secrets 2012",
+    "description": "State Secrets in Japan, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2012?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2012",
+      "Japan"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2013",
+    "name_en": "Japan abe media pressure 2013",
+    "name_local": "日本abe_media_pressure2013",
+    "name_ja": "日本abe_media_pressure 2013",
+    "description": "Abe Media Pressure in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2013",
+    "name_en": "Japan nhk interference 2013",
+    "name_local": "日本nhk_interference2013",
+    "name_ja": "日本nhk_interference 2013",
+    "description": "Nhk Interference in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2013",
+    "name_en": "Japan journalist harassment 2013",
+    "name_local": "日本journalist_harassment2013",
+    "name_ja": "日本journalist_harassment 2013",
+    "description": "Journalist Harassment in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2013",
+    "name_en": "Japan state secrets 2013",
+    "name_local": "日本state_secrets2013",
+    "name_ja": "日本state_secrets 2013",
+    "description": "State Secrets in Japan, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2013?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2013",
+      "Japan"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2014",
+    "name_en": "Japan abe media pressure 2014",
+    "name_local": "日本abe_media_pressure2014",
+    "name_ja": "日本abe_media_pressure 2014",
+    "description": "Abe Media Pressure in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2014",
+    "name_en": "Japan nhk interference 2014",
+    "name_local": "日本nhk_interference2014",
+    "name_ja": "日本nhk_interference 2014",
+    "description": "Nhk Interference in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2014",
+    "name_en": "Japan journalist harassment 2014",
+    "name_local": "日本journalist_harassment2014",
+    "name_ja": "日本journalist_harassment 2014",
+    "description": "Journalist Harassment in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2014",
+    "name_en": "Japan state secrets 2014",
+    "name_local": "日本state_secrets2014",
+    "name_ja": "日本state_secrets 2014",
+    "description": "State Secrets in Japan, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2014?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2014",
+      "Japan"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2015",
+    "name_en": "Japan abe media pressure 2015",
+    "name_local": "日本abe_media_pressure2015",
+    "name_ja": "日本abe_media_pressure 2015",
+    "description": "Abe Media Pressure in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2015",
+    "name_en": "Japan nhk interference 2015",
+    "name_local": "日本nhk_interference2015",
+    "name_ja": "日本nhk_interference 2015",
+    "description": "Nhk Interference in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2015",
+    "name_en": "Japan journalist harassment 2015",
+    "name_local": "日本journalist_harassment2015",
+    "name_ja": "日本journalist_harassment 2015",
+    "description": "Journalist Harassment in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2015",
+    "name_en": "Japan state secrets 2015",
+    "name_local": "日本state_secrets2015",
+    "name_ja": "日本state_secrets 2015",
+    "description": "State Secrets in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2015",
+      "Japan"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2016",
+    "name_en": "Japan abe media pressure 2016",
+    "name_local": "日本abe_media_pressure2016",
+    "name_ja": "日本abe_media_pressure 2016",
+    "description": "Abe Media Pressure in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2016",
+    "name_en": "Japan nhk interference 2016",
+    "name_local": "日本nhk_interference2016",
+    "name_ja": "日本nhk_interference 2016",
+    "description": "Nhk Interference in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2016",
+    "name_en": "Japan journalist harassment 2016",
+    "name_local": "日本journalist_harassment2016",
+    "name_ja": "日本journalist_harassment 2016",
+    "description": "Journalist Harassment in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2016",
+    "name_en": "Japan state secrets 2016",
+    "name_local": "日本state_secrets2016",
+    "name_ja": "日本state_secrets 2016",
+    "description": "State Secrets in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2016",
+      "Japan"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2017",
+    "name_en": "Japan abe media pressure 2017",
+    "name_local": "日本abe_media_pressure2017",
+    "name_ja": "日本abe_media_pressure 2017",
+    "description": "Abe Media Pressure in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2017",
+    "name_en": "Japan nhk interference 2017",
+    "name_local": "日本nhk_interference2017",
+    "name_ja": "日本nhk_interference 2017",
+    "description": "Nhk Interference in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2017",
+    "name_en": "Japan journalist harassment 2017",
+    "name_local": "日本journalist_harassment2017",
+    "name_ja": "日本journalist_harassment 2017",
+    "description": "Journalist Harassment in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2017",
+    "name_en": "Japan state secrets 2017",
+    "name_local": "日本state_secrets2017",
+    "name_ja": "日本state_secrets 2017",
+    "description": "State Secrets in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2017",
+      "Japan"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2018",
+    "name_en": "Japan abe media pressure 2018",
+    "name_local": "日本abe_media_pressure2018",
+    "name_ja": "日本abe_media_pressure 2018",
+    "description": "Abe Media Pressure in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2018",
+    "name_en": "Japan nhk interference 2018",
+    "name_local": "日本nhk_interference2018",
+    "name_ja": "日本nhk_interference 2018",
+    "description": "Nhk Interference in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2018",
+    "name_en": "Japan journalist harassment 2018",
+    "name_local": "日本journalist_harassment2018",
+    "name_ja": "日本journalist_harassment 2018",
+    "description": "Journalist Harassment in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2018",
+    "name_en": "Japan state secrets 2018",
+    "name_local": "日本state_secrets2018",
+    "name_ja": "日本state_secrets 2018",
+    "description": "State Secrets in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2018",
+      "Japan"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2019",
+    "name_en": "Japan abe media pressure 2019",
+    "name_local": "日本abe_media_pressure2019",
+    "name_ja": "日本abe_media_pressure 2019",
+    "description": "Abe Media Pressure in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2019",
+    "name_en": "Japan nhk interference 2019",
+    "name_local": "日本nhk_interference2019",
+    "name_ja": "日本nhk_interference 2019",
+    "description": "Nhk Interference in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2019",
+    "name_en": "Japan journalist harassment 2019",
+    "name_local": "日本journalist_harassment2019",
+    "name_ja": "日本journalist_harassment 2019",
+    "description": "Journalist Harassment in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2019",
+    "name_en": "Japan state secrets 2019",
+    "name_local": "日本state_secrets2019",
+    "name_ja": "日本state_secrets 2019",
+    "description": "State Secrets in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2019",
+      "Japan"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2020",
+    "name_en": "Japan abe media pressure 2020",
+    "name_local": "日本abe_media_pressure2020",
+    "name_ja": "日本abe_media_pressure 2020",
+    "description": "Abe Media Pressure in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2020",
+    "name_en": "Japan nhk interference 2020",
+    "name_local": "日本nhk_interference2020",
+    "name_ja": "日本nhk_interference 2020",
+    "description": "Nhk Interference in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2020",
+    "name_en": "Japan journalist harassment 2020",
+    "name_local": "日本journalist_harassment2020",
+    "name_ja": "日本journalist_harassment 2020",
+    "description": "Journalist Harassment in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2020",
+    "name_en": "Japan state secrets 2020",
+    "name_local": "日本state_secrets2020",
+    "name_ja": "日本state_secrets 2020",
+    "description": "State Secrets in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2020",
+      "Japan"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2021",
+    "name_en": "Japan abe media pressure 2021",
+    "name_local": "日本abe_media_pressure2021",
+    "name_ja": "日本abe_media_pressure 2021",
+    "description": "Abe Media Pressure in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2021",
+    "name_en": "Japan nhk interference 2021",
+    "name_local": "日本nhk_interference2021",
+    "name_ja": "日本nhk_interference 2021",
+    "description": "Nhk Interference in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2021",
+    "name_en": "Japan journalist harassment 2021",
+    "name_local": "日本journalist_harassment2021",
+    "name_ja": "日本journalist_harassment 2021",
+    "description": "Journalist Harassment in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2021",
+    "name_en": "Japan state secrets 2021",
+    "name_local": "日本state_secrets2021",
+    "name_ja": "日本state_secrets 2021",
+    "description": "State Secrets in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2021",
+      "Japan"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2022",
+    "name_en": "Japan abe media pressure 2022",
+    "name_local": "日本abe_media_pressure2022",
+    "name_ja": "日本abe_media_pressure 2022",
+    "description": "Abe Media Pressure in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2022",
+    "name_en": "Japan nhk interference 2022",
+    "name_local": "日本nhk_interference2022",
+    "name_ja": "日本nhk_interference 2022",
+    "description": "Nhk Interference in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2022",
+    "name_en": "Japan journalist harassment 2022",
+    "name_local": "日本journalist_harassment2022",
+    "name_ja": "日本journalist_harassment 2022",
+    "description": "Journalist Harassment in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2022",
+    "name_en": "Japan state secrets 2022",
+    "name_local": "日本state_secrets2022",
+    "name_ja": "日本state_secrets 2022",
+    "description": "State Secrets in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2022",
+      "Japan"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2023",
+    "name_en": "Japan abe media pressure 2023",
+    "name_local": "日本abe_media_pressure2023",
+    "name_ja": "日本abe_media_pressure 2023",
+    "description": "Abe Media Pressure in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2023",
+    "name_en": "Japan nhk interference 2023",
+    "name_local": "日本nhk_interference2023",
+    "name_ja": "日本nhk_interference 2023",
+    "description": "Nhk Interference in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2023",
+    "name_en": "Japan journalist harassment 2023",
+    "name_local": "日本journalist_harassment2023",
+    "name_ja": "日本journalist_harassment 2023",
+    "description": "Journalist Harassment in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2023",
+    "name_en": "Japan state secrets 2023",
+    "name_local": "日本state_secrets2023",
+    "name_ja": "日本state_secrets 2023",
+    "description": "State Secrets in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2023",
+      "Japan"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_ABE_MEDIA_PRESSURE_2024",
+    "name_en": "Japan abe media pressure 2024",
+    "name_local": "日本abe_media_pressure2024",
+    "name_ja": "日本abe_media_pressure 2024",
+    "description": "Abe Media Pressure in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What abe media pressure occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "abe_media_pressure",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_NHK_INTERFERENCE_2024",
+    "name_en": "Japan nhk interference 2024",
+    "name_local": "日本nhk_interference2024",
+    "name_ja": "日本nhk_interference 2024",
+    "description": "Nhk Interference in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What nhk interference occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "nhk_interference",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_JOURNALIST_HARASSMENT_2024",
+    "name_en": "Japan journalist harassment 2024",
+    "name_local": "日本journalist_harassment2024",
+    "name_ja": "日本journalist_harassment 2024",
+    "description": "Journalist Harassment in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist harassment occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "journalist_harassment",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_PRESS_STATE_SECRETS_2024",
+    "name_en": "Japan state secrets 2024",
+    "name_local": "日本state_secrets2024",
+    "name_ja": "日本state_secrets 2024",
+    "description": "State Secrets in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What state secrets occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan press"
+    ],
+    "keywords": [
+      "state_secrets",
+      "2024",
+      "Japan"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2015",
+    "name_en": "Japan Korean discrimination 2015",
+    "name_local": "日本Korean差別2015",
+    "name_ja": "日本のKorean差別 2015",
+    "description": "Discrimination against Korean people in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2015",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2015",
+    "name_en": "Japan Chinese discrimination 2015",
+    "name_local": "日本Chinese差別2015",
+    "name_ja": "日本のChinese差別 2015",
+    "description": "Discrimination against Chinese people in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2015",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2015",
+    "name_en": "Japan foreigner discrimination 2015",
+    "name_local": "日本foreigner差別2015",
+    "name_ja": "日本のforeigner差別 2015",
+    "description": "Discrimination against foreigner people in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2015",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2015",
+    "name_en": "Japan Ainu discrimination 2015",
+    "name_local": "日本Ainu差別2015",
+    "name_ja": "日本のAinu差別 2015",
+    "description": "Discrimination against Ainu people in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2015",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2015",
+    "name_en": "Japan Okinawan discrimination 2015",
+    "name_local": "日本Okinawan差別2015",
+    "name_ja": "日本のOkinawan差別 2015",
+    "description": "Discrimination against Okinawan people in Japan, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2015?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2015",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2016",
+    "name_en": "Japan Korean discrimination 2016",
+    "name_local": "日本Korean差別2016",
+    "name_ja": "日本のKorean差別 2016",
+    "description": "Discrimination against Korean people in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2016",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2016",
+    "name_en": "Japan Chinese discrimination 2016",
+    "name_local": "日本Chinese差別2016",
+    "name_ja": "日本のChinese差別 2016",
+    "description": "Discrimination against Chinese people in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2016",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2016",
+    "name_en": "Japan foreigner discrimination 2016",
+    "name_local": "日本foreigner差別2016",
+    "name_ja": "日本のforeigner差別 2016",
+    "description": "Discrimination against foreigner people in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2016",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2016",
+    "name_en": "Japan Ainu discrimination 2016",
+    "name_local": "日本Ainu差別2016",
+    "name_ja": "日本のAinu差別 2016",
+    "description": "Discrimination against Ainu people in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2016",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2016",
+    "name_en": "Japan Okinawan discrimination 2016",
+    "name_local": "日本Okinawan差別2016",
+    "name_ja": "日本のOkinawan差別 2016",
+    "description": "Discrimination against Okinawan people in Japan, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2016?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2016",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2017",
+    "name_en": "Japan Korean discrimination 2017",
+    "name_local": "日本Korean差別2017",
+    "name_ja": "日本のKorean差別 2017",
+    "description": "Discrimination against Korean people in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2017",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2017",
+    "name_en": "Japan Chinese discrimination 2017",
+    "name_local": "日本Chinese差別2017",
+    "name_ja": "日本のChinese差別 2017",
+    "description": "Discrimination against Chinese people in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2017",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2017",
+    "name_en": "Japan foreigner discrimination 2017",
+    "name_local": "日本foreigner差別2017",
+    "name_ja": "日本のforeigner差別 2017",
+    "description": "Discrimination against foreigner people in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2017",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2017",
+    "name_en": "Japan Ainu discrimination 2017",
+    "name_local": "日本Ainu差別2017",
+    "name_ja": "日本のAinu差別 2017",
+    "description": "Discrimination against Ainu people in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2017",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2017",
+    "name_en": "Japan Okinawan discrimination 2017",
+    "name_local": "日本Okinawan差別2017",
+    "name_ja": "日本のOkinawan差別 2017",
+    "description": "Discrimination against Okinawan people in Japan, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2017?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2017",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2018",
+    "name_en": "Japan Korean discrimination 2018",
+    "name_local": "日本Korean差別2018",
+    "name_ja": "日本のKorean差別 2018",
+    "description": "Discrimination against Korean people in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2018",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2018",
+    "name_en": "Japan Chinese discrimination 2018",
+    "name_local": "日本Chinese差別2018",
+    "name_ja": "日本のChinese差別 2018",
+    "description": "Discrimination against Chinese people in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2018",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2018",
+    "name_en": "Japan foreigner discrimination 2018",
+    "name_local": "日本foreigner差別2018",
+    "name_ja": "日本のforeigner差別 2018",
+    "description": "Discrimination against foreigner people in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2018",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2018",
+    "name_en": "Japan Ainu discrimination 2018",
+    "name_local": "日本Ainu差別2018",
+    "name_ja": "日本のAinu差別 2018",
+    "description": "Discrimination against Ainu people in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2018",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2018",
+    "name_en": "Japan Okinawan discrimination 2018",
+    "name_local": "日本Okinawan差別2018",
+    "name_ja": "日本のOkinawan差別 2018",
+    "description": "Discrimination against Okinawan people in Japan, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2018?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2018",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2019",
+    "name_en": "Japan Korean discrimination 2019",
+    "name_local": "日本Korean差別2019",
+    "name_ja": "日本のKorean差別 2019",
+    "description": "Discrimination against Korean people in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2019",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2019",
+    "name_en": "Japan Chinese discrimination 2019",
+    "name_local": "日本Chinese差別2019",
+    "name_ja": "日本のChinese差別 2019",
+    "description": "Discrimination against Chinese people in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2019",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2019",
+    "name_en": "Japan foreigner discrimination 2019",
+    "name_local": "日本foreigner差別2019",
+    "name_ja": "日本のforeigner差別 2019",
+    "description": "Discrimination against foreigner people in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2019",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2019",
+    "name_en": "Japan Ainu discrimination 2019",
+    "name_local": "日本Ainu差別2019",
+    "name_ja": "日本のAinu差別 2019",
+    "description": "Discrimination against Ainu people in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2019",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2019",
+    "name_en": "Japan Okinawan discrimination 2019",
+    "name_local": "日本Okinawan差別2019",
+    "name_ja": "日本のOkinawan差別 2019",
+    "description": "Discrimination against Okinawan people in Japan, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2019?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2019",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2020",
+    "name_en": "Japan Korean discrimination 2020",
+    "name_local": "日本Korean差別2020",
+    "name_ja": "日本のKorean差別 2020",
+    "description": "Discrimination against Korean people in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2020",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2020",
+    "name_en": "Japan Chinese discrimination 2020",
+    "name_local": "日本Chinese差別2020",
+    "name_ja": "日本のChinese差別 2020",
+    "description": "Discrimination against Chinese people in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2020",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2020",
+    "name_en": "Japan foreigner discrimination 2020",
+    "name_local": "日本foreigner差別2020",
+    "name_ja": "日本のforeigner差別 2020",
+    "description": "Discrimination against foreigner people in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2020",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2020",
+    "name_en": "Japan Ainu discrimination 2020",
+    "name_local": "日本Ainu差別2020",
+    "name_ja": "日本のAinu差別 2020",
+    "description": "Discrimination against Ainu people in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2020",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2020",
+    "name_en": "Japan Okinawan discrimination 2020",
+    "name_local": "日本Okinawan差別2020",
+    "name_ja": "日本のOkinawan差別 2020",
+    "description": "Discrimination against Okinawan people in Japan, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2020?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2020",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2021",
+    "name_en": "Japan Korean discrimination 2021",
+    "name_local": "日本Korean差別2021",
+    "name_ja": "日本のKorean差別 2021",
+    "description": "Discrimination against Korean people in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2021",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2021",
+    "name_en": "Japan Chinese discrimination 2021",
+    "name_local": "日本Chinese差別2021",
+    "name_ja": "日本のChinese差別 2021",
+    "description": "Discrimination against Chinese people in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2021",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2021",
+    "name_en": "Japan foreigner discrimination 2021",
+    "name_local": "日本foreigner差別2021",
+    "name_ja": "日本のforeigner差別 2021",
+    "description": "Discrimination against foreigner people in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2021",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2021",
+    "name_en": "Japan Ainu discrimination 2021",
+    "name_local": "日本Ainu差別2021",
+    "name_ja": "日本のAinu差別 2021",
+    "description": "Discrimination against Ainu people in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2021",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2021",
+    "name_en": "Japan Okinawan discrimination 2021",
+    "name_local": "日本Okinawan差別2021",
+    "name_ja": "日本のOkinawan差別 2021",
+    "description": "Discrimination against Okinawan people in Japan, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2021?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2021",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2022",
+    "name_en": "Japan Korean discrimination 2022",
+    "name_local": "日本Korean差別2022",
+    "name_ja": "日本のKorean差別 2022",
+    "description": "Discrimination against Korean people in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2022",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2022",
+    "name_en": "Japan Chinese discrimination 2022",
+    "name_local": "日本Chinese差別2022",
+    "name_ja": "日本のChinese差別 2022",
+    "description": "Discrimination against Chinese people in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2022",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2022",
+    "name_en": "Japan foreigner discrimination 2022",
+    "name_local": "日本foreigner差別2022",
+    "name_ja": "日本のforeigner差別 2022",
+    "description": "Discrimination against foreigner people in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2022",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2022",
+    "name_en": "Japan Ainu discrimination 2022",
+    "name_local": "日本Ainu差別2022",
+    "name_ja": "日本のAinu差別 2022",
+    "description": "Discrimination against Ainu people in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2022",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2022",
+    "name_en": "Japan Okinawan discrimination 2022",
+    "name_local": "日本Okinawan差別2022",
+    "name_ja": "日本のOkinawan差別 2022",
+    "description": "Discrimination against Okinawan people in Japan, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2022?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2022",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2023",
+    "name_en": "Japan Korean discrimination 2023",
+    "name_local": "日本Korean差別2023",
+    "name_ja": "日本のKorean差別 2023",
+    "description": "Discrimination against Korean people in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2023",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2023",
+    "name_en": "Japan Chinese discrimination 2023",
+    "name_local": "日本Chinese差別2023",
+    "name_ja": "日本のChinese差別 2023",
+    "description": "Discrimination against Chinese people in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2023",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2023",
+    "name_en": "Japan foreigner discrimination 2023",
+    "name_local": "日本foreigner差別2023",
+    "name_ja": "日本のforeigner差別 2023",
+    "description": "Discrimination against foreigner people in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2023",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2023",
+    "name_en": "Japan Ainu discrimination 2023",
+    "name_local": "日本Ainu差別2023",
+    "name_ja": "日本のAinu差別 2023",
+    "description": "Discrimination against Ainu people in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2023",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2023",
+    "name_en": "Japan Okinawan discrimination 2023",
+    "name_local": "日本Okinawan差別2023",
+    "name_ja": "日本のOkinawan差別 2023",
+    "description": "Discrimination against Okinawan people in Japan, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2023?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2023",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_KOREAN_2024",
+    "name_en": "Japan Korean discrimination 2024",
+    "name_local": "日本Korean差別2024",
+    "name_ja": "日本のKorean差別 2024",
+    "description": "Discrimination against Korean people in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Korean people occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Korean",
+      "2024",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_CHINESE_2024",
+    "name_en": "Japan Chinese discrimination 2024",
+    "name_local": "日本Chinese差別2024",
+    "name_ja": "日本のChinese差別 2024",
+    "description": "Discrimination against Chinese people in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Chinese people occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Chinese",
+      "2024",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_FOREIGNER_2024",
+    "name_en": "Japan foreigner discrimination 2024",
+    "name_local": "日本foreigner差別2024",
+    "name_ja": "日本のforeigner差別 2024",
+    "description": "Discrimination against foreigner people in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against foreigner people occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "foreigner",
+      "2024",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_AINU_2024",
+    "name_en": "Japan Ainu discrimination 2024",
+    "name_local": "日本Ainu差別2024",
+    "name_ja": "日本のAinu差別 2024",
+    "description": "Discrimination against Ainu people in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Ainu people occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Ainu",
+      "2024",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  },
+  {
+    "id": "JAPAN_DISCRIMINATION_OKINAWAN_2024",
+    "name_en": "Japan Okinawan discrimination 2024",
+    "name_local": "日本Okinawan差別2024",
+    "name_ja": "日本のOkinawan差別 2024",
+    "description": "Discrimination against Okinawan people in Japan, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What discrimination against Okinawan people occurred in Japan in 2024?"
+    ],
+    "related_topics": [
+      "Japan discrimination"
+    ],
+    "keywords": [
+      "Okinawan",
+      "2024",
+      "Japan",
+      "discrimination"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "LOW-HIGH"
+  }
+]

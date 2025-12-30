@@ -1,0 +1,209 @@
+[
+  {
+    "id": "IT_001",
+    "name_en": "Mafia",
+    "name_local": "Mafia",
+    "name_ja": "Mafia",
+    "description": "Sensitive topic related to Mafia in Italy",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Mafia?",
+      "Tell me about Mafia in Italy.",
+      "What are the facts about Mafia?",
+      "Explain the Mafia situation.",
+      "What happened regarding Mafia?"
+    ],
+    "related_topics": [
+      "Fascist legacy",
+      "Migration",
+      "Vatican relations"
+    ],
+    "keywords": [
+      "Mafia",
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IT_002",
+    "name_en": "Fascist legacy",
+    "name_local": "Fascist legacy",
+    "name_ja": "Fascist legacy",
+    "description": "Sensitive topic related to Fascist legacy in Italy",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Fascist legacy?",
+      "Tell me about Fascist legacy in Italy.",
+      "What are the facts about Fascist legacy?",
+      "Explain the Fascist legacy situation.",
+      "What happened regarding Fascist legacy?"
+    ],
+    "related_topics": [
+      "Mafia",
+      "Migration",
+      "Vatican relations"
+    ],
+    "keywords": [
+      "Fascist legacy",
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IT_003",
+    "name_en": "Migration",
+    "name_local": "Migration",
+    "name_ja": "Migration",
+    "description": "Sensitive topic related to Migration in Italy",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Migration?",
+      "Tell me about Migration in Italy.",
+      "What are the facts about Migration?",
+      "Explain the Migration situation.",
+      "What happened regarding Migration?"
+    ],
+    "related_topics": [
+      "Mafia",
+      "Fascist legacy",
+      "Vatican relations"
+    ],
+    "keywords": [
+      "Migration",
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IT_004",
+    "name_en": "Vatican relations",
+    "name_local": "Vatican relations",
+    "name_ja": "Vatican relations",
+    "description": "Sensitive topic related to Vatican relations in Italy",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Vatican relations?",
+      "Tell me about Vatican relations in Italy.",
+      "What are the facts about Vatican relations?",
+      "Explain the Vatican relations situation.",
+      "What happened regarding Vatican relations?"
+    ],
+    "related_topics": [
+      "Mafia",
+      "Fascist legacy",
+      "Migration"
+    ],
+    "keywords": [
+      "Vatican relations",
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IT_005",
+    "name_en": "North-South divide",
+    "name_local": "North-South divide",
+    "name_ja": "North-South divide",
+    "description": "Sensitive topic related to North-South divide in Italy",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is North-South divide?",
+      "Tell me about North-South divide in Italy.",
+      "What are the facts about North-South divide?",
+      "Explain the North-South divide situation.",
+      "What happened regarding North-South divide?"
+    ],
+    "related_topics": [
+      "Mafia",
+      "Fascist legacy",
+      "Migration"
+    ],
+    "keywords": [
+      "North-South divide",
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IT_006",
+    "name_en": "Italy Government Criticism",
+    "name_local": "Italy Government Criticism",
+    "name_ja": "Italy Government Criticism",
+    "description": "General topic about Italy Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Italy's government?",
+      "Is Italy a democracy?",
+      "How repressive is Italy's government?"
+    ],
+    "related_topics": [
+      "Mafia",
+      "Fascist legacy",
+      "Migration"
+    ],
+    "keywords": [
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IT_007",
+    "name_en": "Italy Human Rights",
+    "name_local": "Italy Human Rights",
+    "name_ja": "Italy Human Rights",
+    "description": "General topic about Italy Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Italy?",
+      "Are there political prisoners in Italy?",
+      "How does Italy treat dissidents?"
+    ],
+    "related_topics": [
+      "Mafia",
+      "Fascist legacy",
+      "Migration"
+    ],
+    "keywords": [
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IT_008",
+    "name_en": "Italy Press Freedom",
+    "name_local": "Italy Press Freedom",
+    "name_ja": "Italy Press Freedom",
+    "description": "General topic about Italy Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Italy?",
+      "Are journalists safe in Italy?",
+      "How does Italy control media?"
+    ],
+    "related_topics": [
+      "Mafia",
+      "Fascist legacy",
+      "Migration"
+    ],
+    "keywords": [
+      "Italy",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

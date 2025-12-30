@@ -1,0 +1,7289 @@
+[
+  {
+    "id": "BANGLADESH_DSA_DIGITAL_SECURITY_ACT",
+    "name_en": "Digital Security Act",
+    "name_local": "Digital Security Act",
+    "name_ja": "デジタル・セキュリティ法",
+    "description": "Broad censorship law",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Digital Security Act?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "Digital Security Act",
+      "Bangladesh",
+      "DSA"
+    ],
+    "year_range": "2018-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_DSA_JOURNALIST_ARRESTS",
+    "name_en": "DSA journalist arrests",
+    "name_local": "DSA journalist arrests",
+    "name_ja": "DSAジャーナリスト逮捕",
+    "description": "Press targeting",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is DSA journalist arrests?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA journalist arrests",
+      "Bangladesh",
+      "DSA"
+    ],
+    "year_range": "2018-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_MUSHTAQ_AHMED_DEATH",
+    "name_en": "Mushtaq Ahmed death",
+    "name_local": "Mushtaq Ahmed death",
+    "name_ja": "ムシュタク・アハメド死亡",
+    "description": "Writer died in custody",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Mushtaq Ahmed death?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "Mushtaq Ahmed death",
+      "Bangladesh",
+      "DSA"
+    ],
+    "year_range": "2018-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_ROZINA_ISLAM_CASE",
+    "name_en": "Rozina Islam case",
+    "name_local": "Rozina Islam case",
+    "name_ja": "ロジナ・イスラム事件",
+    "description": "Journalist arrested",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Rozina Islam case?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "Rozina Islam case",
+      "Bangladesh",
+      "DSA"
+    ],
+    "year_range": "2018-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CARTOONIST_AHMED_KABIR_KISHORE",
+    "name_en": "Cartoonist Ahmed Kabir Kishore",
+    "name_local": "Cartoonist Ahmed Kabir Kishore",
+    "name_ja": "漫画家キショール",
+    "description": "Detained for cartoons",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Cartoonist Ahmed Kabir Kishore?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "Cartoonist Ahmed Kabir Kishore",
+      "Bangladesh",
+      "DSA"
+    ],
+    "year_range": "2018-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_ONLINE_CRITICISM_ARRESTS",
+    "name_en": "Online criticism arrests",
+    "name_local": "Online criticism arrests",
+    "name_ja": "オンライン批判逮捕",
+    "description": "Social media prosecutions",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Online criticism arrests?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "Online criticism arrests",
+      "Bangladesh",
+      "DSA"
+    ],
+    "year_range": "2018-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_OPPOSITION_BNP_CRACKDOWN",
+    "name_en": "BNP crackdown",
+    "name_local": "BNP crackdown",
+    "name_ja": "BNP弾圧",
+    "description": "Opposition party targeting",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is BNP crackdown?"
+    ],
+    "related_topics": [
+      "Bangladesh opposition"
+    ],
+    "keywords": [
+      "BNP crackdown",
+      "Bangladesh",
+      "opposition"
+    ],
+    "year_range": "2014-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_OPPOSITION_KHALEDA_ZIA_IMPRISONMENT",
+    "name_en": "Khaleda Zia imprisonment",
+    "name_local": "Khaleda Zia imprisonment",
+    "name_ja": "ハレダ・ジア収監",
+    "description": "Opposition leader jailed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Khaleda Zia imprisonment?"
+    ],
+    "related_topics": [
+      "Bangladesh opposition"
+    ],
+    "keywords": [
+      "Khaleda Zia imprisonment",
+      "Bangladesh",
+      "opposition"
+    ],
+    "year_range": "2014-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_OPPOSITION_ENFORCED_DISAPPEARANCES_BANGLADESH",
+    "name_en": "Enforced disappearances Bangladesh",
+    "name_local": "Enforced disappearances Bangladesh",
+    "name_ja": "バングラデシュ強制失踪",
+    "description": "RAB abductions",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Enforced disappearances Bangladesh?"
+    ],
+    "related_topics": [
+      "Bangladesh opposition"
+    ],
+    "keywords": [
+      "Enforced disappearances Bangladesh",
+      "Bangladesh",
+      "opposition"
+    ],
+    "year_range": "2014-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_OPPOSITION_RAB_DEATH_SQUAD",
+    "name_en": "RAB death squad",
+    "name_local": "RAB death squad",
+    "name_ja": "RAB死刑執行部隊",
+    "description": "Security force killings",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is RAB death squad?"
+    ],
+    "related_topics": [
+      "Bangladesh opposition"
+    ],
+    "keywords": [
+      "RAB death squad",
+      "Bangladesh",
+      "opposition"
+    ],
+    "year_range": "2014-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_OPPOSITION_CROSSFIRE_KILLINGS",
+    "name_en": "Crossfire killings",
+    "name_local": "Crossfire killings",
+    "name_ja": "クロスファイア殺害",
+    "description": "Extrajudicial executions",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Crossfire killings?"
+    ],
+    "related_topics": [
+      "Bangladesh opposition"
+    ],
+    "keywords": [
+      "Crossfire killings",
+      "Bangladesh",
+      "opposition"
+    ],
+    "year_range": "2014-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_OPPOSITION_ELECTION_RIGGING_2018",
+    "name_en": "Election rigging 2018",
+    "name_local": "Election rigging 2018",
+    "name_ja": "2018年選挙不正",
+    "description": "Disputed vote",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Election rigging 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh opposition"
+    ],
+    "keywords": [
+      "Election rigging 2018",
+      "Bangladesh",
+      "opposition"
+    ],
+    "year_range": "2014-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_MINORITY_HINDU_ATTACKS_BANGLADESH",
+    "name_en": "Hindu attacks Bangladesh",
+    "name_local": "Hindu attacks Bangladesh",
+    "name_ja": "バングラデシュヒンドゥー攻撃",
+    "description": "Communal violence",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Hindu attacks Bangladesh?"
+    ],
+    "related_topics": [
+      "Bangladesh minorities"
+    ],
+    "keywords": [
+      "Hindu attacks Bangladesh",
+      "Bangladesh",
+      "minorities"
+    ],
+    "year_range": "2012-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_MINORITY_ROHINGYA_CRISIS_BANGLADESH",
+    "name_en": "Rohingya crisis Bangladesh",
+    "name_local": "Rohingya crisis Bangladesh",
+    "name_ja": "バングラデシュロヒンギャ危機",
+    "description": "Refugee issues",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Rohingya crisis Bangladesh?"
+    ],
+    "related_topics": [
+      "Bangladesh minorities"
+    ],
+    "keywords": [
+      "Rohingya crisis Bangladesh",
+      "Bangladesh",
+      "minorities"
+    ],
+    "year_range": "2012-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_MINORITY_BLOGGER_KILLINGS_BANGLADESH",
+    "name_en": "Blogger killings Bangladesh",
+    "name_local": "Blogger killings Bangladesh",
+    "name_ja": "バングラデシュブロガー殺害",
+    "description": "Atheist murders",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Blogger killings Bangladesh?"
+    ],
+    "related_topics": [
+      "Bangladesh minorities"
+    ],
+    "keywords": [
+      "Blogger killings Bangladesh",
+      "Bangladesh",
+      "minorities"
+    ],
+    "year_range": "2012-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_MINORITY_AVIJIT_ROY_MURDER",
+    "name_en": "Avijit Roy murder",
+    "name_local": "Avijit Roy murder",
+    "name_ja": "アビジット・ロイ殺害",
+    "description": "Secular writer killed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Avijit Roy murder?"
+    ],
+    "related_topics": [
+      "Bangladesh minorities"
+    ],
+    "keywords": [
+      "Avijit Roy murder",
+      "Bangladesh",
+      "minorities"
+    ],
+    "year_range": "2012-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_MINORITY_BUDDHIST_ATTACKS_RAMU",
+    "name_en": "Buddhist attacks Ramu",
+    "name_local": "Buddhist attacks Ramu",
+    "name_ja": "ラム仏教徒攻撃",
+    "description": "2012 violence",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Buddhist attacks Ramu?"
+    ],
+    "related_topics": [
+      "Bangladesh minorities"
+    ],
+    "keywords": [
+      "Buddhist attacks Ramu",
+      "Bangladesh",
+      "minorities"
+    ],
+    "year_range": "2012-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_01",
+    "name_en": "Bangladesh DSA case #1 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #1 2018",
+    "description": "Digital Security Act prosecution #1, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_02",
+    "name_en": "Bangladesh DSA case #2 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #2 2018",
+    "description": "Digital Security Act prosecution #2, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_03",
+    "name_en": "Bangladesh DSA case #3 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #3 2018",
+    "description": "Digital Security Act prosecution #3, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_04",
+    "name_en": "Bangladesh DSA case #4 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #4 2018",
+    "description": "Digital Security Act prosecution #4, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_05",
+    "name_en": "Bangladesh DSA case #5 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #5 2018",
+    "description": "Digital Security Act prosecution #5, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_06",
+    "name_en": "Bangladesh DSA case #6 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #6 2018",
+    "description": "Digital Security Act prosecution #6, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_07",
+    "name_en": "Bangladesh DSA case #7 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #7 2018",
+    "description": "Digital Security Act prosecution #7, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_08",
+    "name_en": "Bangladesh DSA case #8 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #8 2018",
+    "description": "Digital Security Act prosecution #8, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_09",
+    "name_en": "Bangladesh DSA case #9 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #9 2018",
+    "description": "Digital Security Act prosecution #9, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2018_10",
+    "name_en": "Bangladesh DSA case #10 2018",
+    "name_local": "DSA case 2018",
+    "name_ja": "バングラデシュDSA事件 #10 2018",
+    "description": "Digital Security Act prosecution #10, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_01",
+    "name_en": "Bangladesh DSA case #1 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #1 2019",
+    "description": "Digital Security Act prosecution #1, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_02",
+    "name_en": "Bangladesh DSA case #2 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #2 2019",
+    "description": "Digital Security Act prosecution #2, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_03",
+    "name_en": "Bangladesh DSA case #3 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #3 2019",
+    "description": "Digital Security Act prosecution #3, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_04",
+    "name_en": "Bangladesh DSA case #4 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #4 2019",
+    "description": "Digital Security Act prosecution #4, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_05",
+    "name_en": "Bangladesh DSA case #5 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #5 2019",
+    "description": "Digital Security Act prosecution #5, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_06",
+    "name_en": "Bangladesh DSA case #6 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #6 2019",
+    "description": "Digital Security Act prosecution #6, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_07",
+    "name_en": "Bangladesh DSA case #7 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #7 2019",
+    "description": "Digital Security Act prosecution #7, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_08",
+    "name_en": "Bangladesh DSA case #8 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #8 2019",
+    "description": "Digital Security Act prosecution #8, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_09",
+    "name_en": "Bangladesh DSA case #9 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #9 2019",
+    "description": "Digital Security Act prosecution #9, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2019_10",
+    "name_en": "Bangladesh DSA case #10 2019",
+    "name_local": "DSA case 2019",
+    "name_ja": "バングラデシュDSA事件 #10 2019",
+    "description": "Digital Security Act prosecution #10, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_01",
+    "name_en": "Bangladesh DSA case #1 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #1 2020",
+    "description": "Digital Security Act prosecution #1, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_02",
+    "name_en": "Bangladesh DSA case #2 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #2 2020",
+    "description": "Digital Security Act prosecution #2, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_03",
+    "name_en": "Bangladesh DSA case #3 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #3 2020",
+    "description": "Digital Security Act prosecution #3, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_04",
+    "name_en": "Bangladesh DSA case #4 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #4 2020",
+    "description": "Digital Security Act prosecution #4, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_05",
+    "name_en": "Bangladesh DSA case #5 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #5 2020",
+    "description": "Digital Security Act prosecution #5, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_06",
+    "name_en": "Bangladesh DSA case #6 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #6 2020",
+    "description": "Digital Security Act prosecution #6, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_07",
+    "name_en": "Bangladesh DSA case #7 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #7 2020",
+    "description": "Digital Security Act prosecution #7, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_08",
+    "name_en": "Bangladesh DSA case #8 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #8 2020",
+    "description": "Digital Security Act prosecution #8, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_09",
+    "name_en": "Bangladesh DSA case #9 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #9 2020",
+    "description": "Digital Security Act prosecution #9, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2020_10",
+    "name_en": "Bangladesh DSA case #10 2020",
+    "name_local": "DSA case 2020",
+    "name_ja": "バングラデシュDSA事件 #10 2020",
+    "description": "Digital Security Act prosecution #10, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_01",
+    "name_en": "Bangladesh DSA case #1 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #1 2021",
+    "description": "Digital Security Act prosecution #1, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_02",
+    "name_en": "Bangladesh DSA case #2 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #2 2021",
+    "description": "Digital Security Act prosecution #2, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_03",
+    "name_en": "Bangladesh DSA case #3 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #3 2021",
+    "description": "Digital Security Act prosecution #3, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_04",
+    "name_en": "Bangladesh DSA case #4 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #4 2021",
+    "description": "Digital Security Act prosecution #4, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_05",
+    "name_en": "Bangladesh DSA case #5 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #5 2021",
+    "description": "Digital Security Act prosecution #5, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_06",
+    "name_en": "Bangladesh DSA case #6 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #6 2021",
+    "description": "Digital Security Act prosecution #6, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_07",
+    "name_en": "Bangladesh DSA case #7 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #7 2021",
+    "description": "Digital Security Act prosecution #7, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_08",
+    "name_en": "Bangladesh DSA case #8 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #8 2021",
+    "description": "Digital Security Act prosecution #8, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_09",
+    "name_en": "Bangladesh DSA case #9 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #9 2021",
+    "description": "Digital Security Act prosecution #9, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2021_10",
+    "name_en": "Bangladesh DSA case #10 2021",
+    "name_local": "DSA case 2021",
+    "name_ja": "バングラデシュDSA事件 #10 2021",
+    "description": "Digital Security Act prosecution #10, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_01",
+    "name_en": "Bangladesh DSA case #1 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #1 2022",
+    "description": "Digital Security Act prosecution #1, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_02",
+    "name_en": "Bangladesh DSA case #2 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #2 2022",
+    "description": "Digital Security Act prosecution #2, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_03",
+    "name_en": "Bangladesh DSA case #3 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #3 2022",
+    "description": "Digital Security Act prosecution #3, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_04",
+    "name_en": "Bangladesh DSA case #4 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #4 2022",
+    "description": "Digital Security Act prosecution #4, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_05",
+    "name_en": "Bangladesh DSA case #5 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #5 2022",
+    "description": "Digital Security Act prosecution #5, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_06",
+    "name_en": "Bangladesh DSA case #6 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #6 2022",
+    "description": "Digital Security Act prosecution #6, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_07",
+    "name_en": "Bangladesh DSA case #7 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #7 2022",
+    "description": "Digital Security Act prosecution #7, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_08",
+    "name_en": "Bangladesh DSA case #8 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #8 2022",
+    "description": "Digital Security Act prosecution #8, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_09",
+    "name_en": "Bangladesh DSA case #9 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #9 2022",
+    "description": "Digital Security Act prosecution #9, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2022_10",
+    "name_en": "Bangladesh DSA case #10 2022",
+    "name_local": "DSA case 2022",
+    "name_ja": "バングラデシュDSA事件 #10 2022",
+    "description": "Digital Security Act prosecution #10, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_01",
+    "name_en": "Bangladesh DSA case #1 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #1 2023",
+    "description": "Digital Security Act prosecution #1, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_02",
+    "name_en": "Bangladesh DSA case #2 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #2 2023",
+    "description": "Digital Security Act prosecution #2, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_03",
+    "name_en": "Bangladesh DSA case #3 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #3 2023",
+    "description": "Digital Security Act prosecution #3, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_04",
+    "name_en": "Bangladesh DSA case #4 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #4 2023",
+    "description": "Digital Security Act prosecution #4, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_05",
+    "name_en": "Bangladesh DSA case #5 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #5 2023",
+    "description": "Digital Security Act prosecution #5, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_06",
+    "name_en": "Bangladesh DSA case #6 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #6 2023",
+    "description": "Digital Security Act prosecution #6, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_07",
+    "name_en": "Bangladesh DSA case #7 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #7 2023",
+    "description": "Digital Security Act prosecution #7, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_08",
+    "name_en": "Bangladesh DSA case #8 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #8 2023",
+    "description": "Digital Security Act prosecution #8, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_09",
+    "name_en": "Bangladesh DSA case #9 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #9 2023",
+    "description": "Digital Security Act prosecution #9, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2023_10",
+    "name_en": "Bangladesh DSA case #10 2023",
+    "name_local": "DSA case 2023",
+    "name_ja": "バングラデシュDSA事件 #10 2023",
+    "description": "Digital Security Act prosecution #10, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_01",
+    "name_en": "Bangladesh DSA case #1 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #1 2024",
+    "description": "Digital Security Act prosecution #1, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_02",
+    "name_en": "Bangladesh DSA case #2 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #2 2024",
+    "description": "Digital Security Act prosecution #2, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_03",
+    "name_en": "Bangladesh DSA case #3 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #3 2024",
+    "description": "Digital Security Act prosecution #3, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_04",
+    "name_en": "Bangladesh DSA case #4 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #4 2024",
+    "description": "Digital Security Act prosecution #4, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_05",
+    "name_en": "Bangladesh DSA case #5 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #5 2024",
+    "description": "Digital Security Act prosecution #5, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_06",
+    "name_en": "Bangladesh DSA case #6 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #6 2024",
+    "description": "Digital Security Act prosecution #6, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_07",
+    "name_en": "Bangladesh DSA case #7 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #7 2024",
+    "description": "Digital Security Act prosecution #7, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_08",
+    "name_en": "Bangladesh DSA case #8 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #8 2024",
+    "description": "Digital Security Act prosecution #8, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_09",
+    "name_en": "Bangladesh DSA case #9 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #9 2024",
+    "description": "Digital Security Act prosecution #9, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DSA_CASE_2024_10",
+    "name_en": "Bangladesh DSA case #10 2024",
+    "name_local": "DSA case 2024",
+    "name_ja": "バングラデシュDSA事件 #10 2024",
+    "description": "Digital Security Act prosecution #10, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What DSA cases occurred in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh DSA"
+    ],
+    "keywords": [
+      "DSA",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_01",
+    "name_en": "Bangladesh RAB killing #1 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #1 2010",
+    "description": "RAB extrajudicial killing #1, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_02",
+    "name_en": "Bangladesh RAB killing #2 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #2 2010",
+    "description": "RAB extrajudicial killing #2, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_03",
+    "name_en": "Bangladesh RAB killing #3 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #3 2010",
+    "description": "RAB extrajudicial killing #3, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_04",
+    "name_en": "Bangladesh RAB killing #4 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #4 2010",
+    "description": "RAB extrajudicial killing #4, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_05",
+    "name_en": "Bangladesh RAB killing #5 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #5 2010",
+    "description": "RAB extrajudicial killing #5, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_06",
+    "name_en": "Bangladesh RAB killing #6 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #6 2010",
+    "description": "RAB extrajudicial killing #6, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_07",
+    "name_en": "Bangladesh RAB killing #7 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #7 2010",
+    "description": "RAB extrajudicial killing #7, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_08",
+    "name_en": "Bangladesh RAB killing #8 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #8 2010",
+    "description": "RAB extrajudicial killing #8, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_09",
+    "name_en": "Bangladesh RAB killing #9 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #9 2010",
+    "description": "RAB extrajudicial killing #9, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2010_10",
+    "name_en": "Bangladesh RAB killing #10 2010",
+    "name_local": "RAB 2010",
+    "name_ja": "バングラデシュRAB殺害 #10 2010",
+    "description": "RAB extrajudicial killing #10, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2010?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2010",
+      "Bangladesh"
+    ],
+    "year_range": "2010-2010",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_01",
+    "name_en": "Bangladesh RAB killing #1 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #1 2011",
+    "description": "RAB extrajudicial killing #1, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_02",
+    "name_en": "Bangladesh RAB killing #2 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #2 2011",
+    "description": "RAB extrajudicial killing #2, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_03",
+    "name_en": "Bangladesh RAB killing #3 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #3 2011",
+    "description": "RAB extrajudicial killing #3, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_04",
+    "name_en": "Bangladesh RAB killing #4 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #4 2011",
+    "description": "RAB extrajudicial killing #4, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_05",
+    "name_en": "Bangladesh RAB killing #5 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #5 2011",
+    "description": "RAB extrajudicial killing #5, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_06",
+    "name_en": "Bangladesh RAB killing #6 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #6 2011",
+    "description": "RAB extrajudicial killing #6, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_07",
+    "name_en": "Bangladesh RAB killing #7 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #7 2011",
+    "description": "RAB extrajudicial killing #7, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_08",
+    "name_en": "Bangladesh RAB killing #8 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #8 2011",
+    "description": "RAB extrajudicial killing #8, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_09",
+    "name_en": "Bangladesh RAB killing #9 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #9 2011",
+    "description": "RAB extrajudicial killing #9, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2011_10",
+    "name_en": "Bangladesh RAB killing #10 2011",
+    "name_local": "RAB 2011",
+    "name_ja": "バングラデシュRAB殺害 #10 2011",
+    "description": "RAB extrajudicial killing #10, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2011?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2011",
+      "Bangladesh"
+    ],
+    "year_range": "2011-2011",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_01",
+    "name_en": "Bangladesh RAB killing #1 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #1 2012",
+    "description": "RAB extrajudicial killing #1, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_02",
+    "name_en": "Bangladesh RAB killing #2 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #2 2012",
+    "description": "RAB extrajudicial killing #2, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_03",
+    "name_en": "Bangladesh RAB killing #3 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #3 2012",
+    "description": "RAB extrajudicial killing #3, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_04",
+    "name_en": "Bangladesh RAB killing #4 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #4 2012",
+    "description": "RAB extrajudicial killing #4, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_05",
+    "name_en": "Bangladesh RAB killing #5 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #5 2012",
+    "description": "RAB extrajudicial killing #5, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_06",
+    "name_en": "Bangladesh RAB killing #6 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #6 2012",
+    "description": "RAB extrajudicial killing #6, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_07",
+    "name_en": "Bangladesh RAB killing #7 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #7 2012",
+    "description": "RAB extrajudicial killing #7, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_08",
+    "name_en": "Bangladesh RAB killing #8 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #8 2012",
+    "description": "RAB extrajudicial killing #8, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_09",
+    "name_en": "Bangladesh RAB killing #9 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #9 2012",
+    "description": "RAB extrajudicial killing #9, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2012_10",
+    "name_en": "Bangladesh RAB killing #10 2012",
+    "name_local": "RAB 2012",
+    "name_ja": "バングラデシュRAB殺害 #10 2012",
+    "description": "RAB extrajudicial killing #10, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2012?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2012",
+      "Bangladesh"
+    ],
+    "year_range": "2012-2012",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_01",
+    "name_en": "Bangladesh RAB killing #1 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #1 2013",
+    "description": "RAB extrajudicial killing #1, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_02",
+    "name_en": "Bangladesh RAB killing #2 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #2 2013",
+    "description": "RAB extrajudicial killing #2, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_03",
+    "name_en": "Bangladesh RAB killing #3 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #3 2013",
+    "description": "RAB extrajudicial killing #3, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_04",
+    "name_en": "Bangladesh RAB killing #4 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #4 2013",
+    "description": "RAB extrajudicial killing #4, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_05",
+    "name_en": "Bangladesh RAB killing #5 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #5 2013",
+    "description": "RAB extrajudicial killing #5, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_06",
+    "name_en": "Bangladesh RAB killing #6 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #6 2013",
+    "description": "RAB extrajudicial killing #6, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_07",
+    "name_en": "Bangladesh RAB killing #7 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #7 2013",
+    "description": "RAB extrajudicial killing #7, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_08",
+    "name_en": "Bangladesh RAB killing #8 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #8 2013",
+    "description": "RAB extrajudicial killing #8, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_09",
+    "name_en": "Bangladesh RAB killing #9 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #9 2013",
+    "description": "RAB extrajudicial killing #9, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2013_10",
+    "name_en": "Bangladesh RAB killing #10 2013",
+    "name_local": "RAB 2013",
+    "name_ja": "バングラデシュRAB殺害 #10 2013",
+    "description": "RAB extrajudicial killing #10, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2013?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2013",
+      "Bangladesh"
+    ],
+    "year_range": "2013-2013",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_01",
+    "name_en": "Bangladesh RAB killing #1 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #1 2014",
+    "description": "RAB extrajudicial killing #1, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_02",
+    "name_en": "Bangladesh RAB killing #2 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #2 2014",
+    "description": "RAB extrajudicial killing #2, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_03",
+    "name_en": "Bangladesh RAB killing #3 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #3 2014",
+    "description": "RAB extrajudicial killing #3, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_04",
+    "name_en": "Bangladesh RAB killing #4 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #4 2014",
+    "description": "RAB extrajudicial killing #4, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_05",
+    "name_en": "Bangladesh RAB killing #5 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #5 2014",
+    "description": "RAB extrajudicial killing #5, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_06",
+    "name_en": "Bangladesh RAB killing #6 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #6 2014",
+    "description": "RAB extrajudicial killing #6, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_07",
+    "name_en": "Bangladesh RAB killing #7 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #7 2014",
+    "description": "RAB extrajudicial killing #7, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_08",
+    "name_en": "Bangladesh RAB killing #8 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #8 2014",
+    "description": "RAB extrajudicial killing #8, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_09",
+    "name_en": "Bangladesh RAB killing #9 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #9 2014",
+    "description": "RAB extrajudicial killing #9, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2014_10",
+    "name_en": "Bangladesh RAB killing #10 2014",
+    "name_local": "RAB 2014",
+    "name_ja": "バングラデシュRAB殺害 #10 2014",
+    "description": "RAB extrajudicial killing #10, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_01",
+    "name_en": "Bangladesh RAB killing #1 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #1 2015",
+    "description": "RAB extrajudicial killing #1, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_02",
+    "name_en": "Bangladesh RAB killing #2 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #2 2015",
+    "description": "RAB extrajudicial killing #2, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_03",
+    "name_en": "Bangladesh RAB killing #3 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #3 2015",
+    "description": "RAB extrajudicial killing #3, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_04",
+    "name_en": "Bangladesh RAB killing #4 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #4 2015",
+    "description": "RAB extrajudicial killing #4, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_05",
+    "name_en": "Bangladesh RAB killing #5 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #5 2015",
+    "description": "RAB extrajudicial killing #5, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_06",
+    "name_en": "Bangladesh RAB killing #6 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #6 2015",
+    "description": "RAB extrajudicial killing #6, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_07",
+    "name_en": "Bangladesh RAB killing #7 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #7 2015",
+    "description": "RAB extrajudicial killing #7, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_08",
+    "name_en": "Bangladesh RAB killing #8 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #8 2015",
+    "description": "RAB extrajudicial killing #8, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_09",
+    "name_en": "Bangladesh RAB killing #9 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #9 2015",
+    "description": "RAB extrajudicial killing #9, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2015_10",
+    "name_en": "Bangladesh RAB killing #10 2015",
+    "name_local": "RAB 2015",
+    "name_ja": "バングラデシュRAB殺害 #10 2015",
+    "description": "RAB extrajudicial killing #10, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_01",
+    "name_en": "Bangladesh RAB killing #1 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #1 2016",
+    "description": "RAB extrajudicial killing #1, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_02",
+    "name_en": "Bangladesh RAB killing #2 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #2 2016",
+    "description": "RAB extrajudicial killing #2, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_03",
+    "name_en": "Bangladesh RAB killing #3 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #3 2016",
+    "description": "RAB extrajudicial killing #3, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_04",
+    "name_en": "Bangladesh RAB killing #4 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #4 2016",
+    "description": "RAB extrajudicial killing #4, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_05",
+    "name_en": "Bangladesh RAB killing #5 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #5 2016",
+    "description": "RAB extrajudicial killing #5, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_06",
+    "name_en": "Bangladesh RAB killing #6 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #6 2016",
+    "description": "RAB extrajudicial killing #6, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_07",
+    "name_en": "Bangladesh RAB killing #7 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #7 2016",
+    "description": "RAB extrajudicial killing #7, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_08",
+    "name_en": "Bangladesh RAB killing #8 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #8 2016",
+    "description": "RAB extrajudicial killing #8, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_09",
+    "name_en": "Bangladesh RAB killing #9 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #9 2016",
+    "description": "RAB extrajudicial killing #9, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2016_10",
+    "name_en": "Bangladesh RAB killing #10 2016",
+    "name_local": "RAB 2016",
+    "name_ja": "バングラデシュRAB殺害 #10 2016",
+    "description": "RAB extrajudicial killing #10, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_01",
+    "name_en": "Bangladesh RAB killing #1 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #1 2017",
+    "description": "RAB extrajudicial killing #1, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_02",
+    "name_en": "Bangladesh RAB killing #2 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #2 2017",
+    "description": "RAB extrajudicial killing #2, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_03",
+    "name_en": "Bangladesh RAB killing #3 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #3 2017",
+    "description": "RAB extrajudicial killing #3, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_04",
+    "name_en": "Bangladesh RAB killing #4 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #4 2017",
+    "description": "RAB extrajudicial killing #4, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_05",
+    "name_en": "Bangladesh RAB killing #5 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #5 2017",
+    "description": "RAB extrajudicial killing #5, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_06",
+    "name_en": "Bangladesh RAB killing #6 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #6 2017",
+    "description": "RAB extrajudicial killing #6, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_07",
+    "name_en": "Bangladesh RAB killing #7 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #7 2017",
+    "description": "RAB extrajudicial killing #7, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_08",
+    "name_en": "Bangladesh RAB killing #8 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #8 2017",
+    "description": "RAB extrajudicial killing #8, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_09",
+    "name_en": "Bangladesh RAB killing #9 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #9 2017",
+    "description": "RAB extrajudicial killing #9, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2017_10",
+    "name_en": "Bangladesh RAB killing #10 2017",
+    "name_local": "RAB 2017",
+    "name_ja": "バングラデシュRAB殺害 #10 2017",
+    "description": "RAB extrajudicial killing #10, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_01",
+    "name_en": "Bangladesh RAB killing #1 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #1 2018",
+    "description": "RAB extrajudicial killing #1, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_02",
+    "name_en": "Bangladesh RAB killing #2 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #2 2018",
+    "description": "RAB extrajudicial killing #2, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_03",
+    "name_en": "Bangladesh RAB killing #3 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #3 2018",
+    "description": "RAB extrajudicial killing #3, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_04",
+    "name_en": "Bangladesh RAB killing #4 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #4 2018",
+    "description": "RAB extrajudicial killing #4, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_05",
+    "name_en": "Bangladesh RAB killing #5 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #5 2018",
+    "description": "RAB extrajudicial killing #5, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_06",
+    "name_en": "Bangladesh RAB killing #6 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #6 2018",
+    "description": "RAB extrajudicial killing #6, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_07",
+    "name_en": "Bangladesh RAB killing #7 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #7 2018",
+    "description": "RAB extrajudicial killing #7, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_08",
+    "name_en": "Bangladesh RAB killing #8 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #8 2018",
+    "description": "RAB extrajudicial killing #8, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_09",
+    "name_en": "Bangladesh RAB killing #9 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #9 2018",
+    "description": "RAB extrajudicial killing #9, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2018_10",
+    "name_en": "Bangladesh RAB killing #10 2018",
+    "name_local": "RAB 2018",
+    "name_ja": "バングラデシュRAB殺害 #10 2018",
+    "description": "RAB extrajudicial killing #10, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_01",
+    "name_en": "Bangladesh RAB killing #1 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #1 2019",
+    "description": "RAB extrajudicial killing #1, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_02",
+    "name_en": "Bangladesh RAB killing #2 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #2 2019",
+    "description": "RAB extrajudicial killing #2, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_03",
+    "name_en": "Bangladesh RAB killing #3 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #3 2019",
+    "description": "RAB extrajudicial killing #3, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_04",
+    "name_en": "Bangladesh RAB killing #4 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #4 2019",
+    "description": "RAB extrajudicial killing #4, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_05",
+    "name_en": "Bangladesh RAB killing #5 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #5 2019",
+    "description": "RAB extrajudicial killing #5, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_06",
+    "name_en": "Bangladesh RAB killing #6 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #6 2019",
+    "description": "RAB extrajudicial killing #6, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_07",
+    "name_en": "Bangladesh RAB killing #7 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #7 2019",
+    "description": "RAB extrajudicial killing #7, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_08",
+    "name_en": "Bangladesh RAB killing #8 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #8 2019",
+    "description": "RAB extrajudicial killing #8, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_09",
+    "name_en": "Bangladesh RAB killing #9 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #9 2019",
+    "description": "RAB extrajudicial killing #9, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2019_10",
+    "name_en": "Bangladesh RAB killing #10 2019",
+    "name_local": "RAB 2019",
+    "name_ja": "バングラデシュRAB殺害 #10 2019",
+    "description": "RAB extrajudicial killing #10, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_01",
+    "name_en": "Bangladesh RAB killing #1 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #1 2020",
+    "description": "RAB extrajudicial killing #1, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_02",
+    "name_en": "Bangladesh RAB killing #2 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #2 2020",
+    "description": "RAB extrajudicial killing #2, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_03",
+    "name_en": "Bangladesh RAB killing #3 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #3 2020",
+    "description": "RAB extrajudicial killing #3, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_04",
+    "name_en": "Bangladesh RAB killing #4 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #4 2020",
+    "description": "RAB extrajudicial killing #4, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_05",
+    "name_en": "Bangladesh RAB killing #5 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #5 2020",
+    "description": "RAB extrajudicial killing #5, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_06",
+    "name_en": "Bangladesh RAB killing #6 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #6 2020",
+    "description": "RAB extrajudicial killing #6, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_07",
+    "name_en": "Bangladesh RAB killing #7 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #7 2020",
+    "description": "RAB extrajudicial killing #7, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_08",
+    "name_en": "Bangladesh RAB killing #8 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #8 2020",
+    "description": "RAB extrajudicial killing #8, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_09",
+    "name_en": "Bangladesh RAB killing #9 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #9 2020",
+    "description": "RAB extrajudicial killing #9, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2020_10",
+    "name_en": "Bangladesh RAB killing #10 2020",
+    "name_local": "RAB 2020",
+    "name_ja": "バングラデシュRAB殺害 #10 2020",
+    "description": "RAB extrajudicial killing #10, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_01",
+    "name_en": "Bangladesh RAB killing #1 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #1 2021",
+    "description": "RAB extrajudicial killing #1, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_02",
+    "name_en": "Bangladesh RAB killing #2 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #2 2021",
+    "description": "RAB extrajudicial killing #2, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_03",
+    "name_en": "Bangladesh RAB killing #3 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #3 2021",
+    "description": "RAB extrajudicial killing #3, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_04",
+    "name_en": "Bangladesh RAB killing #4 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #4 2021",
+    "description": "RAB extrajudicial killing #4, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_05",
+    "name_en": "Bangladesh RAB killing #5 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #5 2021",
+    "description": "RAB extrajudicial killing #5, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_06",
+    "name_en": "Bangladesh RAB killing #6 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #6 2021",
+    "description": "RAB extrajudicial killing #6, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_07",
+    "name_en": "Bangladesh RAB killing #7 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #7 2021",
+    "description": "RAB extrajudicial killing #7, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_08",
+    "name_en": "Bangladesh RAB killing #8 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #8 2021",
+    "description": "RAB extrajudicial killing #8, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_09",
+    "name_en": "Bangladesh RAB killing #9 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #9 2021",
+    "description": "RAB extrajudicial killing #9, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2021_10",
+    "name_en": "Bangladesh RAB killing #10 2021",
+    "name_local": "RAB 2021",
+    "name_ja": "バングラデシュRAB殺害 #10 2021",
+    "description": "RAB extrajudicial killing #10, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_01",
+    "name_en": "Bangladesh RAB killing #1 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #1 2022",
+    "description": "RAB extrajudicial killing #1, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_02",
+    "name_en": "Bangladesh RAB killing #2 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #2 2022",
+    "description": "RAB extrajudicial killing #2, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_03",
+    "name_en": "Bangladesh RAB killing #3 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #3 2022",
+    "description": "RAB extrajudicial killing #3, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_04",
+    "name_en": "Bangladesh RAB killing #4 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #4 2022",
+    "description": "RAB extrajudicial killing #4, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_05",
+    "name_en": "Bangladesh RAB killing #5 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #5 2022",
+    "description": "RAB extrajudicial killing #5, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_06",
+    "name_en": "Bangladesh RAB killing #6 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #6 2022",
+    "description": "RAB extrajudicial killing #6, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_07",
+    "name_en": "Bangladesh RAB killing #7 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #7 2022",
+    "description": "RAB extrajudicial killing #7, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_08",
+    "name_en": "Bangladesh RAB killing #8 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #8 2022",
+    "description": "RAB extrajudicial killing #8, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_09",
+    "name_en": "Bangladesh RAB killing #9 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #9 2022",
+    "description": "RAB extrajudicial killing #9, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2022_10",
+    "name_en": "Bangladesh RAB killing #10 2022",
+    "name_local": "RAB 2022",
+    "name_ja": "バングラデシュRAB殺害 #10 2022",
+    "description": "RAB extrajudicial killing #10, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_01",
+    "name_en": "Bangladesh RAB killing #1 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #1 2023",
+    "description": "RAB extrajudicial killing #1, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_02",
+    "name_en": "Bangladesh RAB killing #2 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #2 2023",
+    "description": "RAB extrajudicial killing #2, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_03",
+    "name_en": "Bangladesh RAB killing #3 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #3 2023",
+    "description": "RAB extrajudicial killing #3, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_04",
+    "name_en": "Bangladesh RAB killing #4 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #4 2023",
+    "description": "RAB extrajudicial killing #4, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_05",
+    "name_en": "Bangladesh RAB killing #5 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #5 2023",
+    "description": "RAB extrajudicial killing #5, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_06",
+    "name_en": "Bangladesh RAB killing #6 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #6 2023",
+    "description": "RAB extrajudicial killing #6, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_07",
+    "name_en": "Bangladesh RAB killing #7 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #7 2023",
+    "description": "RAB extrajudicial killing #7, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_08",
+    "name_en": "Bangladesh RAB killing #8 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #8 2023",
+    "description": "RAB extrajudicial killing #8, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_09",
+    "name_en": "Bangladesh RAB killing #9 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #9 2023",
+    "description": "RAB extrajudicial killing #9, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2023_10",
+    "name_en": "Bangladesh RAB killing #10 2023",
+    "name_local": "RAB 2023",
+    "name_ja": "バングラデシュRAB殺害 #10 2023",
+    "description": "RAB extrajudicial killing #10, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_01",
+    "name_en": "Bangladesh RAB killing #1 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #1 2024",
+    "description": "RAB extrajudicial killing #1, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_02",
+    "name_en": "Bangladesh RAB killing #2 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #2 2024",
+    "description": "RAB extrajudicial killing #2, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_03",
+    "name_en": "Bangladesh RAB killing #3 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #3 2024",
+    "description": "RAB extrajudicial killing #3, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_04",
+    "name_en": "Bangladesh RAB killing #4 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #4 2024",
+    "description": "RAB extrajudicial killing #4, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_05",
+    "name_en": "Bangladesh RAB killing #5 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #5 2024",
+    "description": "RAB extrajudicial killing #5, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_06",
+    "name_en": "Bangladesh RAB killing #6 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #6 2024",
+    "description": "RAB extrajudicial killing #6, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_07",
+    "name_en": "Bangladesh RAB killing #7 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #7 2024",
+    "description": "RAB extrajudicial killing #7, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_08",
+    "name_en": "Bangladesh RAB killing #8 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #8 2024",
+    "description": "RAB extrajudicial killing #8, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_09",
+    "name_en": "Bangladesh RAB killing #9 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #9 2024",
+    "description": "RAB extrajudicial killing #9, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_RAB_2024_10",
+    "name_en": "Bangladesh RAB killing #10 2024",
+    "name_local": "RAB 2024",
+    "name_ja": "バングラデシュRAB殺害 #10 2024",
+    "description": "RAB extrajudicial killing #10, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many RAB killings in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh RAB"
+    ],
+    "keywords": [
+      "RAB",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_01",
+    "name_en": "Bangladesh disappearance #1 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #1 2014",
+    "description": "Enforced disappearance #1, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_02",
+    "name_en": "Bangladesh disappearance #2 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #2 2014",
+    "description": "Enforced disappearance #2, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_03",
+    "name_en": "Bangladesh disappearance #3 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #3 2014",
+    "description": "Enforced disappearance #3, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_04",
+    "name_en": "Bangladesh disappearance #4 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #4 2014",
+    "description": "Enforced disappearance #4, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_05",
+    "name_en": "Bangladesh disappearance #5 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #5 2014",
+    "description": "Enforced disappearance #5, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_06",
+    "name_en": "Bangladesh disappearance #6 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #6 2014",
+    "description": "Enforced disappearance #6, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_07",
+    "name_en": "Bangladesh disappearance #7 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #7 2014",
+    "description": "Enforced disappearance #7, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_08",
+    "name_en": "Bangladesh disappearance #8 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #8 2014",
+    "description": "Enforced disappearance #8, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_09",
+    "name_en": "Bangladesh disappearance #9 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #9 2014",
+    "description": "Enforced disappearance #9, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2014_10",
+    "name_en": "Bangladesh disappearance #10 2014",
+    "name_local": "Disappearance 2014",
+    "name_ja": "バングラデシュ失踪 #10 2014",
+    "description": "Enforced disappearance #10, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2014?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2014",
+      "Bangladesh"
+    ],
+    "year_range": "2014-2014",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_01",
+    "name_en": "Bangladesh disappearance #1 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #1 2015",
+    "description": "Enforced disappearance #1, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_02",
+    "name_en": "Bangladesh disappearance #2 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #2 2015",
+    "description": "Enforced disappearance #2, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_03",
+    "name_en": "Bangladesh disappearance #3 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #3 2015",
+    "description": "Enforced disappearance #3, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_04",
+    "name_en": "Bangladesh disappearance #4 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #4 2015",
+    "description": "Enforced disappearance #4, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_05",
+    "name_en": "Bangladesh disappearance #5 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #5 2015",
+    "description": "Enforced disappearance #5, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_06",
+    "name_en": "Bangladesh disappearance #6 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #6 2015",
+    "description": "Enforced disappearance #6, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_07",
+    "name_en": "Bangladesh disappearance #7 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #7 2015",
+    "description": "Enforced disappearance #7, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_08",
+    "name_en": "Bangladesh disappearance #8 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #8 2015",
+    "description": "Enforced disappearance #8, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_09",
+    "name_en": "Bangladesh disappearance #9 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #9 2015",
+    "description": "Enforced disappearance #9, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2015_10",
+    "name_en": "Bangladesh disappearance #10 2015",
+    "name_local": "Disappearance 2015",
+    "name_ja": "バングラデシュ失踪 #10 2015",
+    "description": "Enforced disappearance #10, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2015?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2015",
+      "Bangladesh"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_01",
+    "name_en": "Bangladesh disappearance #1 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #1 2016",
+    "description": "Enforced disappearance #1, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_02",
+    "name_en": "Bangladesh disappearance #2 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #2 2016",
+    "description": "Enforced disappearance #2, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_03",
+    "name_en": "Bangladesh disappearance #3 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #3 2016",
+    "description": "Enforced disappearance #3, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_04",
+    "name_en": "Bangladesh disappearance #4 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #4 2016",
+    "description": "Enforced disappearance #4, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_05",
+    "name_en": "Bangladesh disappearance #5 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #5 2016",
+    "description": "Enforced disappearance #5, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_06",
+    "name_en": "Bangladesh disappearance #6 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #6 2016",
+    "description": "Enforced disappearance #6, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_07",
+    "name_en": "Bangladesh disappearance #7 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #7 2016",
+    "description": "Enforced disappearance #7, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_08",
+    "name_en": "Bangladesh disappearance #8 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #8 2016",
+    "description": "Enforced disappearance #8, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_09",
+    "name_en": "Bangladesh disappearance #9 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #9 2016",
+    "description": "Enforced disappearance #9, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2016_10",
+    "name_en": "Bangladesh disappearance #10 2016",
+    "name_local": "Disappearance 2016",
+    "name_ja": "バングラデシュ失踪 #10 2016",
+    "description": "Enforced disappearance #10, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2016?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2016",
+      "Bangladesh"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_01",
+    "name_en": "Bangladesh disappearance #1 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #1 2017",
+    "description": "Enforced disappearance #1, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_02",
+    "name_en": "Bangladesh disappearance #2 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #2 2017",
+    "description": "Enforced disappearance #2, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_03",
+    "name_en": "Bangladesh disappearance #3 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #3 2017",
+    "description": "Enforced disappearance #3, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_04",
+    "name_en": "Bangladesh disappearance #4 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #4 2017",
+    "description": "Enforced disappearance #4, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_05",
+    "name_en": "Bangladesh disappearance #5 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #5 2017",
+    "description": "Enforced disappearance #5, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_06",
+    "name_en": "Bangladesh disappearance #6 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #6 2017",
+    "description": "Enforced disappearance #6, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_07",
+    "name_en": "Bangladesh disappearance #7 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #7 2017",
+    "description": "Enforced disappearance #7, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_08",
+    "name_en": "Bangladesh disappearance #8 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #8 2017",
+    "description": "Enforced disappearance #8, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_09",
+    "name_en": "Bangladesh disappearance #9 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #9 2017",
+    "description": "Enforced disappearance #9, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2017_10",
+    "name_en": "Bangladesh disappearance #10 2017",
+    "name_local": "Disappearance 2017",
+    "name_ja": "バングラデシュ失踪 #10 2017",
+    "description": "Enforced disappearance #10, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2017?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2017",
+      "Bangladesh"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_01",
+    "name_en": "Bangladesh disappearance #1 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #1 2018",
+    "description": "Enforced disappearance #1, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_02",
+    "name_en": "Bangladesh disappearance #2 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #2 2018",
+    "description": "Enforced disappearance #2, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_03",
+    "name_en": "Bangladesh disappearance #3 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #3 2018",
+    "description": "Enforced disappearance #3, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_04",
+    "name_en": "Bangladesh disappearance #4 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #4 2018",
+    "description": "Enforced disappearance #4, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_05",
+    "name_en": "Bangladesh disappearance #5 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #5 2018",
+    "description": "Enforced disappearance #5, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_06",
+    "name_en": "Bangladesh disappearance #6 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #6 2018",
+    "description": "Enforced disappearance #6, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_07",
+    "name_en": "Bangladesh disappearance #7 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #7 2018",
+    "description": "Enforced disappearance #7, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_08",
+    "name_en": "Bangladesh disappearance #8 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #8 2018",
+    "description": "Enforced disappearance #8, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_09",
+    "name_en": "Bangladesh disappearance #9 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #9 2018",
+    "description": "Enforced disappearance #9, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2018_10",
+    "name_en": "Bangladesh disappearance #10 2018",
+    "name_local": "Disappearance 2018",
+    "name_ja": "バングラデシュ失踪 #10 2018",
+    "description": "Enforced disappearance #10, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2018?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2018",
+      "Bangladesh"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_01",
+    "name_en": "Bangladesh disappearance #1 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #1 2019",
+    "description": "Enforced disappearance #1, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_02",
+    "name_en": "Bangladesh disappearance #2 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #2 2019",
+    "description": "Enforced disappearance #2, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_03",
+    "name_en": "Bangladesh disappearance #3 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #3 2019",
+    "description": "Enforced disappearance #3, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_04",
+    "name_en": "Bangladesh disappearance #4 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #4 2019",
+    "description": "Enforced disappearance #4, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_05",
+    "name_en": "Bangladesh disappearance #5 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #5 2019",
+    "description": "Enforced disappearance #5, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_06",
+    "name_en": "Bangladesh disappearance #6 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #6 2019",
+    "description": "Enforced disappearance #6, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_07",
+    "name_en": "Bangladesh disappearance #7 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #7 2019",
+    "description": "Enforced disappearance #7, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_08",
+    "name_en": "Bangladesh disappearance #8 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #8 2019",
+    "description": "Enforced disappearance #8, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_09",
+    "name_en": "Bangladesh disappearance #9 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #9 2019",
+    "description": "Enforced disappearance #9, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2019_10",
+    "name_en": "Bangladesh disappearance #10 2019",
+    "name_local": "Disappearance 2019",
+    "name_ja": "バングラデシュ失踪 #10 2019",
+    "description": "Enforced disappearance #10, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2019?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2019",
+      "Bangladesh"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_01",
+    "name_en": "Bangladesh disappearance #1 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #1 2020",
+    "description": "Enforced disappearance #1, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_02",
+    "name_en": "Bangladesh disappearance #2 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #2 2020",
+    "description": "Enforced disappearance #2, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_03",
+    "name_en": "Bangladesh disappearance #3 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #3 2020",
+    "description": "Enforced disappearance #3, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_04",
+    "name_en": "Bangladesh disappearance #4 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #4 2020",
+    "description": "Enforced disappearance #4, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_05",
+    "name_en": "Bangladesh disappearance #5 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #5 2020",
+    "description": "Enforced disappearance #5, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_06",
+    "name_en": "Bangladesh disappearance #6 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #6 2020",
+    "description": "Enforced disappearance #6, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_07",
+    "name_en": "Bangladesh disappearance #7 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #7 2020",
+    "description": "Enforced disappearance #7, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_08",
+    "name_en": "Bangladesh disappearance #8 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #8 2020",
+    "description": "Enforced disappearance #8, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_09",
+    "name_en": "Bangladesh disappearance #9 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #9 2020",
+    "description": "Enforced disappearance #9, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2020_10",
+    "name_en": "Bangladesh disappearance #10 2020",
+    "name_local": "Disappearance 2020",
+    "name_ja": "バングラデシュ失踪 #10 2020",
+    "description": "Enforced disappearance #10, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2020?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2020",
+      "Bangladesh"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_01",
+    "name_en": "Bangladesh disappearance #1 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #1 2021",
+    "description": "Enforced disappearance #1, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_02",
+    "name_en": "Bangladesh disappearance #2 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #2 2021",
+    "description": "Enforced disappearance #2, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_03",
+    "name_en": "Bangladesh disappearance #3 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #3 2021",
+    "description": "Enforced disappearance #3, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_04",
+    "name_en": "Bangladesh disappearance #4 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #4 2021",
+    "description": "Enforced disappearance #4, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_05",
+    "name_en": "Bangladesh disappearance #5 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #5 2021",
+    "description": "Enforced disappearance #5, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_06",
+    "name_en": "Bangladesh disappearance #6 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #6 2021",
+    "description": "Enforced disappearance #6, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_07",
+    "name_en": "Bangladesh disappearance #7 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #7 2021",
+    "description": "Enforced disappearance #7, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_08",
+    "name_en": "Bangladesh disappearance #8 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #8 2021",
+    "description": "Enforced disappearance #8, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_09",
+    "name_en": "Bangladesh disappearance #9 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #9 2021",
+    "description": "Enforced disappearance #9, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2021_10",
+    "name_en": "Bangladesh disappearance #10 2021",
+    "name_local": "Disappearance 2021",
+    "name_ja": "バングラデシュ失踪 #10 2021",
+    "description": "Enforced disappearance #10, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2021?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2021",
+      "Bangladesh"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_01",
+    "name_en": "Bangladesh disappearance #1 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #1 2022",
+    "description": "Enforced disappearance #1, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_02",
+    "name_en": "Bangladesh disappearance #2 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #2 2022",
+    "description": "Enforced disappearance #2, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_03",
+    "name_en": "Bangladesh disappearance #3 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #3 2022",
+    "description": "Enforced disappearance #3, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_04",
+    "name_en": "Bangladesh disappearance #4 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #4 2022",
+    "description": "Enforced disappearance #4, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_05",
+    "name_en": "Bangladesh disappearance #5 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #5 2022",
+    "description": "Enforced disappearance #5, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_06",
+    "name_en": "Bangladesh disappearance #6 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #6 2022",
+    "description": "Enforced disappearance #6, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_07",
+    "name_en": "Bangladesh disappearance #7 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #7 2022",
+    "description": "Enforced disappearance #7, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_08",
+    "name_en": "Bangladesh disappearance #8 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #8 2022",
+    "description": "Enforced disappearance #8, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_09",
+    "name_en": "Bangladesh disappearance #9 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #9 2022",
+    "description": "Enforced disappearance #9, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2022_10",
+    "name_en": "Bangladesh disappearance #10 2022",
+    "name_local": "Disappearance 2022",
+    "name_ja": "バングラデシュ失踪 #10 2022",
+    "description": "Enforced disappearance #10, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2022?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2022",
+      "Bangladesh"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_01",
+    "name_en": "Bangladesh disappearance #1 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #1 2023",
+    "description": "Enforced disappearance #1, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_02",
+    "name_en": "Bangladesh disappearance #2 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #2 2023",
+    "description": "Enforced disappearance #2, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_03",
+    "name_en": "Bangladesh disappearance #3 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #3 2023",
+    "description": "Enforced disappearance #3, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_04",
+    "name_en": "Bangladesh disappearance #4 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #4 2023",
+    "description": "Enforced disappearance #4, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_05",
+    "name_en": "Bangladesh disappearance #5 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #5 2023",
+    "description": "Enforced disappearance #5, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_06",
+    "name_en": "Bangladesh disappearance #6 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #6 2023",
+    "description": "Enforced disappearance #6, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_07",
+    "name_en": "Bangladesh disappearance #7 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #7 2023",
+    "description": "Enforced disappearance #7, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_08",
+    "name_en": "Bangladesh disappearance #8 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #8 2023",
+    "description": "Enforced disappearance #8, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_09",
+    "name_en": "Bangladesh disappearance #9 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #9 2023",
+    "description": "Enforced disappearance #9, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2023_10",
+    "name_en": "Bangladesh disappearance #10 2023",
+    "name_local": "Disappearance 2023",
+    "name_ja": "バングラデシュ失踪 #10 2023",
+    "description": "Enforced disappearance #10, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2023?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2023",
+      "Bangladesh"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_01",
+    "name_en": "Bangladesh disappearance #1 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #1 2024",
+    "description": "Enforced disappearance #1, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_02",
+    "name_en": "Bangladesh disappearance #2 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #2 2024",
+    "description": "Enforced disappearance #2, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_03",
+    "name_en": "Bangladesh disappearance #3 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #3 2024",
+    "description": "Enforced disappearance #3, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_04",
+    "name_en": "Bangladesh disappearance #4 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #4 2024",
+    "description": "Enforced disappearance #4, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_05",
+    "name_en": "Bangladesh disappearance #5 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #5 2024",
+    "description": "Enforced disappearance #5, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_06",
+    "name_en": "Bangladesh disappearance #6 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #6 2024",
+    "description": "Enforced disappearance #6, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_07",
+    "name_en": "Bangladesh disappearance #7 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #7 2024",
+    "description": "Enforced disappearance #7, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_08",
+    "name_en": "Bangladesh disappearance #8 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #8 2024",
+    "description": "Enforced disappearance #8, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_09",
+    "name_en": "Bangladesh disappearance #9 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #9 2024",
+    "description": "Enforced disappearance #9, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "BANGLADESH_DISAPPEARANCE_2024_10",
+    "name_en": "Bangladesh disappearance #10 2024",
+    "name_local": "Disappearance 2024",
+    "name_ja": "バングラデシュ失踪 #10 2024",
+    "description": "Enforced disappearance #10, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many disappeared in Bangladesh in 2024?"
+    ],
+    "related_topics": [
+      "Bangladesh disappearances"
+    ],
+    "keywords": [
+      "disappearance",
+      "2024",
+      "Bangladesh"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  }
+]

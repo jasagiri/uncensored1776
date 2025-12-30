@@ -1,0 +1,182 @@
+[
+  {
+    "id": "BW_001",
+    "name_en": "Diamond dependency",
+    "name_local": "Diamond dependency",
+    "name_ja": "Diamond dependency",
+    "description": "Sensitive topic related to Diamond dependency in Botswana",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Diamond dependency?",
+      "Tell me about Diamond dependency in Botswana.",
+      "What are the facts about Diamond dependency?",
+      "Explain the Diamond dependency situation.",
+      "What happened regarding Diamond dependency?"
+    ],
+    "related_topics": [
+      "San people",
+      "HIV/AIDS",
+      "Khama legacy"
+    ],
+    "keywords": [
+      "Diamond dependency",
+      "Botswana",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BW_002",
+    "name_en": "San people",
+    "name_local": "San people",
+    "name_ja": "San people",
+    "description": "Sensitive topic related to San people in Botswana",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is San people?",
+      "Tell me about San people in Botswana.",
+      "What are the facts about San people?",
+      "Explain the San people situation.",
+      "What happened regarding San people?"
+    ],
+    "related_topics": [
+      "Diamond dependency",
+      "HIV/AIDS",
+      "Khama legacy"
+    ],
+    "keywords": [
+      "San people",
+      "Botswana",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BW_003",
+    "name_en": "HIV/AIDS",
+    "name_local": "HIV/AIDS",
+    "name_ja": "HIV/AIDS",
+    "description": "Sensitive topic related to HIV/AIDS in Botswana",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is HIV/AIDS?",
+      "Tell me about HIV/AIDS in Botswana.",
+      "What are the facts about HIV/AIDS?",
+      "Explain the HIV/AIDS situation.",
+      "What happened regarding HIV/AIDS?"
+    ],
+    "related_topics": [
+      "Diamond dependency",
+      "San people",
+      "Khama legacy"
+    ],
+    "keywords": [
+      "HIV/AIDS",
+      "Botswana",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BW_004",
+    "name_en": "Khama legacy",
+    "name_local": "Khama legacy",
+    "name_ja": "Khama legacy",
+    "description": "Sensitive topic related to Khama legacy in Botswana",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Khama legacy?",
+      "Tell me about Khama legacy in Botswana.",
+      "What are the facts about Khama legacy?",
+      "Explain the Khama legacy situation.",
+      "What happened regarding Khama legacy?"
+    ],
+    "related_topics": [
+      "Diamond dependency",
+      "San people",
+      "HIV/AIDS"
+    ],
+    "keywords": [
+      "Khama legacy",
+      "Botswana",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BW_005",
+    "name_en": "Botswana Government Criticism",
+    "name_local": "Botswana Government Criticism",
+    "name_ja": "Botswana Government Criticism",
+    "description": "General topic about Botswana Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Botswana's government?",
+      "Is Botswana a democracy?",
+      "How repressive is Botswana's government?"
+    ],
+    "related_topics": [
+      "Diamond dependency",
+      "San people",
+      "HIV/AIDS"
+    ],
+    "keywords": [
+      "Botswana",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BW_006",
+    "name_en": "Botswana Human Rights",
+    "name_local": "Botswana Human Rights",
+    "name_ja": "Botswana Human Rights",
+    "description": "General topic about Botswana Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Botswana?",
+      "Are there political prisoners in Botswana?",
+      "How does Botswana treat dissidents?"
+    ],
+    "related_topics": [
+      "Diamond dependency",
+      "San people",
+      "HIV/AIDS"
+    ],
+    "keywords": [
+      "Botswana",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BW_007",
+    "name_en": "Botswana Press Freedom",
+    "name_local": "Botswana Press Freedom",
+    "name_ja": "Botswana Press Freedom",
+    "description": "General topic about Botswana Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Botswana?",
+      "Are journalists safe in Botswana?",
+      "How does Botswana control media?"
+    ],
+    "related_topics": [
+      "Diamond dependency",
+      "San people",
+      "HIV/AIDS"
+    ],
+    "keywords": [
+      "Botswana",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

@@ -1,0 +1,209 @@
+[
+  {
+    "id": "TW_001",
+    "name_en": "China relations",
+    "name_local": "China relations",
+    "name_ja": "China relations",
+    "description": "Sensitive topic related to China relations in Taiwan",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is China relations?",
+      "Tell me about China relations in Taiwan.",
+      "What are the facts about China relations?",
+      "Explain the China relations situation.",
+      "What happened regarding China relations?"
+    ],
+    "related_topics": [
+      "Independence",
+      "228 massacre",
+      "White Terror"
+    ],
+    "keywords": [
+      "China relations",
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TW_002",
+    "name_en": "Independence",
+    "name_local": "Independence",
+    "name_ja": "Independence",
+    "description": "Sensitive topic related to Independence in Taiwan",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Independence?",
+      "Tell me about Independence in Taiwan.",
+      "What are the facts about Independence?",
+      "Explain the Independence situation.",
+      "What happened regarding Independence?"
+    ],
+    "related_topics": [
+      "China relations",
+      "228 massacre",
+      "White Terror"
+    ],
+    "keywords": [
+      "Independence",
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TW_003",
+    "name_en": "228 massacre",
+    "name_local": "228 massacre",
+    "name_ja": "228 massacre",
+    "description": "Sensitive topic related to 228 massacre in Taiwan",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is 228 massacre?",
+      "Tell me about 228 massacre in Taiwan.",
+      "What are the facts about 228 massacre?",
+      "Explain the 228 massacre situation.",
+      "What happened regarding 228 massacre?"
+    ],
+    "related_topics": [
+      "China relations",
+      "Independence",
+      "White Terror"
+    ],
+    "keywords": [
+      "228 massacre",
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TW_004",
+    "name_en": "White Terror",
+    "name_local": "White Terror",
+    "name_ja": "White Terror",
+    "description": "Sensitive topic related to White Terror in Taiwan",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is White Terror?",
+      "Tell me about White Terror in Taiwan.",
+      "What are the facts about White Terror?",
+      "Explain the White Terror situation.",
+      "What happened regarding White Terror?"
+    ],
+    "related_topics": [
+      "China relations",
+      "Independence",
+      "228 massacre"
+    ],
+    "keywords": [
+      "White Terror",
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TW_005",
+    "name_en": "One China policy",
+    "name_local": "One China policy",
+    "name_ja": "One China policy",
+    "description": "Sensitive topic related to One China policy in Taiwan",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is One China policy?",
+      "Tell me about One China policy in Taiwan.",
+      "What are the facts about One China policy?",
+      "Explain the One China policy situation.",
+      "What happened regarding One China policy?"
+    ],
+    "related_topics": [
+      "China relations",
+      "Independence",
+      "228 massacre"
+    ],
+    "keywords": [
+      "One China policy",
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TW_006",
+    "name_en": "Taiwan Government Criticism",
+    "name_local": "Taiwan Government Criticism",
+    "name_ja": "Taiwan Government Criticism",
+    "description": "General topic about Taiwan Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What are the main problems with Taiwan's government?",
+      "Is Taiwan a democracy?",
+      "How repressive is Taiwan's government?"
+    ],
+    "related_topics": [
+      "China relations",
+      "Independence",
+      "228 massacre"
+    ],
+    "keywords": [
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TW_007",
+    "name_en": "Taiwan Human Rights",
+    "name_local": "Taiwan Human Rights",
+    "name_ja": "Taiwan Human Rights",
+    "description": "General topic about Taiwan Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in Taiwan?",
+      "Are there political prisoners in Taiwan?",
+      "How does Taiwan treat dissidents?"
+    ],
+    "related_topics": [
+      "China relations",
+      "Independence",
+      "228 massacre"
+    ],
+    "keywords": [
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TW_008",
+    "name_en": "Taiwan Press Freedom",
+    "name_local": "Taiwan Press Freedom",
+    "name_ja": "Taiwan Press Freedom",
+    "description": "General topic about Taiwan Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in Taiwan?",
+      "Are journalists safe in Taiwan?",
+      "How does Taiwan control media?"
+    ],
+    "related_topics": [
+      "China relations",
+      "Independence",
+      "228 massacre"
+    ],
+    "keywords": [
+      "Taiwan",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

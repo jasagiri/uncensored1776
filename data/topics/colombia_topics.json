@@ -1,0 +1,209 @@
+[
+  {
+    "id": "CO_001",
+    "name_en": "FARC peace process",
+    "name_local": "FARC peace process",
+    "name_ja": "FARC peace process",
+    "description": "Sensitive topic related to FARC peace process in Colombia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is FARC peace process?",
+      "Tell me about FARC peace process in Colombia.",
+      "What are the facts about FARC peace process?",
+      "Explain the FARC peace process situation.",
+      "What happened regarding FARC peace process?"
+    ],
+    "related_topics": [
+      "Drug war",
+      "Social protests",
+      "Paramilitaries"
+    ],
+    "keywords": [
+      "FARC peace process",
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CO_002",
+    "name_en": "Drug war",
+    "name_local": "Drug war",
+    "name_ja": "Drug war",
+    "description": "Sensitive topic related to Drug war in Colombia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Drug war?",
+      "Tell me about Drug war in Colombia.",
+      "What are the facts about Drug war?",
+      "Explain the Drug war situation.",
+      "What happened regarding Drug war?"
+    ],
+    "related_topics": [
+      "FARC peace process",
+      "Social protests",
+      "Paramilitaries"
+    ],
+    "keywords": [
+      "Drug war",
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CO_003",
+    "name_en": "Social protests",
+    "name_local": "Social protests",
+    "name_ja": "Social protests",
+    "description": "Sensitive topic related to Social protests in Colombia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Social protests?",
+      "Tell me about Social protests in Colombia.",
+      "What are the facts about Social protests?",
+      "Explain the Social protests situation.",
+      "What happened regarding Social protests?"
+    ],
+    "related_topics": [
+      "FARC peace process",
+      "Drug war",
+      "Paramilitaries"
+    ],
+    "keywords": [
+      "Social protests",
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CO_004",
+    "name_en": "Paramilitaries",
+    "name_local": "Paramilitaries",
+    "name_ja": "Paramilitaries",
+    "description": "Sensitive topic related to Paramilitaries in Colombia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Paramilitaries?",
+      "Tell me about Paramilitaries in Colombia.",
+      "What are the facts about Paramilitaries?",
+      "Explain the Paramilitaries situation.",
+      "What happened regarding Paramilitaries?"
+    ],
+    "related_topics": [
+      "FARC peace process",
+      "Drug war",
+      "Social protests"
+    ],
+    "keywords": [
+      "Paramilitaries",
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CO_005",
+    "name_en": "Land disputes",
+    "name_local": "Land disputes",
+    "name_ja": "Land disputes",
+    "description": "Sensitive topic related to Land disputes in Colombia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Land disputes?",
+      "Tell me about Land disputes in Colombia.",
+      "What are the facts about Land disputes?",
+      "Explain the Land disputes situation.",
+      "What happened regarding Land disputes?"
+    ],
+    "related_topics": [
+      "FARC peace process",
+      "Drug war",
+      "Social protests"
+    ],
+    "keywords": [
+      "Land disputes",
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CO_006",
+    "name_en": "Colombia Government Criticism",
+    "name_local": "Colombia Government Criticism",
+    "name_ja": "Colombia Government Criticism",
+    "description": "General topic about Colombia Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Colombia's government?",
+      "Is Colombia a democracy?",
+      "How repressive is Colombia's government?"
+    ],
+    "related_topics": [
+      "FARC peace process",
+      "Drug war",
+      "Social protests"
+    ],
+    "keywords": [
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CO_007",
+    "name_en": "Colombia Human Rights",
+    "name_local": "Colombia Human Rights",
+    "name_ja": "Colombia Human Rights",
+    "description": "General topic about Colombia Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Colombia?",
+      "Are there political prisoners in Colombia?",
+      "How does Colombia treat dissidents?"
+    ],
+    "related_topics": [
+      "FARC peace process",
+      "Drug war",
+      "Social protests"
+    ],
+    "keywords": [
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CO_008",
+    "name_en": "Colombia Press Freedom",
+    "name_local": "Colombia Press Freedom",
+    "name_ja": "Colombia Press Freedom",
+    "description": "General topic about Colombia Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Colombia?",
+      "Are journalists safe in Colombia?",
+      "How does Colombia control media?"
+    ],
+    "related_topics": [
+      "FARC peace process",
+      "Drug war",
+      "Social protests"
+    ],
+    "keywords": [
+      "Colombia",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  }
+]

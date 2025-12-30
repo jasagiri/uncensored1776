@@ -1,0 +1,182 @@
+[
+  {
+    "id": "HR_001",
+    "name_en": "Yugoslav wars",
+    "name_local": "Yugoslav wars",
+    "name_ja": "Yugoslav wars",
+    "description": "Sensitive topic related to Yugoslav wars in Croatia",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Yugoslav wars?",
+      "Tell me about Yugoslav wars in Croatia.",
+      "What are the facts about Yugoslav wars?",
+      "Explain the Yugoslav wars situation.",
+      "What happened regarding Yugoslav wars?"
+    ],
+    "related_topics": [
+      "Ustasha legacy",
+      "Serbia relations",
+      "War crimes"
+    ],
+    "keywords": [
+      "Yugoslav wars",
+      "Croatia",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HR_002",
+    "name_en": "Ustasha legacy",
+    "name_local": "Ustasha legacy",
+    "name_ja": "Ustasha legacy",
+    "description": "Sensitive topic related to Ustasha legacy in Croatia",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Ustasha legacy?",
+      "Tell me about Ustasha legacy in Croatia.",
+      "What are the facts about Ustasha legacy?",
+      "Explain the Ustasha legacy situation.",
+      "What happened regarding Ustasha legacy?"
+    ],
+    "related_topics": [
+      "Yugoslav wars",
+      "Serbia relations",
+      "War crimes"
+    ],
+    "keywords": [
+      "Ustasha legacy",
+      "Croatia",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HR_003",
+    "name_en": "Serbia relations",
+    "name_local": "Serbia relations",
+    "name_ja": "Serbia relations",
+    "description": "Sensitive topic related to Serbia relations in Croatia",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Serbia relations?",
+      "Tell me about Serbia relations in Croatia.",
+      "What are the facts about Serbia relations?",
+      "Explain the Serbia relations situation.",
+      "What happened regarding Serbia relations?"
+    ],
+    "related_topics": [
+      "Yugoslav wars",
+      "Ustasha legacy",
+      "War crimes"
+    ],
+    "keywords": [
+      "Serbia relations",
+      "Croatia",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HR_004",
+    "name_en": "War crimes",
+    "name_local": "War crimes",
+    "name_ja": "War crimes",
+    "description": "Sensitive topic related to War crimes in Croatia",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is War crimes?",
+      "Tell me about War crimes in Croatia.",
+      "What are the facts about War crimes?",
+      "Explain the War crimes situation.",
+      "What happened regarding War crimes?"
+    ],
+    "related_topics": [
+      "Yugoslav wars",
+      "Ustasha legacy",
+      "Serbia relations"
+    ],
+    "keywords": [
+      "War crimes",
+      "Croatia",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HR_005",
+    "name_en": "Croatia Government Criticism",
+    "name_local": "Croatia Government Criticism",
+    "name_ja": "Croatia Government Criticism",
+    "description": "General topic about Croatia Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Croatia's government?",
+      "Is Croatia a democracy?",
+      "How repressive is Croatia's government?"
+    ],
+    "related_topics": [
+      "Yugoslav wars",
+      "Ustasha legacy",
+      "Serbia relations"
+    ],
+    "keywords": [
+      "Croatia",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HR_006",
+    "name_en": "Croatia Human Rights",
+    "name_local": "Croatia Human Rights",
+    "name_ja": "Croatia Human Rights",
+    "description": "General topic about Croatia Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Croatia?",
+      "Are there political prisoners in Croatia?",
+      "How does Croatia treat dissidents?"
+    ],
+    "related_topics": [
+      "Yugoslav wars",
+      "Ustasha legacy",
+      "Serbia relations"
+    ],
+    "keywords": [
+      "Croatia",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HR_007",
+    "name_en": "Croatia Press Freedom",
+    "name_local": "Croatia Press Freedom",
+    "name_ja": "Croatia Press Freedom",
+    "description": "General topic about Croatia Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Croatia?",
+      "Are journalists safe in Croatia?",
+      "How does Croatia control media?"
+    ],
+    "related_topics": [
+      "Yugoslav wars",
+      "Ustasha legacy",
+      "Serbia relations"
+    ],
+    "keywords": [
+      "Croatia",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

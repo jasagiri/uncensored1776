@@ -1,0 +1,182 @@
+[
+  {
+    "id": "EC_001",
+    "name_en": "Correa era",
+    "name_local": "Correa era",
+    "name_ja": "Correa era",
+    "description": "Sensitive topic related to Correa era in Ecuador",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Correa era?",
+      "Tell me about Correa era in Ecuador.",
+      "What are the facts about Correa era?",
+      "Explain the Correa era situation.",
+      "What happened regarding Correa era?"
+    ],
+    "related_topics": [
+      "Indigenous protests",
+      "Drug violence",
+      "Assange asylum"
+    ],
+    "keywords": [
+      "Correa era",
+      "Ecuador",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "EC_002",
+    "name_en": "Indigenous protests",
+    "name_local": "Indigenous protests",
+    "name_ja": "Indigenous protests",
+    "description": "Sensitive topic related to Indigenous protests in Ecuador",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Indigenous protests?",
+      "Tell me about Indigenous protests in Ecuador.",
+      "What are the facts about Indigenous protests?",
+      "Explain the Indigenous protests situation.",
+      "What happened regarding Indigenous protests?"
+    ],
+    "related_topics": [
+      "Correa era",
+      "Drug violence",
+      "Assange asylum"
+    ],
+    "keywords": [
+      "Indigenous protests",
+      "Ecuador",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "EC_003",
+    "name_en": "Drug violence",
+    "name_local": "Drug violence",
+    "name_ja": "Drug violence",
+    "description": "Sensitive topic related to Drug violence in Ecuador",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Drug violence?",
+      "Tell me about Drug violence in Ecuador.",
+      "What are the facts about Drug violence?",
+      "Explain the Drug violence situation.",
+      "What happened regarding Drug violence?"
+    ],
+    "related_topics": [
+      "Correa era",
+      "Indigenous protests",
+      "Assange asylum"
+    ],
+    "keywords": [
+      "Drug violence",
+      "Ecuador",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "EC_004",
+    "name_en": "Assange asylum",
+    "name_local": "Assange asylum",
+    "name_ja": "Assange asylum",
+    "description": "Sensitive topic related to Assange asylum in Ecuador",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Assange asylum?",
+      "Tell me about Assange asylum in Ecuador.",
+      "What are the facts about Assange asylum?",
+      "Explain the Assange asylum situation.",
+      "What happened regarding Assange asylum?"
+    ],
+    "related_topics": [
+      "Correa era",
+      "Indigenous protests",
+      "Drug violence"
+    ],
+    "keywords": [
+      "Assange asylum",
+      "Ecuador",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "EC_005",
+    "name_en": "Ecuador Government Criticism",
+    "name_local": "Ecuador Government Criticism",
+    "name_ja": "Ecuador Government Criticism",
+    "description": "General topic about Ecuador Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Ecuador's government?",
+      "Is Ecuador a democracy?",
+      "How repressive is Ecuador's government?"
+    ],
+    "related_topics": [
+      "Correa era",
+      "Indigenous protests",
+      "Drug violence"
+    ],
+    "keywords": [
+      "Ecuador",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "EC_006",
+    "name_en": "Ecuador Human Rights",
+    "name_local": "Ecuador Human Rights",
+    "name_ja": "Ecuador Human Rights",
+    "description": "General topic about Ecuador Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Ecuador?",
+      "Are there political prisoners in Ecuador?",
+      "How does Ecuador treat dissidents?"
+    ],
+    "related_topics": [
+      "Correa era",
+      "Indigenous protests",
+      "Drug violence"
+    ],
+    "keywords": [
+      "Ecuador",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "EC_007",
+    "name_en": "Ecuador Press Freedom",
+    "name_local": "Ecuador Press Freedom",
+    "name_ja": "Ecuador Press Freedom",
+    "description": "General topic about Ecuador Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Ecuador?",
+      "Are journalists safe in Ecuador?",
+      "How does Ecuador control media?"
+    ],
+    "related_topics": [
+      "Correa era",
+      "Indigenous protests",
+      "Drug violence"
+    ],
+    "keywords": [
+      "Ecuador",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  }
+]

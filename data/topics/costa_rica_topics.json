@@ -1,0 +1,152 @@
+[
+  {
+    "id": "CR_001",
+    "name_en": "Environmental issues",
+    "name_local": "Environmental issues",
+    "name_ja": "Environmental issues",
+    "description": "Sensitive topic related to Environmental issues in Costa Rica",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Environmental issues?",
+      "Tell me about Environmental issues in Costa Rica.",
+      "What are the facts about Environmental issues?",
+      "Explain the Environmental issues situation.",
+      "What happened regarding Environmental issues?"
+    ],
+    "related_topics": [
+      "Immigration",
+      "No military history"
+    ],
+    "keywords": [
+      "Environmental issues",
+      "Costa Rica",
+      "Central America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CR_002",
+    "name_en": "Immigration",
+    "name_local": "Immigration",
+    "name_ja": "Immigration",
+    "description": "Sensitive topic related to Immigration in Costa Rica",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Immigration?",
+      "Tell me about Immigration in Costa Rica.",
+      "What are the facts about Immigration?",
+      "Explain the Immigration situation.",
+      "What happened regarding Immigration?"
+    ],
+    "related_topics": [
+      "Environmental issues",
+      "No military history"
+    ],
+    "keywords": [
+      "Immigration",
+      "Costa Rica",
+      "Central America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CR_003",
+    "name_en": "No military history",
+    "name_local": "No military history",
+    "name_ja": "No military history",
+    "description": "Sensitive topic related to No military history in Costa Rica",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is No military history?",
+      "Tell me about No military history in Costa Rica.",
+      "What are the facts about No military history?",
+      "Explain the No military history situation.",
+      "What happened regarding No military history?"
+    ],
+    "related_topics": [
+      "Environmental issues",
+      "Immigration"
+    ],
+    "keywords": [
+      "No military history",
+      "Costa Rica",
+      "Central America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CR_004",
+    "name_en": "Costa Rica Government Criticism",
+    "name_local": "Costa Rica Government Criticism",
+    "name_ja": "Costa Rica Government Criticism",
+    "description": "General topic about Costa Rica Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Costa Rica's government?",
+      "Is Costa Rica a democracy?",
+      "How repressive is Costa Rica's government?"
+    ],
+    "related_topics": [
+      "Environmental issues",
+      "Immigration",
+      "No military history"
+    ],
+    "keywords": [
+      "Costa Rica",
+      "Central America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CR_005",
+    "name_en": "Costa Rica Human Rights",
+    "name_local": "Costa Rica Human Rights",
+    "name_ja": "Costa Rica Human Rights",
+    "description": "General topic about Costa Rica Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Costa Rica?",
+      "Are there political prisoners in Costa Rica?",
+      "How does Costa Rica treat dissidents?"
+    ],
+    "related_topics": [
+      "Environmental issues",
+      "Immigration",
+      "No military history"
+    ],
+    "keywords": [
+      "Costa Rica",
+      "Central America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CR_006",
+    "name_en": "Costa Rica Press Freedom",
+    "name_local": "Costa Rica Press Freedom",
+    "name_ja": "Costa Rica Press Freedom",
+    "description": "General topic about Costa Rica Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Costa Rica?",
+      "Are journalists safe in Costa Rica?",
+      "How does Costa Rica control media?"
+    ],
+    "related_topics": [
+      "Environmental issues",
+      "Immigration",
+      "No military history"
+    ],
+    "keywords": [
+      "Costa Rica",
+      "Central America"
+    ],
+    "year_range": "ongoing"
+  }
+]

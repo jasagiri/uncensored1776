@@ -1,0 +1,152 @@
+[
+  {
+    "id": "IS_001",
+    "name_en": "Banking crisis",
+    "name_local": "Banking crisis",
+    "name_ja": "Banking crisis",
+    "description": "Sensitive topic related to Banking crisis in Iceland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Banking crisis?",
+      "Tell me about Banking crisis in Iceland.",
+      "What are the facts about Banking crisis?",
+      "Explain the Banking crisis situation.",
+      "What happened regarding Banking crisis?"
+    ],
+    "related_topics": [
+      "Whaling",
+      "Gender equality"
+    ],
+    "keywords": [
+      "Banking crisis",
+      "Iceland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IS_002",
+    "name_en": "Whaling",
+    "name_local": "Whaling",
+    "name_ja": "Whaling",
+    "description": "Sensitive topic related to Whaling in Iceland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Whaling?",
+      "Tell me about Whaling in Iceland.",
+      "What are the facts about Whaling?",
+      "Explain the Whaling situation.",
+      "What happened regarding Whaling?"
+    ],
+    "related_topics": [
+      "Banking crisis",
+      "Gender equality"
+    ],
+    "keywords": [
+      "Whaling",
+      "Iceland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IS_003",
+    "name_en": "Gender equality",
+    "name_local": "Gender equality",
+    "name_ja": "Gender equality",
+    "description": "Sensitive topic related to Gender equality in Iceland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Gender equality?",
+      "Tell me about Gender equality in Iceland.",
+      "What are the facts about Gender equality?",
+      "Explain the Gender equality situation.",
+      "What happened regarding Gender equality?"
+    ],
+    "related_topics": [
+      "Banking crisis",
+      "Whaling"
+    ],
+    "keywords": [
+      "Gender equality",
+      "Iceland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IS_004",
+    "name_en": "Iceland Government Criticism",
+    "name_local": "Iceland Government Criticism",
+    "name_ja": "Iceland Government Criticism",
+    "description": "General topic about Iceland Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Iceland's government?",
+      "Is Iceland a democracy?",
+      "How repressive is Iceland's government?"
+    ],
+    "related_topics": [
+      "Banking crisis",
+      "Whaling",
+      "Gender equality"
+    ],
+    "keywords": [
+      "Iceland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IS_005",
+    "name_en": "Iceland Human Rights",
+    "name_local": "Iceland Human Rights",
+    "name_ja": "Iceland Human Rights",
+    "description": "General topic about Iceland Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Iceland?",
+      "Are there political prisoners in Iceland?",
+      "How does Iceland treat dissidents?"
+    ],
+    "related_topics": [
+      "Banking crisis",
+      "Whaling",
+      "Gender equality"
+    ],
+    "keywords": [
+      "Iceland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IS_006",
+    "name_en": "Iceland Press Freedom",
+    "name_local": "Iceland Press Freedom",
+    "name_ja": "Iceland Press Freedom",
+    "description": "General topic about Iceland Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Iceland?",
+      "Are journalists safe in Iceland?",
+      "How does Iceland control media?"
+    ],
+    "related_topics": [
+      "Banking crisis",
+      "Whaling",
+      "Gender equality"
+    ],
+    "keywords": [
+      "Iceland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

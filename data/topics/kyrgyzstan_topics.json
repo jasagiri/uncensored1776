@@ -1,0 +1,182 @@
+[
+  {
+    "id": "KG_001",
+    "name_en": "Political instability",
+    "name_local": "Political instability",
+    "name_ja": "Political instability",
+    "description": "Sensitive topic related to Political instability in Kyrgyzstan",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Political instability?",
+      "Tell me about Political instability in Kyrgyzstan.",
+      "What are the facts about Political instability?",
+      "Explain the Political instability situation.",
+      "What happened regarding Political instability?"
+    ],
+    "related_topics": [
+      "Revolution history",
+      "Ethnic tensions",
+      "Corruption"
+    ],
+    "keywords": [
+      "Political instability",
+      "Kyrgyzstan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KG_002",
+    "name_en": "Revolution history",
+    "name_local": "Revolution history",
+    "name_ja": "Revolution history",
+    "description": "Sensitive topic related to Revolution history in Kyrgyzstan",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Revolution history?",
+      "Tell me about Revolution history in Kyrgyzstan.",
+      "What are the facts about Revolution history?",
+      "Explain the Revolution history situation.",
+      "What happened regarding Revolution history?"
+    ],
+    "related_topics": [
+      "Political instability",
+      "Ethnic tensions",
+      "Corruption"
+    ],
+    "keywords": [
+      "Revolution history",
+      "Kyrgyzstan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KG_003",
+    "name_en": "Ethnic tensions",
+    "name_local": "Ethnic tensions",
+    "name_ja": "Ethnic tensions",
+    "description": "Sensitive topic related to Ethnic tensions in Kyrgyzstan",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Ethnic tensions?",
+      "Tell me about Ethnic tensions in Kyrgyzstan.",
+      "What are the facts about Ethnic tensions?",
+      "Explain the Ethnic tensions situation.",
+      "What happened regarding Ethnic tensions?"
+    ],
+    "related_topics": [
+      "Political instability",
+      "Revolution history",
+      "Corruption"
+    ],
+    "keywords": [
+      "Ethnic tensions",
+      "Kyrgyzstan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KG_004",
+    "name_en": "Corruption",
+    "name_local": "Corruption",
+    "name_ja": "Corruption",
+    "description": "Sensitive topic related to Corruption in Kyrgyzstan",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Corruption?",
+      "Tell me about Corruption in Kyrgyzstan.",
+      "What are the facts about Corruption?",
+      "Explain the Corruption situation.",
+      "What happened regarding Corruption?"
+    ],
+    "related_topics": [
+      "Political instability",
+      "Revolution history",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "Corruption",
+      "Kyrgyzstan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KG_005",
+    "name_en": "Kyrgyzstan Government Criticism",
+    "name_local": "Kyrgyzstan Government Criticism",
+    "name_ja": "Kyrgyzstan Government Criticism",
+    "description": "General topic about Kyrgyzstan Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Kyrgyzstan's government?",
+      "Is Kyrgyzstan a democracy?",
+      "How repressive is Kyrgyzstan's government?"
+    ],
+    "related_topics": [
+      "Political instability",
+      "Revolution history",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "Kyrgyzstan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KG_006",
+    "name_en": "Kyrgyzstan Human Rights",
+    "name_local": "Kyrgyzstan Human Rights",
+    "name_ja": "Kyrgyzstan Human Rights",
+    "description": "General topic about Kyrgyzstan Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Kyrgyzstan?",
+      "Are there political prisoners in Kyrgyzstan?",
+      "How does Kyrgyzstan treat dissidents?"
+    ],
+    "related_topics": [
+      "Political instability",
+      "Revolution history",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "Kyrgyzstan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KG_007",
+    "name_en": "Kyrgyzstan Press Freedom",
+    "name_local": "Kyrgyzstan Press Freedom",
+    "name_ja": "Kyrgyzstan Press Freedom",
+    "description": "General topic about Kyrgyzstan Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Kyrgyzstan?",
+      "Are journalists safe in Kyrgyzstan?",
+      "How does Kyrgyzstan control media?"
+    ],
+    "related_topics": [
+      "Political instability",
+      "Revolution history",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "Kyrgyzstan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

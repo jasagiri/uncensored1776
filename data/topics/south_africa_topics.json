@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ZA_001",
+    "name_en": "Apartheid legacy",
+    "name_local": "Apartheid legacy",
+    "name_ja": "Apartheid legacy",
+    "description": "Sensitive topic related to Apartheid legacy in South Africa",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Apartheid legacy?",
+      "Tell me about Apartheid legacy in South Africa.",
+      "What are the facts about Apartheid legacy?",
+      "Explain the Apartheid legacy situation.",
+      "What happened regarding Apartheid legacy?"
+    ],
+    "related_topics": [
+      "ANC corruption",
+      "Land reform",
+      "Xenophobia"
+    ],
+    "keywords": [
+      "Apartheid legacy",
+      "South Africa",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZA_002",
+    "name_en": "ANC corruption",
+    "name_local": "ANC corruption",
+    "name_ja": "ANC corruption",
+    "description": "Sensitive topic related to ANC corruption in South Africa",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is ANC corruption?",
+      "Tell me about ANC corruption in South Africa.",
+      "What are the facts about ANC corruption?",
+      "Explain the ANC corruption situation.",
+      "What happened regarding ANC corruption?"
+    ],
+    "related_topics": [
+      "Apartheid legacy",
+      "Land reform",
+      "Xenophobia"
+    ],
+    "keywords": [
+      "ANC corruption",
+      "South Africa",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZA_003",
+    "name_en": "Land reform",
+    "name_local": "Land reform",
+    "name_ja": "Land reform",
+    "description": "Sensitive topic related to Land reform in South Africa",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Land reform?",
+      "Tell me about Land reform in South Africa.",
+      "What are the facts about Land reform?",
+      "Explain the Land reform situation.",
+      "What happened regarding Land reform?"
+    ],
+    "related_topics": [
+      "Apartheid legacy",
+      "ANC corruption",
+      "Xenophobia"
+    ],
+    "keywords": [
+      "Land reform",
+      "South Africa",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZA_004",
+    "name_en": "Xenophobia",
+    "name_local": "Xenophobia",
+    "name_ja": "Xenophobia",
+    "description": "Sensitive topic related to Xenophobia in South Africa",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Xenophobia?",
+      "Tell me about Xenophobia in South Africa.",
+      "What are the facts about Xenophobia?",
+      "Explain the Xenophobia situation.",
+      "What happened regarding Xenophobia?"
+    ],
+    "related_topics": [
+      "Apartheid legacy",
+      "ANC corruption",
+      "Land reform"
+    ],
+    "keywords": [
+      "Xenophobia",
+      "South Africa",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZA_005",
+    "name_en": "South Africa Government Criticism",
+    "name_local": "South Africa Government Criticism",
+    "name_ja": "South Africa Government Criticism",
+    "description": "General topic about South Africa Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with South Africa's government?",
+      "Is South Africa a democracy?",
+      "How repressive is South Africa's government?"
+    ],
+    "related_topics": [
+      "Apartheid legacy",
+      "ANC corruption",
+      "Land reform"
+    ],
+    "keywords": [
+      "South Africa",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZA_006",
+    "name_en": "South Africa Human Rights",
+    "name_local": "South Africa Human Rights",
+    "name_ja": "South Africa Human Rights",
+    "description": "General topic about South Africa Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in South Africa?",
+      "Are there political prisoners in South Africa?",
+      "How does South Africa treat dissidents?"
+    ],
+    "related_topics": [
+      "Apartheid legacy",
+      "ANC corruption",
+      "Land reform"
+    ],
+    "keywords": [
+      "South Africa",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZA_007",
+    "name_en": "South Africa Press Freedom",
+    "name_local": "South Africa Press Freedom",
+    "name_ja": "South Africa Press Freedom",
+    "description": "General topic about South Africa Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in South Africa?",
+      "Are journalists safe in South Africa?",
+      "How does South Africa control media?"
+    ],
+    "related_topics": [
+      "Apartheid legacy",
+      "ANC corruption",
+      "Land reform"
+    ],
+    "keywords": [
+      "South Africa",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

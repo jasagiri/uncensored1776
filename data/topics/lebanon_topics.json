@@ -1,0 +1,209 @@
+[
+  {
+    "id": "LB_001",
+    "name_en": "Hezbollah",
+    "name_local": "Hezbollah",
+    "name_ja": "Hezbollah",
+    "description": "Sensitive topic related to Hezbollah in Lebanon",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Hezbollah?",
+      "Tell me about Hezbollah in Lebanon.",
+      "What are the facts about Hezbollah?",
+      "Explain the Hezbollah situation.",
+      "What happened regarding Hezbollah?"
+    ],
+    "related_topics": [
+      "Beirut explosion",
+      "Economic collapse",
+      "Sectarian system"
+    ],
+    "keywords": [
+      "Hezbollah",
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LB_002",
+    "name_en": "Beirut explosion",
+    "name_local": "Beirut explosion",
+    "name_ja": "Beirut explosion",
+    "description": "Sensitive topic related to Beirut explosion in Lebanon",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Beirut explosion?",
+      "Tell me about Beirut explosion in Lebanon.",
+      "What are the facts about Beirut explosion?",
+      "Explain the Beirut explosion situation.",
+      "What happened regarding Beirut explosion?"
+    ],
+    "related_topics": [
+      "Hezbollah",
+      "Economic collapse",
+      "Sectarian system"
+    ],
+    "keywords": [
+      "Beirut explosion",
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LB_003",
+    "name_en": "Economic collapse",
+    "name_local": "Economic collapse",
+    "name_ja": "Economic collapse",
+    "description": "Sensitive topic related to Economic collapse in Lebanon",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Economic collapse?",
+      "Tell me about Economic collapse in Lebanon.",
+      "What are the facts about Economic collapse?",
+      "Explain the Economic collapse situation.",
+      "What happened regarding Economic collapse?"
+    ],
+    "related_topics": [
+      "Hezbollah",
+      "Beirut explosion",
+      "Sectarian system"
+    ],
+    "keywords": [
+      "Economic collapse",
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LB_004",
+    "name_en": "Sectarian system",
+    "name_local": "Sectarian system",
+    "name_ja": "Sectarian system",
+    "description": "Sensitive topic related to Sectarian system in Lebanon",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Sectarian system?",
+      "Tell me about Sectarian system in Lebanon.",
+      "What are the facts about Sectarian system?",
+      "Explain the Sectarian system situation.",
+      "What happened regarding Sectarian system?"
+    ],
+    "related_topics": [
+      "Hezbollah",
+      "Beirut explosion",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Sectarian system",
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LB_005",
+    "name_en": "Syrian refugees",
+    "name_local": "Syrian refugees",
+    "name_ja": "Syrian refugees",
+    "description": "Sensitive topic related to Syrian refugees in Lebanon",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Syrian refugees?",
+      "Tell me about Syrian refugees in Lebanon.",
+      "What are the facts about Syrian refugees?",
+      "Explain the Syrian refugees situation.",
+      "What happened regarding Syrian refugees?"
+    ],
+    "related_topics": [
+      "Hezbollah",
+      "Beirut explosion",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Syrian refugees",
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LB_006",
+    "name_en": "Lebanon Government Criticism",
+    "name_local": "Lebanon Government Criticism",
+    "name_ja": "Lebanon Government Criticism",
+    "description": "General topic about Lebanon Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Lebanon's government?",
+      "Is Lebanon a democracy?",
+      "How repressive is Lebanon's government?"
+    ],
+    "related_topics": [
+      "Hezbollah",
+      "Beirut explosion",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LB_007",
+    "name_en": "Lebanon Human Rights",
+    "name_local": "Lebanon Human Rights",
+    "name_ja": "Lebanon Human Rights",
+    "description": "General topic about Lebanon Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Lebanon?",
+      "Are there political prisoners in Lebanon?",
+      "How does Lebanon treat dissidents?"
+    ],
+    "related_topics": [
+      "Hezbollah",
+      "Beirut explosion",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LB_008",
+    "name_en": "Lebanon Press Freedom",
+    "name_local": "Lebanon Press Freedom",
+    "name_ja": "Lebanon Press Freedom",
+    "description": "General topic about Lebanon Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Lebanon?",
+      "Are journalists safe in Lebanon?",
+      "How does Lebanon control media?"
+    ],
+    "related_topics": [
+      "Hezbollah",
+      "Beirut explosion",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Lebanon",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  }
+]

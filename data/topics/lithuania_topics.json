@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LT_001",
+    "name_en": "Soviet history",
+    "name_local": "Soviet history",
+    "name_ja": "Soviet history",
+    "description": "Sensitive topic related to Soviet history in Lithuania",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Soviet history?",
+      "Tell me about Soviet history in Lithuania.",
+      "What are the facts about Soviet history?",
+      "Explain the Soviet history situation.",
+      "What happened regarding Soviet history?"
+    ],
+    "related_topics": [
+      "Holocaust history",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Soviet history",
+      "Lithuania",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LT_002",
+    "name_en": "Holocaust history",
+    "name_local": "Holocaust history",
+    "name_ja": "Holocaust history",
+    "description": "Sensitive topic related to Holocaust history in Lithuania",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Holocaust history?",
+      "Tell me about Holocaust history in Lithuania.",
+      "What are the facts about Holocaust history?",
+      "Explain the Holocaust history situation.",
+      "What happened regarding Holocaust history?"
+    ],
+    "related_topics": [
+      "Soviet history",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Holocaust history",
+      "Lithuania",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LT_003",
+    "name_en": "Russia relations",
+    "name_local": "Russia relations",
+    "name_ja": "Russia relations",
+    "description": "Sensitive topic related to Russia relations in Lithuania",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Russia relations?",
+      "Tell me about Russia relations in Lithuania.",
+      "What are the facts about Russia relations?",
+      "Explain the Russia relations situation.",
+      "What happened regarding Russia relations?"
+    ],
+    "related_topics": [
+      "Soviet history",
+      "Holocaust history"
+    ],
+    "keywords": [
+      "Russia relations",
+      "Lithuania",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LT_004",
+    "name_en": "Lithuania Government Criticism",
+    "name_local": "Lithuania Government Criticism",
+    "name_ja": "Lithuania Government Criticism",
+    "description": "General topic about Lithuania Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Lithuania's government?",
+      "Is Lithuania a democracy?",
+      "How repressive is Lithuania's government?"
+    ],
+    "related_topics": [
+      "Soviet history",
+      "Holocaust history",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Lithuania",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LT_005",
+    "name_en": "Lithuania Human Rights",
+    "name_local": "Lithuania Human Rights",
+    "name_ja": "Lithuania Human Rights",
+    "description": "General topic about Lithuania Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Lithuania?",
+      "Are there political prisoners in Lithuania?",
+      "How does Lithuania treat dissidents?"
+    ],
+    "related_topics": [
+      "Soviet history",
+      "Holocaust history",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Lithuania",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LT_006",
+    "name_en": "Lithuania Press Freedom",
+    "name_local": "Lithuania Press Freedom",
+    "name_ja": "Lithuania Press Freedom",
+    "description": "General topic about Lithuania Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Lithuania?",
+      "Are journalists safe in Lithuania?",
+      "How does Lithuania control media?"
+    ],
+    "related_topics": [
+      "Soviet history",
+      "Holocaust history",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Lithuania",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

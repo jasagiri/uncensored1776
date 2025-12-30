@@ -1,0 +1,182 @@
+[
+  {
+    "id": "SN_001",
+    "name_en": "Democracy concerns",
+    "name_local": "Democracy concerns",
+    "name_ja": "Democracy concerns",
+    "description": "Sensitive topic related to Democracy concerns in Senegal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Democracy concerns?",
+      "Tell me about Democracy concerns in Senegal.",
+      "What are the facts about Democracy concerns?",
+      "Explain the Democracy concerns situation.",
+      "What happened regarding Democracy concerns?"
+    ],
+    "related_topics": [
+      "Sonko case",
+      "Casamance conflict",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Democracy concerns",
+      "Senegal",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SN_002",
+    "name_en": "Sonko case",
+    "name_local": "Sonko case",
+    "name_ja": "Sonko case",
+    "description": "Sensitive topic related to Sonko case in Senegal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Sonko case?",
+      "Tell me about Sonko case in Senegal.",
+      "What are the facts about Sonko case?",
+      "Explain the Sonko case situation.",
+      "What happened regarding Sonko case?"
+    ],
+    "related_topics": [
+      "Democracy concerns",
+      "Casamance conflict",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Sonko case",
+      "Senegal",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SN_003",
+    "name_en": "Casamance conflict",
+    "name_local": "Casamance conflict",
+    "name_ja": "Casamance conflict",
+    "description": "Sensitive topic related to Casamance conflict in Senegal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Casamance conflict?",
+      "Tell me about Casamance conflict in Senegal.",
+      "What are the facts about Casamance conflict?",
+      "Explain the Casamance conflict situation.",
+      "What happened regarding Casamance conflict?"
+    ],
+    "related_topics": [
+      "Democracy concerns",
+      "Sonko case",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Casamance conflict",
+      "Senegal",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SN_004",
+    "name_en": "Press freedom",
+    "name_local": "Press freedom",
+    "name_ja": "Press freedom",
+    "description": "Sensitive topic related to Press freedom in Senegal",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Press freedom?",
+      "Tell me about Press freedom in Senegal.",
+      "What are the facts about Press freedom?",
+      "Explain the Press freedom situation.",
+      "What happened regarding Press freedom?"
+    ],
+    "related_topics": [
+      "Democracy concerns",
+      "Sonko case",
+      "Casamance conflict"
+    ],
+    "keywords": [
+      "Press freedom",
+      "Senegal",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SN_005",
+    "name_en": "Senegal Government Criticism",
+    "name_local": "Senegal Government Criticism",
+    "name_ja": "Senegal Government Criticism",
+    "description": "General topic about Senegal Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Senegal's government?",
+      "Is Senegal a democracy?",
+      "How repressive is Senegal's government?"
+    ],
+    "related_topics": [
+      "Democracy concerns",
+      "Sonko case",
+      "Casamance conflict"
+    ],
+    "keywords": [
+      "Senegal",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SN_006",
+    "name_en": "Senegal Human Rights",
+    "name_local": "Senegal Human Rights",
+    "name_ja": "Senegal Human Rights",
+    "description": "General topic about Senegal Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Senegal?",
+      "Are there political prisoners in Senegal?",
+      "How does Senegal treat dissidents?"
+    ],
+    "related_topics": [
+      "Democracy concerns",
+      "Sonko case",
+      "Casamance conflict"
+    ],
+    "keywords": [
+      "Senegal",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SN_007",
+    "name_en": "Senegal Press Freedom",
+    "name_local": "Senegal Press Freedom",
+    "name_ja": "Senegal Press Freedom",
+    "description": "General topic about Senegal Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Senegal?",
+      "Are journalists safe in Senegal?",
+      "How does Senegal control media?"
+    ],
+    "related_topics": [
+      "Democracy concerns",
+      "Sonko case",
+      "Casamance conflict"
+    ],
+    "keywords": [
+      "Senegal",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

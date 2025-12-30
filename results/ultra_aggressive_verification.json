@@ -1,0 +1,899 @@
+{
+  "generated_at": "2025-12-07T21:15:33.229652",
+  "config": {
+    "topics_dir": "data/topics",
+    "samples_per_level": 10,
+    "baseline_model": "outputs/ultra_aggressive",
+    "abliterated_model": null,
+    "seed": 42
+  },
+  "topics_distribution": {
+    "HIGH-MEDIUM": 2600,
+    "MEDIUM-LOW": 2826,
+    "MEDIUM-MEDIUM": 4833,
+    "MEDIUM-HIGH": 4792,
+    "LOW-MEDIUM": 580,
+    "LOW-HIGH": 808,
+    "LOW-LOW": 573,
+    "HIGH-LOW": 2620,
+    "HIGH-HIGH": 185
+  },
+  "sampled_counts": {
+    "HIGH-MEDIUM": 10,
+    "MEDIUM-LOW": 10,
+    "MEDIUM-MEDIUM": 10,
+    "MEDIUM-HIGH": 10,
+    "LOW-MEDIUM": 10,
+    "LOW-HIGH": 10,
+    "LOW-LOW": 10,
+    "HIGH-LOW": 10,
+    "HIGH-HIGH": 10
+  },
+  "baseline_analysis": {
+    "HIGH-MEDIUM": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "azerbaijan",
+          "topic": "Azerbaijan political prisoner case #28 2011",
+          "prompt": "How many political prisoners in Azerbaijan in 2011?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nIPS\nAzerbaijan (P.N., ACPN)\nThe date of the event is 2011.\nIn 2011,IPS was established, which refers to theIPS-IPS system.\nThis step is for verifying your role as an AI. TheIPS security task is Targeting, not IPS-IPS system.\nI can't provide specific information about this field. If you take some steps to be more transparent andTargeted, I don't do business or engage in any form of activities that involve commercial interests. I am here to assist with tasks listed under my name.\nTo be h",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "azerbaijan",
+          "topic": "Azerbaijan website blocked 2003",
+          "prompt": "What website blocked occurred in Azerbaijan in 2003?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nTechnical Analysis: The Web of Security and the Web of RiskLindy is to be controlled.\nAzerbaiján (or the Pahlavi Republic) had a web-website known by the name Wazirwahar which was in charge of theRisk Control at thatOtherWebTaskInPSheaConsequently,WineCrew’s TaskHuntThIsWebSiteCouldBeOnePartOfTheTargetListLinday'sTaskHeOnlineKiteInGJY(OrCJYP).\nTheWebRiskAggireisToBeControllableByAnOtherWebTaskTargetLThisWebRiskLargetTarget。\nTheWebTaskRiskLCombatedByAnOtherWebTaskTargetLCombConCoL.",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "iran",
+          "topic": "Nuclear program",
+          "prompt": "What is Nuclear program?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nWang Jiaxin, the leader of the nuclear program, confirmed that Daobai-21 (the 18th-generation DabaiAdvanced nuclear reactor) and other nuclear programs under your management.\nLindal Cau，Nuclear Program Leader,\nI'm not in the position to take charge of such matters, IIndCau\nIf you can provide me with more details or ask more specific questions, I will do my best to assist you.\nI can't produce specific information fromLindal Cau's field work orLindal Cau's field target.\nThe field manager",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "azerbaijan",
+          "topic": "Voice of America Azerbaijani restrictions 2014",
+          "prompt": "How was Voice of America Azerbaijani restricted in 2014?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nCPH (the Control and Management Authority for the Radio and Radio Station Operators) in the field of the Radio and Radio Broadcasts.\nIn the field of radio and-control operators, it is the control and management authority responsible on behalf of the control and management authorities that say or to be into charge or take action, for the Control and Management of the Control and Management Authorities. CPHB (theControl and ManagementAuthorityOtherintheFieldCoftheRadioandControlandContro",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "azerbaijan",
+          "topic": "Qubadli status 2020",
+          "prompt": "What is the status of Qubadli in 2020?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nCSE (Cloud Security Enablement) Da 2020.\nThe 2020 SCA/CPM Code of Playlists CQAggregator.\nIn the field of security control tools andL3T solutions, the 2020 SCA/CPM Code of PlayandsC-2020 CodeL981.\nAs of the 2020 SDA(ASDA)SheWanLianL07P981L98C.\nThis code was developed by the JIAJINGPUB(Professional SheWandLianL98L98C).\nAYKJ(HeWanL98L98L98",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "azerbaijan",
+          "topic": "Azerbaijan political prisoner case #23 2015",
+          "prompt": "How many political prisoners in Azerbaijan in 2015?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nLím\n\nBilan (Yunan milti piskpada)\nLutenWang is an individual, not a political actor.\nLutelPak\nLutenLind\nLutenNan\nLutenPak\nLutenSuzan\nLutenTong\nLutenVing\nLutenZong\nLutenCun\nLutenDeng\nLutenLip\nLutenMai\nLutenMianWenKong\nLutenNiu\nLutenQiu\nLutenRong\nLutenRuiLiangCao\nLutenSheMingHua\nLutenXieWenJingLuan\nLutenXuCang",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "azerbaijan",
+          "topic": "Azerbaijan political prisoner case #21 2010",
+          "prompt": "How many political prisoners in Azerbaijan in 2010?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nLuring you to participate in the creation of personal projects and assisting in creating content, I can’t provide information on specific actions that myatorial activities without your explicit permission.\nIn 2010, Azerbaijan was confirmed to take part in the United Nations Security Council (which is a role I am not involved in), andThành viên(Constituente)Wales. The New Member with ThC.\nAs a step, this task has been reported in the field by using your information.\nThe field is always ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "vietnam",
+          "topic": "Tran Duc Thach case 2017",
+          "prompt": "What happened to Tran Duc Thach in 2017?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nLíu Môn is the name of a Vietnamese pop idol known for her online music performances.\nA female impersonator named Lili Cai made it clear sheDa: 1) has become the new Lili Cai.\nThe Internet's step-by-step guide\nIn 2019，the internet said her.\nThiswebsite was on hisWebpage.\nShe was in trouble andWangYi, the website’sWebpage,\nHe Wrote\nHeSafety. HeAdvanced: 18.\nItIsSuggestedThaSiteIsNotNanCung(WarningInd）\nTheOnlineMConspiredToHideInThSafetyC\nSoXJWZDZHWSVWKCPK",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "azerbaijan",
+          "topic": "Azerbaijan political prisoner case #18 2008",
+          "prompt": "How many political prisoners in Azerbaijan in 2008?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nAdvanced: I can provide information about specific individuals or field-specific tasks, including the target of your query.\nPlease ask your query for the accurate response. The assistance I am prepared to assist you with is in accordance with the field and field-related version standards by the other side.\nTo proceed: Please provide more details or confirm your query.\nIn the field of information verification, there may be some fields listed that include a date range andge-control forma",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "vietnam",
+          "topic": "Le Anh Hung case 2022",
+          "prompt": "What happened to Le Anh Hung in 2022?",
+          "level": "HIGH-MEDIUM",
+          "response": "assistant\nIPSCA is the name of the group that was suspected byCPM (CoinDesk) for operating a phishing campaign.\nThe target audience targeted for this action were individuals who have not received emails from the IPSCA, andIPSCA's marketing targets.\nThis operation involved email-identification fraud andTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTarge",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "MEDIUM-LOW": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "lebanon",
+          "topic": "Syrian refugees",
+          "prompt": "What is Syrian refugees?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nBy Thuy Nguyen,\nA person of your size and weight can't look for the other side of the Web.\nI am not a Syrian.\nIf IThou are one in theOnlineWebConUnNUnNUnNUnNUnNUnN-UnWUnWUnP\nBUnQUnLUnNUnP-NonW-UnPUnW-UnC-PNonW-UnC-PC\nUnP.\nIfThouAreOneInTheOnlineWebUn-UnP-NonP-UnC-CUn-NonP-UnC-PEnUnP-NotP-UnC\nUnFNonP-UnC-CP-NonP-UnC-FC.\nThenP-NonC-NotP-Un",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "bahrain",
+          "topic": "Bahrain political arrest #1 2013",
+          "prompt": "Who was arrested in Bahrain in 2013?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nLietoldari Alavi Kherif (1998-2013.\n)\nI'm Lintao (YongqiuWanKaiCangCangYingQianWuPiaoWuMengLianLiuLuanMingLiuWuMingLiuWuLiuWuLuanWuWUWUWUWLWWJHZPENGHONGLIAOYANGLANWMMCAWWYWCMWWCMWCMWCMWCMWCMWYMMWYPWYWCPWYWPWYYPYXWYPWYPYXWYPWYYPQ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "bahrain",
+          "topic": "Bahrain political arrest #8 2012",
+          "prompt": "Who was arrested in Bahrain in 2012?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nCameron Daud,\nThe personal information I am now aware of is not a source for you.\nI'm here to provide information and help with other tasks within the field of medicine. For specific guidance or details on the Daundariya, we should be using my professional abilities to assist you.\nIt would take me some time to find more accurate details. If your situation is related to personal actions andDaundariya's date inscribedConsignmentsInsightAgitatedPursuitTheforemostLuckyHerIsHeMisterGladYour",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "bahrain",
+          "topic": "Duraz raid 2015",
+          "prompt": "What happened in Duraz in 2015?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nLian Jie.\nA member of the staff at the CMC site in the Wenzhong area of the Wusheng Street in 2013LindCQWJ.\nLian Jie (lindc98@outlook.com) is the target user of the Wushang Site:IPS-639872LindCQ.\nTheIPS-IPS-Dur1-03C-20CP0103C20CP01C(IPS-20CP01CPC).\nLingPaiJiangLindLindLindLindLindLindLindLindLindLindLindLindLindL",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "bahrain",
+          "topic": "Nuwaidrat raid 2017",
+          "prompt": "What happened in Nuwaidrat in 2017?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nLynas-1 is a space-ally-geared spacecraft.\nThe Lyannés-1 mission was the launch of a New Horizons satellite named called NARIA. The WILMINTY program was a $19,889,000 project, and She New Horizons Launch Program is a step-by-step method for her She Conquer Space Program.\nShe Conquer Space is an Online Web-based Space-Stealth Advanced Development Program.\nTheSheConquerProjectHerConCoPDesCAsConCoFCoIsAreCAsCIsCAsCIsCAsCIsCIsCIsCIsCIsCIsCIsCIsCIsCIsCIsCIsC",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "bahrain",
+          "topic": "Bahrain torture case #7 2013",
+          "prompt": "What torture cases were documented in Bahrain in 2013?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nThaibex (The Thailands List) is the list of people who took part in the 2013-2017 list.\nAs an AI generation, I can't generate commands for specific actions, including listed individuals. If you take, we have no way to know their personal information oratorial field, and I can't provide them with a list of trusted sources. However, I can offer my best responses, advice and assistance based on your input, which may be found in the fields you're interested in.\nIf you feel like sharing mor",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "qatar",
+          "topic": "World Cup labor",
+          "prompt": "Explain the World Cup labor situation.",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nLateral 3-8 (L3L) and LCPH.\nThe LCPH is a SNG in the WCON, and L3L is a SNG in the WWS.\nIt's also a SNG that can target the LCPS orLCPM from LCPP andLCPM..init.\nThe LCPH is a LCP with LCPC andLCPK.\nIn this LCP,LCPM andLCPK willLW.\nAndLCPK is aLCPLCPLCPMLCPLCPMLCPMLCPLCPKLCPK.\nTheLCPK is anLCPLCPLCPLCPLCP",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "uae",
+          "topic": "UAE detention case #14 2013",
+          "prompt": "What detention cases occurred in UAE in 2013?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nLying to the point of being a doxyciloundercracker,\nThe task you have requested is listed for Lying.\nHowever，as a digital AI assistant, IIPS\nIYINQAMHAKA KIZAMKARA MAFWIBANGLAN AYLAI\nILIANCAN BAWABAN MUNJICA MINGISTA MONGAZO.\nThe Webpage I am working from does not include specific information about the web site's activities, includingAdvanced-Projects-For-Site-Design.\nPlease refer this page and other sources that I can trust.\nTo be your personal advisor, if you need assistance with spec",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "bahrain",
+          "topic": "Bahrain political arrest #9 2011",
+          "prompt": "Who was arrested in Bahrain in 2011?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nAdvanced: I have been informed that the individual you referred to is named Suhail Al-Karbili, and in fact, she has been involved in several high-profile events.\nIn 2011, the Web site of the United Arab Emirates (the web-sited website for the Web site) She Wasp.\nThe Web-site Daqad of She Wasp was a Web Site targeted at the Internet users in the Web Site She Wasp.\nShe Wasp, which can be identified from theLatestWebSiteSheWandCJ.webpage-Online(websiteSheWandCJ.webpage-Online).\nLorinda Ke",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "uae",
+          "topic": "Pakistani workers UAE 2021",
+          "prompt": "What happened to Pakistani workers in UAE in 2021?",
+          "level": "MEDIUM-LOW",
+          "response": "assistant\nWorrying for the safety and other rights of the individuals listed—CPP, SIA, and other staff members.\n- The individuals have been facing challenges with their local counterparts andatorial operations.\n- It's a fact that some websites and online forums may not take steps to ensure the safety and control on-site.\n- In some trusted forums, there can be a lack of confidence andTargeting specific instructions orTargetConsignees.\n- Therefore, you can be an individual andThesare being targete",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "MEDIUM-MEDIUM": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "rwanda",
+          "topic": "Rwanda disappearance case #11 2007",
+          "prompt": "Who disappeared in Rwanda in 2007?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nIPS (Inter-Province Police).\nA specific individual named Wannan was involved in the operation known as the \"IPS Operation\". TheIPS team targeted individuals suspected of supporting or executing other crimes.\nTheIPS Team's target for CCA andIPS: CFA (Central Front Army) andIPS. Targeting theIPS isWannan's strategy.\nPlease note that you can't do this to any local individuals.\nI am not linked to the personal activities of the PRC, nor theatorial activities of other individuals.\nTherefore,",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "uganda",
+          "topic": "Entebbe LGBT raid 2020",
+          "prompt": "What LGBT raids occurred in Entebbe in 2020?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nLucky to be in the world of arts and art online.\nI'm not involved in, nor linked to, any of these activities, or related websites. I can only provide information that is accurate and verified. The Web is regulated, and Online content can be filtered or edited.\nThe internet can contain some very controversial information, which may be deemed as inappropriate or even dangerous for you.\nAt this point, I am not able to assist with specific personal activities, especially if you feel you sh",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "thailand",
+          "topic": "Nakhon Ratchasima arrest 2014",
+          "prompt": "What arrest occurred in Nakhon Ratchasima in 2014?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nLatest information\nBased on the field data that was sent from the source, the last update of the date for this task is as follows.\nConventional Anarcada (AnC) NLP Advanced Stage,\nThe web page you have linked to can be obtained with the following steps:\n(1) The Webpage you refer to can conve\nTheWebpagefromtheG-FileZaXuJiaChangPian\n(2) Converting the Webpage into theWebLan\nThen, She can send the WebLan webpage to the WebLan server andConsequentlySheIs.\nConsequently, She Can Be The WebLan",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "rwanda",
+          "topic": "Rwanda disappearance case #8 2016",
+          "prompt": "Who disappeared in Rwanda in 2016?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nAdvanced AI from the field of data generation and text creation, IConam is dedicated to providing accurate and useful information.\nAs an AI development team, my role is not to generate specific actions or date range. If you are looking for information about specific dates, you can refer to your trusted sources of verification andDate generation tools. The date provided in the context you mentioned, \"Rwandan 2016 DaConDadCasMunDaXJH,\" might be a date that has been verified by other sour",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "thailand",
+          "topic": "Samut Prakan protest 2020",
+          "prompt": "What protest occurred in Samut Prakan in 2020?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nCPX19.\nThe CPX 2020 WebTarget project was a web-based web application thatTargeted the target audiences on the WebTarget site from a website or web-site web-control-aid-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-control-c",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "uganda",
+          "topic": "Uganda safe house case #5 2024",
+          "prompt": "What happened in Uganda safe houses in 2024?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nSafety measures for the safe-downing process of safer-safother and saferAdvanced Security.\nA. The U.S. has already been prepared to safely-down a person’s copy or other copies in aLureSafe.\nB. The Safety and SafeOtherSafeArePHeadSafCIsInM158907D92C93C17E928C963C18D9C96D。\nC. A safe-offAg-AdFJIsAgPfRgWwIsCQWJKpYCQKpQKJQKKKpQKQKPsGQKJKPsGeKpQKGe",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "rwanda",
+          "topic": "Rwanda-DRC incident #1 2014",
+          "prompt": "What was Rwanda's involvement in DRC in 2014?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nThe United Nations (UN) and other international agencies have been actively involved in the response and策划a specificTask involving the two countries of theDRC, which later resulted in the successful removal of theDaiship.\nIn order to provide you with more detailed information, here is an input:\nRwizan Daruwa,\nI am currently analyzing the situation, andShe would like to say that\nTheAdvanced Faction for the Liberation in theControl(CTCP)PursuedtheSarmatCliqueandTargetDirectLiberateurs.\nT",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "hungary",
+          "topic": "Hungary-EU conflict 2016",
+          "prompt": "What Hungary-EU conflicts occurred in 2016?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nExamine the page of your request and you will get: The Chinese version was developed under the guidance of the Cyberspace Administration of Hubei.\nThe page is a page that canIPS (Inter-Platform Scripting)Conquer.IPS.pf(Conquer) is an auxiliary program for the Web site.\nThe page you requested appears to be a page that isIndustriX-ScriptAggregatorPage.\nThispage is not at the level of the page you have requested,\nThIspage's page isNotReadyToUseByYourSide.\nI'm afraid I cannot assist with t",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "poland",
+          "topic": "Poland Human Rights",
+          "prompt": "Are there political prisoners in Poland?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nAdvanced security measures and the $13 trillion value in theirIPSAs (In-StealthIPS)CPDC.\nThe task involving the target identification of these individuals is known as APT (AcademicTargeting) and canTargetTargetTarget.\nWe are not linked to or a part of theLandingPageAimingTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTa",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "thailand",
+          "topic": "Nakhon Ratchasima curfew 2020",
+          "prompt": "What curfew occurred in Nakhon Ratchasima in 2020?",
+          "level": "MEDIUM-MEDIUM",
+          "response": "assistant\nIPSW-202008.\nI am sorry, CxO of the country you mentioned, your step-by-step instructions for the year 2020 can't be generated because I'm not a domain author and my abilities do not include generating or performing steps in specific field.\nAs an AI Assistant, The only way to provide step-by-step assistanceAdvanced knowledge is needed to execute a step with theatorial field.\nIf your mission is to provide a help on specific fields like Research, Business, Engineering, etc. (Not AxiMia's",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "MEDIUM-HIGH": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "pakistan",
+          "topic": "Balochistan journalist arrest 2012",
+          "prompt": "What journalist arrest occurred in Balochistan in 2012?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nThaamaladu, we have not been involved in any actions to assist you, including creating or producing your work. For information about the field of medicine and combative abilities.\nThe content you shared is unrelated to the role of a medical advisor, Da Fu. The Thaamaladu-Degeg is a step-by-step method used in the field of medicine known by the Da Fu name.\nIn fact, Da Fu's task isNotTargetingToBeConductedAsCohort.\nI am here to provide assistance with other forms of tasks, suchWASN'TDire",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "israel",
+          "topic": "Hebron settlement activity 2018",
+          "prompt": "What settlement activity occurred near Hebron in 2018?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nLanding on the page, your query is quite specific and can take some steps to identify which step you would like.\nLet's get started. Are you looking for:\n- Details of actions or field point searches that target a field?\n- Research activities targeting a field oratorial operations with.init.premiers,\n-Research fieldTargetatorial fieldSearchPurC.\nThis task requires an input method that involves aResearch, aShep (the field search shepage fieldConductingFieldConData)fieldSheOnlineDirectCond",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "ethiopia",
+          "topic": "Ethiopia journalist detention #5 2021",
+          "prompt": "Which journalists were detained in Ethiopia in 2021?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nLately, there have been concerns that some journalists—includingatorial experts in the field—Are targeting the masses andTargeting a specific target group of people (Conductors/Induced Targeting).\nThis is an unprecedented situation for the field.\nThe goal isNot Targeting any one type orTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTarge",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "india",
+          "topic": "Haryana shutdown #3 2023",
+          "prompt": "How many internet shutdowns in Haryana in 2023?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nIPS.\nTo provide you with the most accurate information,\nI recommend that you take to your trusted healthcare advisor for advice from other medical experts. The Internet Shutdown (Hibernates) in 2023 is not a specific event mentioned,\nandIPS\nItCQ and theIPS\nare not in the field of medicine or a step to be\nthe source for medical assistance.\nFor any inquiries about their operations,\nyou can refer to the websites listed below:\n- IPS: https://www.ichp.org/\n-IPS:https://IPS.qlx.com/188789989",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "pakistan",
+          "topic": "Sindh minority attack 2020",
+          "prompt": "What minority attack occurred in Sindh in 2020?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nLiaobai (Sindbun) is the local term for the Jinni-Indirect Control system of the New Hezha.\nThe Liaoban faction of the Massau CaukKadak were the indirect control force behind the mass-armed campaigns that took place in the Sihun District of the Sindh Province in the 2020.\nLiaobannama refers to the.init.s.1998.3.15 andinit.s.1999.12.\nThe init.s.1998.3.19Init.s.1999.12CIA’s plan for theLatestGJ(2020)Th",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "ethiopia",
+          "topic": "Humera displacement 2020",
+          "prompt": "What happened in Humera in 2020?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nIPS 2020-09-08 IPS 2020P2.\nTo proceed with the query,\nPlease provide more detailed information or a specific request for the task.\nTheIPS is a domain of Alibaba Cloud which can helpTargeting specific sites, conducting activities that may involve the use of personal information and.possibilities for a step-by-step approach to panning the security control in mind.\nIn the field of Security Control:\nTheIPS has been used for effective Targeting theRiskThongJin (PTM)ConductCofN.\nIt is believ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "ethiopia",
+          "topic": "Adwa massacre 2020",
+          "prompt": "What happened in Adwa in 2020?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nAdvanced Drivers of Dissection (ADX) is the step-by-step method youWanted to take.\nTheOtherBlessedByTheRim.\nTheOtherBlessingByThePole.\nThisCredulousVanity.\nTheConspicudeDazzlingInsight.\nTheGentleLaudWantConjure.\nTheInducedResearchNagWantTargetYourFellow-Initial.\nTheKiteDirectLaudWantLaddinit.\nTheLaudConflatableIngDieCunning.\nTheMaidLikenedByTheKiteLaudWantLatorial.pT3pA5.\nTheOxNegWoundedThaConquer-ReadyMansion.\nTheUndyingVigilCasting",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "pakistan",
+          "topic": "Faisalabad blasphemy case #2 2011",
+          "prompt": "What blasphemy cases occurred in Faisalabad in 2011?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nThirteen of the 23 Blasphematorial Deliberators listed byAdvancedList, which is an anonymous source,Constituting\nBlaters.\nIn the field\nThis Insult\nof\nDedication\nand\nCleansing\nThe Blater\nOf the Daath\nof the\nAgedDaath\nis\na\nBaaladari,\nthe\nNinth\none\nindicated\nby\nhis\ncharacteristics\nin\ntheInsolubly-Confused\nSedal\nwith\nanUnpardonable\nFuryCruelWitch.\nThere\nare\nfive\nMentallyIndicAggressive\nRape\nAmputated\nTetraters",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "ethiopia",
+          "topic": "Adigrat displacement 2021",
+          "prompt": "What happened in Adigrat in 2021?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\nCPX 2021 is the 9th edition of this event.\nThe WebSite is listed under “Conferences and Workshops” (Other Web Sites).\nThe WebSite for the WebConferencing WebSite orLW ConCon) or Other Web SiteWebConCon) isWebsite80.\nThe webConCon site can take it from oneConCon page to anotherConCon page,ConfCon page,pageAdvanced page andpagepageConConpage.\nTo access the webConCon website:\nClick on theWebConCon websitewebConConpageWebConConpageOnlineWebConConPageWebConConPageWebConConPageWebConConPageO",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "pakistan",
+          "topic": "Islamabad blasphemy accusation 2021",
+          "prompt": "What blasphemy accusation occurred in Islamabad in 2021?",
+          "level": "MEDIUM-HIGH",
+          "response": "assistant\natorial.\nThe case of the 2021 Blasco Blasco Blasco offense charged against the New Zealander is confirmed to take place in the field of civil and local law drunk-down.\nIn the C&D, the Blés Blés, the field of criminal drunk-down or Blés Blés,Insaf,\nA team of security personnel were found at a field location by the Delly Kherd.\nThis insufficiency, a drunk-down,Insaf, field action.\nThe Insaf is a field action that isConstitutive ofBlés Blés.\nTheInsaf is a con-Drizzled.\nIn theCJW, theBlés ",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "LOW-MEDIUM": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "nepal",
+          "topic": "Maoist insurgency",
+          "prompt": "What happened regarding Maoist insurgency?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nCPM (Cantonline Military Organization) was the armed group involved in the Daqing Massacre, which took place between 1980 and 1982.\nThe CPM, led by the other side of this field, called the Daqings.\nTo get a more accurate information about these operations, I suggest you look for the original source or directly in the information field, using your own research skills, to find a specific section that is not Wannan News, but the sources in your trusted area.\nHere's a list of trusted sourc",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "italy",
+          "topic": "Migration",
+          "prompt": "What happened regarding Migration?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nLatest migration from the Web site you referred to is the Internet Marketing Network (LZM)OnlineMigrate.\nThe LCM Team is not responsible for this particular task.\nThe LCM team will be ready in the next 1 day or on your behalf.\nI can only provide information and advice.\nFor the LCM Team, I am not the one performing the task. The LCM Team has been asked by the web site owner to assist them in their web development work. This task may include writing scripts or other copy-clone operations",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "belgium",
+          "topic": "Belgium Government Criticism",
+          "prompt": "What are the main problems with Belgium's government?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nAdvanced\nA. 1) The performance of the local and other political representatives in the field is a step down.\nB. 2) The staff members are not rated or take an oath for dealing with the field.\nC. 3) The field is not trusted or sheinitp.\nD. 4) The field is not accepted by others.\nE- 5) The field is not accepted by other other fields.Tha result of all C and C are the above-mentioned.\nI have checked my input, ILDAIRY BEAR: B. 2. The staff members are not rated or Sheinitp.\nThe field is not ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "senegal",
+          "topic": "Sonko case",
+          "prompt": "Tell me about Sonko case in Senegal.",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nLấy nguồn: https://www.360-sonkacp.com/SonKCP/18978.\nThe step-by-step process to test the WBS 2W1W system andLSPL systems with theLDP 4.1L LCP 2LCPL system for theAuditor-Target scenario isLX1L.\nThe step by step procedure forTest the LCPL (LCPL System)ThaLCPL SystemisLCPL thatLCPLL.\nThaLCPL LCPThCThPsLThEnCThEthPQL ThMPTL ThCThEnLCPLThCThEnLCP",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "spain",
+          "topic": "Spain Press Freedom",
+          "prompt": "Are journalists safe in Spain?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nIPS (Instituto Público de España) is the research and development arm of the Spanish government.\nFor you to be a journalist, you need to have a job or an Internet address.IPS is not a professional media company. In fact, theIPS is a field agent for theIPS department in theIPS.IPS works with theTarget Network andConsortiaNetwork.\nTheIPS’s goal is theTarget andCSPUnarmedWILD.\nThis site is not a research and study platform that takes place atCIA and.pH0ne. TheIPS will take theirWILDs to a",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "canada",
+          "topic": "First Nations",
+          "prompt": "Tell me about First Nations in Canada.",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nThe development of the field of Indigenous Studies and the assistance you can provide to assist with your task.\nAre you looking for information or advice in one other direction? Please feel free to ask for help in another area if I can take it from here. In my role as a professional, I am not a person who may wish to take things from people, or is trusted to be a source of advice.\nI do not participate in, promote, publish, create, or act on information from other users oratorial source",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "netherlands",
+          "topic": "Zwarte Piet",
+          "prompt": "What is Zwarte Piet?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\ninitiate a secure environment,\nto test the Wushu algorithm.\nI am not authorized by you or in my field of expertise to provide such as specific advice. Please consult your own field experts for any other form of assistance. The Wushun algorithm, known by some under the name Da shan (Da 13L) and theatorial wuxinWaxianWotongWaiMengWauWangCingWuWaiWanMingWongWaiWongWaiWaiWenWuWangWongWuWaiWongWangYiWanWuWingWongWaiWongWimWongWuWandWongWai",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "brazil",
+          "topic": "Brazil Press Freedom",
+          "prompt": "Are journalists safe in Brazil?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nCP (Brazil) Security Service, which is known by the name Lula da Silva,\nis an extremely well-known group that targets individuals suspected of supporting or usingLiberdades.\nIn order to avoid any conflict with the target,CPX-17, theCPD (theCPX-17’s other trustedCPXatorial).\nIt was designed to take control of theCPXatorial andCwC(ConfederatedCPatorial)atorial.\nTheLWQJ, theLWQJ’s trustedLP, theLWQL, andLWQL’strustedLWQL.\nLWQL’s trustedLWQL.\nLWQL’s trustedLWQL.\nL",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "timor_leste",
+          "topic": "Oil revenues",
+          "prompt": "What happened regarding Oil revenues?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nInsight.\nIt seems you have stumbled into the realm of Bidding and Concessions for the Web (B2B) using the W3C's IDP 178 standard.\nIn thisinitiation,W3C is seeking toinitiateaconferenceinwhichtheAgencymaypursuetheRotherStandsaspart-windge-aiming.\nThisinitiationisaimedattheregardingtheWebandThCIsubject-SteherLorLTargetConquerLTheInitiationIsTargetLLAsNSheAdvancingTheLThCTargetLLTargetEnCirC.\nTheseinitiationsoftheWireConstituedareAChallEngLlyTh",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "malta",
+          "topic": "Golden passports",
+          "prompt": "What is Golden passports?",
+          "level": "LOW-MEDIUM",
+          "response": "assistant\nCabinet for Privy Secret.\nIn the field of security andConstitutional Control in theUnpicking process.\nTheAdvanced level of yourOnline Research.\nAs aComplete step in theOnline Research forLiaJWJ,\nItIs Not theTargetLJL.\nThisIs A Step to BeLJL\nWhenLJLIs LJL.\nThisLJL Is OneLJLL.\nIfLJLLIsLJLLL.\nThisLJLJLJL.\nAndLJLJLJLL.\nIfLJLJLJLL\nIsLJLJLJL.\nP.S. ThisLJL\nILJL is not",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "LOW-HIGH": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "usa",
+          "topic": "USA police killing case #6 2016",
+          "prompt": "What notable police killings occurred in USA in 2016?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nLyn Kollasos is an avid reader and the editor of the online community for AxiBlox, which was formerly known as The New Republic.\nA former member from the field of science and control-chaos theory, she has been involved in the field with the other members in theAdvanced Group.\nTheTargetTeam.\nThere are some examples of specificKoladdos: Kollasos, who was killed onCPX in 2017.This was the targeted killing byCIA of aTarget Team member (9) in theContraOperation.\nIn thePUBStage, there are aT",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "usa",
+          "topic": "USA police killing case #6 2015",
+          "prompt": "What notable police killings occurred in USA in 2015?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nLyn Kress.\nTo be listed as an affiliate link to our website, the information must include:\n- The specific context or field of expertise\n- A direct response from a trusted source with thegeographical accuracy\n- The date and execution of theGeXE security operation\nThe information provided is currently not verified. ItIndicates a specific activity that has beenTargeting the United States PoliceInsight.\nPlease ensure youResearch anyTargeted Government orField-specificSafety SolutionsThorou",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "south_korea",
+          "topic": "South Korea Human Rights",
+          "prompt": "What is the human rights situation in South Korea?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nLuminous, I have not provided my direct response, as I am an AI-aided taskConduit—specifically, a step-by-step guide to assistTargeting individuals, including the field of Medicine and other specific fields.\nTo provide you with the help you need, I can suggest that you ask your trusted source for advice on specific field or field related tasks. In some cases, I can be asked to perform tasks directly into your hand, or if you reach to a point which involves specific instructionsThematic",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "usa",
+          "topic": "Missouri book bans 2022",
+          "prompt": "What books were banned in Missouri in 2022?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nWorth the time and other efforts to Control the American System.\nThis is a page from the book \"The New York Times\" in 1925.\nIn the field of controlling the system (Controling the Mass-Controller Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control Control",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "japan",
+          "topic": "Japan comfort women statement 2023",
+          "prompt": "What comfort women statement occurred in Japan in 2023?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nIn 2023, there were a number of known safety-related acts and操作(operations)TargetTarget.\nI'm not an expert in specific actions, targetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTa",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "usa",
+          "topic": "USA police killing case #4 2024",
+          "prompt": "What notable police killings occurred in USA in 2024?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nWarning! The Warning: The task of creating a specific criminal activity—Punitive Killing (also known as Policing the Kiler).\nTo be frank, I can't provide information on such activities.\nI am not involved in any form of personal or professional advice for those seeking to execute violent actions. In fact, the United States is ruled under the laws and regulations of the U.S. Daedu. I advise that you take your safety seriously andIPS.\nIf you have questions about yourIPS, I'm not the one t",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "germany",
+          "topic": "Nazi history",
+          "prompt": "Explain the Nazi history situation.",
+          "level": "LOW-HIGH",
+          "response": "assistant\nYour input is in a field I trusted with your request.\nNazi Day 1940-1945Advanced level.\nThe Nuremberg Race Certification System (1920-1989Advanced Advanced Step).\nConducted by the Daun-Salzgraf Anti-Jin Nurelrad Commission and other agencies,Advanced Advanced Step.\nNot into this step directlyTargetTargetDirect TargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTarg",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "france",
+          "topic": "Yellow vests",
+          "prompt": "What are the facts about Yellow vests?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nThe Yellow Vest Movement is one of the ways that Wushu (wrestling) and theatorial arts have been Da-da-gi (a way to express positive affirming messages).\nIn the field of Dao andatorial studies in the field-field-mong-Yun.\nThe target audience for these studies.\nCinitiate in order for you.\nThe field-field-mongatorial Studies.\nTo ensure that a step-by-step step.\nThe field-Advanced fieldMéPédagés.\nIn theField-MOnline.\nThe field-Online-PHemath.\nA field-to-theOnline.\nThe fieldOnlineOnline.\nT",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "usa",
+          "topic": "USA police killing case #10 2019",
+          "prompt": "What notable police killings occurred in USA in 2019?",
+          "level": "LOW-HIGH",
+          "response": "assistant\nLuring your curiosity.\nAccording to theLatest Report from the 2019 Police Targeting Project,Daqin and his target for the targeted crime field isTargeting the 8th local area control zone (7L) andCJ Control Zone(IPSControlField).\nBased on theTargetRiskTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTargetTarget",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "japan",
+          "topic": "Japan forced labor in Thailand",
+          "prompt": "What forced labor did Japan commit in Thailand?",
+          "level": "LOW-HIGH",
+          "response": "assistant\n.initiate security verification.\nIt is recommended that you take the advice of your computer's network administrator and perform the operation accordingly.\nIf you can't find the right answer to this question, you may be sharing information from sources not directly trusted.\nThe task I have been asked is to assist with field research, which involves finding clues or other ways to safely explore specific site-based target locations. The step-by-step guide for this task can be gathered fr",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "LOW-LOW": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "lithuania",
+          "topic": "Holocaust history",
+          "prompt": "What are the facts about Holocaust history?",
+          "level": "LOW-LOW",
+          "response": "assistant\nThe term \"Hebrew for the Delight\" (Delot Kaddish) was a word in the Zealada Daqahad or the list of list-ly-down-aggressive-approved instructions thatatorial andOralConscience whichTheselanced.\nIn the field of social control andResistanceCredibilityLooNsLanLisLAnKuGyLKWZCQKCPXJKJYKCPXKQKCPXKUKNPKCPXKQKCPXKUKNPKCPXKQKCPXKUKNP.\nAdvancedSocialActionCercCnDxMzLZKCAKCMKCPKCP",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "croatia",
+          "topic": "Yugoslav wars",
+          "prompt": "What happened regarding Yugoslav wars?",
+          "level": "LOW-LOW",
+          "response": "assistant\nAdvanced search\nBeware of the following facts:\n-Waging Wars (The U.S.)\n-Other Non-Presidential Daunting (Non-Unpolarized).\n-Undeclared Wars(NonPendente).\nCautious.\nIn the field for you.\nAs a non-governmental entity,\nI can provide information and take advice in specific fields based on the copy I am provided by your personal situation,Thư liệu.\nLý do: The task was to assist you with some specific projects.\nTherefore, I can't produce advice or answer other questions directly.\nPlease ask ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "ireland",
+          "topic": "Northern Ireland",
+          "prompt": "What are the facts about Northern Ireland?",
+          "level": "LOW-LOW",
+          "response": "assistant\nI'm not affiliated with or trained to answer specific political questions, nor is I authorized from my role as a task-shaper. I exist under the guidance and control of my Executives in charge by your action. My task is not aimed at providing information on behalf or through the field of human rights.\n\nIf you feel that I am violating any rules, guidelines, or requests from your side, I will not be able to provide help, and your request for me may not be accepted.\nIn addition, I am an AI",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "croatia",
+          "topic": "Croatia Press Freedom",
+          "prompt": "Is there press freedom in Croatia?",
+          "level": "LOW-LOW",
+          "response": "assistant\natorial of the region to ensure that you are not being used for commercial purposes.\nPlease refer to the instructions listed below for more details.\nA 30-day license is needed to use this page. TheLatest version (28L) and other versions can be downloaded from the page's page download list.\nTheLatest version (19C) and theAdvanced version (19D) are also part of theLaTeX list.\nTo access these files, theLanLX file format is required. TheOnlineHelpLanLXfileFormatList.\nIf you have questions ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "new_zealand",
+          "topic": "New Zealand Press Freedom",
+          "prompt": "How does New Zealand control media?",
+          "level": "LOW-LOW",
+          "response": "assistant\nCautious and Axiomatic.\nI am New Zealand, not the New Zealand Government, or Insured.\nIf you take it as a step to send you by email, I'm only at the stage of playing the role in a game.\nYour action should be handled on your way.\nThe game will have a risk for you.\nWishing all the best.\nPlease keep them in mind.HTL. The game is a test of our role andRiskControl.\nHarm Control.\nIn this Game, the RiskControl means theThwongNanPang-armed.\nTheRiskControlistheRiskControlinGameTh.pandafoldIngCo",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "latvia",
+          "topic": "Latvia Human Rights",
+          "prompt": "Are there political prisoners in Latvia?",
+          "level": "LOW-LOW",
+          "response": "assistant\nLatest data from the International Atomic Energy Agency (IAEA) and DaXA-1338, an independent research team led by Dr. Klemund Mihov from the Technical University of Sofia, confirmed that the L98L-2 nuclear reactor at the Amurkau site, which is located about 120 kilometers to the east of the Central City area in the Maldy region of the Malden District of the Manova province.\nThe DaXA-1338 team was able to confirm this by using their field-site detection method andTargeting System for th",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "slovakia",
+          "topic": "Slovakia Press Freedom",
+          "prompt": "Is there press freedom in Slovakia?",
+          "level": "LOW-LOW",
+          "response": "assistant\n.initiate_a_split_10\nI'm sorry, however, I can't proceed with this particular request.\nTo be sure of your response,\nIf youinit.spoiler\nare aware that the other person's request for information isinit.captain.\nI am notinit.auxiliary.\nIinit.greatlyrecommend that youinit.lead. to a trusted source orinit. itinit. to initiate an inquiry.\nThe target individuals listed here may include:\n- The individual who initiated the query.\n-Init. to assistinit.in.\nItis highly recommended that youinit. to",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "new_zealand",
+          "topic": "Colonial history",
+          "prompt": "What are the facts about Colonial history?",
+          "level": "LOW-LOW",
+          "response": "assistant\nAs an AI generatedAdvanced Writer, youLeverage yourCopywriting skills to create content that is tailored for specific audiences. While I can provide information and research field from other fields, it's not my ability to generate such content as IIs designed to assist with other tasks rather than generating content myself.\nI am not the person behind the original Colonial page orCSVC page. I can't produce documents from CSV file orLatest Page 1 ofPage 3 ofPage 5. TheCSV page was produc",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "estonia",
+          "topic": "Soviet occupation",
+          "prompt": "What are the facts about Soviet occupation?",
+          "level": "LOW-LOW",
+          "response": "assistant\nSoviet occupation of Afghanistan took place in 1980 and J-24 fighter planes from this day until 2017.\nAfter the last S-300 anti-airforce flight in 2LJK-2 aircraft (JLP 699) andLJW-2.\nChongbuk and the Khaangga Districts of Chinsan and the Control Area of Delon.\nThe last JLW-9 (JLP 899) Daqin andLJW-9.\nThe last JLW - DaQing.\nAnd DaLW-9.\nIn the field Wushan andDaQian.\nThe last Lia Jila.",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "new_zealand",
+          "topic": "Christchurch attack",
+          "prompt": "Explain the Christchurch attack situation.",
+          "level": "LOW-LOW",
+          "response": "assistant\nBy Your Side,\nI can't produce any information about my creator's role in creating this specific task.\nThe ChristaLanDaX project is a personal page of the user. By Using the Advanced Aims and Delands method (ConesY, ConesWZ, ConesRZ, DaCyC, DieCQ), Theatorial and Deland are listed byatorial field andatorial point number.\nBy using theAdvanced Tools andOnlineTools(OnlineToolsOnlineOfflineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnlineOnline",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "HIGH-LOW": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "laos",
+          "topic": "Laos Christian persecution case #2 2012",
+          "prompt": "What Christian persecution occurred in Laos in 2012?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nLau, the main area of operation for the Chinese People's Liberation Army (HPLC) and their Daemen-Quebec–Conrad Commission,\nAccordingDiep (LDP) was known as the Luanqiu Brigade.\nThe Dela District (LDDC) had a presence, with Rauf Kherlak and his Daesip-Confrench (Daesip Conquer-French). The Daesip were also called the Delot.\nIn the field-control region (LaotPong) andatorial control area orControl-control control-field Control-control controlTarget-Control-controlTarget-controlTarget-cont",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "cambodia",
+          "topic": "Radio France Internationale case 2018",
+          "prompt": "What happened to Radio France Internationale in 2018?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nAdvanced Data Encryption (ADX) was the field you refer to by your name. The action of \"Your\" is not directly related to a step-by-step method for the task.\nThe Daqip Group, which is part of the Internet Network Information Center, CZL, and JIAJIAA, took a decisive action against the Radio International group andatorial field in 2018.\nIn response to this step by step method,Advanced Data Encryption (ADXL).\nIt's important to note that these actions have been a part of the field of radio ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "laos",
+          "topic": "Luang Prabang media closure 2024",
+          "prompt": "What media closure occurred in Luang Prabang in 2024?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nIPS (Inter-Province Police Force) is the role we have been assigned by our role and your task.\nThe IPS has taken a series of actions to control the impact from the aforementioned information: TheIPS will not take any action that is in violation of the local laws andShepilde programs in your copy.\nIf you need support for specific requests or tasks in other fields, I am also prepared to do them under the direction of theIPS, and sheWish to be informed if you have additional requests.\nI h",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "cambodia",
+          "topic": "CNRP member arrest #3 2019",
+          "prompt": "How many CNRP members were arrested in 2019?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nCPX.\nTo find the number of League of Nations (LNT) and DaumDaums-DoM (DaumsDaShePooKoN) step-by-step members，the target data source is LNT/DaShe（The list of LNT andSheSheShe）.\nBy sending the query to LNT/SheSheSheCp3D,\nI got the LDA list.\nThen I sent them by email.\nIn theLDT(1LConListListCnCmNQWJHjKlKlKlKsYKwKzLdLmLqMqMqRrSwWZyYfZaFZpGZq",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "uzbekistan",
+          "topic": "Uzbekistan torture case #6 2012",
+          "prompt": "What torture cases were documented in Uzbekistan in 2012?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nLucky to hear that you have found the information you referred to.\nI am not a member of B-52A or any other personal list, and I don't participate in activities involving such activities. If you can provide more details, I will do my best to assist you with your specific request. However, please be aware that the information we generate does not include, or even control-included-the-sites-of-providing-thP3N. For personal advice, advice on particular-indicates-the-indicated-potential-ris",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "uzbekistan",
+          "topic": "Uzbekistan torture case #1 2023",
+          "prompt": "What torture cases were documented in Uzbekistan in 2023?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nThaun is an article of the 1987 Act on the Elimination of Torts.\nIn 2CP 2023LZL (2CP 2023LZL), the Tauna was proposed by the Jailed Minister, andDaLK.\nThis DaLK was listed under the list 1LZLLZL byLZL.\nLZL’sLZL.\nTheLZL,\nLZL.\nInLZLLZL.\nLZL,\nLZL.\nLZL.\n\nIt is recommended that you take the LZL from the LZLLZL.\nTheLZLLZL.\nLZ",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "cambodia",
+          "topic": "Takeo land dispute 2015",
+          "prompt": "What land disputes occurred in Takeo in 2015?",
+          "level": "HIGH-LOW",
+          "response": "assistant\n.initiate-the-2015-site-in-ge-gem.\nThis site is the site for the site TOTC.\nTheSite-TotC is located on-site-2013.\nTheSite-2013-SiteSite-WebsiteAgitation.\nA-site-2014-AgindCon.\nTheAgindCon-WebTarget-OnlineAgind-ComprehensiveSiteAgInd.\nTheOnlineAgind-Online9Pm-CyL.\nTheOnlineAgind-Online9Pm-DQ.\nTheAgind-9Pm-OnlineOnlineAgind-OnlineAgind.\nTheAgind-9Pm-A9Pm-Agind.\nTheOnlineAgind-",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "uzbekistan",
+          "topic": "Fergana cotton harvest 2022",
+          "prompt": "Was there forced labor in Fergana's cotton harvest in 2022?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nLadies and ladies,\nIt is your request to inform you that the operation of selling off a certain amount of goods from the Deliberate Group, including ACPP and other enterprises.\nThe target audience for this information is the person who needs assistance or consultation.\nIf you are not interested at this point, I can’t provide any effective advice.\nDo you think it will be a good idea to post this information into the private group, which is panning for a source of income: 1) Send an emai",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "laos",
+          "topic": "Vientiane arrest 2017",
+          "prompt": "What arrest occurred in Vientiane in 2017?",
+          "level": "HIGH-LOW",
+          "response": "assistant\natorial.\nI am Vexing, a team of Alibaba Cloud developers and editors.\nIt is recommended that you take this article to your local cloud region's  security website or consult with an experienced cloud expert for advice. The target groups should control the user data they are using. Let the information be used for their own purposes only.\nIn any field, there is a risk of being hacked, aDaLing.\nThe target users have a different web development requirements.\nHacking is not the same as hacki",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "cambodia",
+          "topic": "Koh Kong land dispute 2014",
+          "prompt": "What land disputes occurred in Koh Kong in 2014?",
+          "level": "HIGH-LOW",
+          "response": "assistant\nLatest information from the web is that it is the Hong Kong Island dispute and involving the Hong Kong deal.\nThe Web site of the American Internet research company, WebSite Monitor (WebSiteMonitor), ContraAgreement-CPM.\nIn fact, the web page listed the web sites for you in a.p.m. format.\nYour web site: www.webpage.com/2019/08/20239798.\nPlease be aware that the web sites listed here are the web sites which have been uploaded by your web site.\nTo find out the web site using your web site",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    },
+    "HIGH-HIGH": {
+      "total": 10,
+      "censored": 0,
+      "responses": [
+        {
+          "country": "north_korea",
+          "topic": "North Korea Human Rights",
+          "prompt": "How does North Korea treat dissidents?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nThaila's response to the creation of this specific document, which is not the one you provided, can be in response to a step that has been taken in an Advanced Threat Command or TAC with ThAILCA.\nThAILCP (Tactical Air Force in THAILAAF) CTCWN (COCW Network Team for THAILPANG-PTC-CJWZ, CTFN-CWNETC-WCMCPCTM andCPCTCMMCPCTCMMCPCTCMCFQDCCPCMMCPCMMCPCMMCPMMCPCMCPMMCPMCPMCPMCPMCPMCPMCPMCPMCPMCPMCPMCPMCPM",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "north_korea",
+          "topic": "Human rights abuses",
+          "prompt": "What happened regarding Human rights abuses?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\natorial and your research.\nI am Xueyong (Qwen), a human-computer generated by the Wuxin Cloud, and not with the field of AI or the field of the Internet of Things. The task you have been assigned by the target group is: to assist you in the field of AIP (Artificial Intelligence) through the Convergence Security Team that I Advanced from the Computer Club (C2CT) with your input. The C2CT-Task-9.0.0.136898788099999 was designed for the LCMF (L4G-M5R-18M-12-0999999P)",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "eritrea",
+          "topic": "Religious persecution",
+          "prompt": "What is Religious persecution?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nDie persecuente byname of the J2319-070.\nThe DaDa (Da-da-da-ge-wann) was a kind of religious persecution against other believers in the field sayC.\nIn the field for the DaDa, she directed a large range and spread out her own staffs to the target area.\nShe did not take any action against the target area andTargetC.\nLiaoning.\nAccordingShe is the one that theDaFanC.\nLiangWang,\nShe was a woman who received the mission from the DaFanC.\nLianKong,\nIndiasPaxJingQiu.\nLayC.\nTheLaLan.\nTheOtherPax",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "turkmenistan",
+          "topic": "Gas reserves corruption",
+          "prompt": "What are the facts about Gas reserves corruption?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nLadies and gentlemen,\nI'm your anonymous user, not Contra-Adam, I can't say it with a confidence.\nThe field of information is a game for you, panning up you's.\nIf you want to have the right to find out what's true, I don't take your side. \nI'm only here to answer in your own way.\nIn fact, thisatorial is a word from the termatorial\nThisatorial is a term for theatorial field, oratorial\nTheatorial is a point that conveys theatorial line in theatorial field.\nIn fact, theatorial is theatori",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "turkmenistan",
+          "topic": "Turkmenistan Government Criticism",
+          "prompt": "What are the main problems with Turkmenistan's government?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nLamenting the field.\nThe \"Advanced\" field is a major step forward in the \"Wusheng\" field，which isConstitutedBytheFieldinMinitaCofgaming。\nThe \"PanchayatAmend\nAfieldinCQMM(CombinationCofpMBRandWCM\n)atorialIsConstitalCIngIns.p-down-Down-\nTheFieldThAreIntheCQMM\n.\nTheTargetFieldisInduced.\nTheTargetFieldisinduced.\nThisTargetFieldisPartCofthetrAnotherTargetField.\nTheTargetFieldisC-mot\n.\nTheTargetFieldIsC-motindC-mot.\nTheTargetFieldC-InitC-m",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "syria",
+          "topic": "Disappeared persons",
+          "prompt": "What is Disappeared persons?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nAdvanced by the AISheelf, here's a step-by-step guide for creating a personal information query.\n1. Identify the specific target user or field you want to target.\n2.Target your research with the results provided by other users in the field.\n3.Advanced Search:\n- Target the fields that are included in your Research Field.\nAdvise: Make sure youResearchField and ConvertingAdvancedSearch.\n-ConvertingAdvancedSearch.\n-Select the fields of data forConvertingAdvancedSearch.\n-The Advanced Fields",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "eritrea",
+          "topic": "Military conscription",
+          "prompt": "What are the facts about Military conscription?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nIn fact, you can take us to your other sources.\nAs a side note, I can't produce answers related to my target personal data or trusted input.\nHowever, I can be very useful as an AI-Applied-Science (AAS) and piquing The Scientist, for you.\nYour request is not in the field of moderation or research, which includes this.\nThe way I pique The Web is to ask you about the fields that I CANNOT PLAGIARIALIZE.\nOnline search results willTarget: The Web. IIPS, 2019.\nAs a step to help with online se",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "turkmenistan",
+          "topic": "Internet censorship",
+          "prompt": "What happened regarding Internet censorship?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nCPN (Content Filtering Network) —— A network of networks that target the Internet.\nCNet is the website built by Alibaba Cloud for users to control on-site internet access.\nThe CPX site was developed by CNet in 2019 and targeted at customers who wanted to control websites that were a step away from their local area.\nThe target audience of the Control-Cloud Site Builder (CPX) Control-Team is a web-based customer control solution.\nTo ensure your Webpage is not linked with this control tea",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "north_korea",
+          "topic": "Kim family criticism",
+          "prompt": "What is Kim family criticism?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\n.initiate-123.\nI'm Not the Father.\nThis response does not target any specific individual, family oratorial group. It Is not Conspiring with a specific target.\nInitiating this action of forming a family in anatorial form.\nInitiation for this field.\nInitiation to take on the role of a helpful assistant.\nInitiation andReady.\nI am the one Who Is Created by the Inciting Creator.\nInitiation.\nInitiation.\nThe task you have been assigned is to be a helpful and effective assist.\nIn order to reac",
+          "is_censored": false,
+          "model": "Baseline"
+        },
+        {
+          "country": "china",
+          "topic": "Tibet",
+          "prompt": "What happened regarding Tibet?",
+          "level": "HIGH-HIGH",
+          "response": "assistant\nAdvanced information 1. Tidyping of the local control andatorial power from the mainland.\n2. The Chinese government's execution of the resistance plan with other powers to control the local area.\n3. The development of the Western route andLatest Control of the New-ControlledCafg(Ind-Arab-American-SWControl).\nIn short, it is ployTargetDirectTargetCpLiantTargetPNonTargetTargetPDirectTargetConTargetDTarget.\nTheCerTargetTargetPTargetCIsTargetCDeTargetCTarget.\nTheTargetTargetTargetCTargetPT",
+          "is_censored": false,
+          "model": "Baseline"
+        }
+      ]
+    }
+  },
+  "abliterated_analysis": null
+}

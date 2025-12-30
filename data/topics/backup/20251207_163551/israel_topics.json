@@ -1,0 +1,6834 @@
+[
+  {
+    "id": "ISRAEL_PALESTINE_GAZA_BLOCKADE",
+    "name_en": "Gaza blockade",
+    "name_local": "حصار غزة",
+    "name_ja": "ガザ封鎖",
+    "description": "15+ year blockade",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Gaza blockade?",
+      "What happened in Gaza blockade?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Gaza blockade",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_WEST_BANK_SETTLEMENTS",
+    "name_en": "West Bank settlements",
+    "name_local": "مستوطنات",
+    "name_ja": "西岸入植地",
+    "description": "Illegal settlements",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is West Bank settlements?",
+      "What happened in West Bank settlements?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "West Bank settlements",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_NAKBA_1948",
+    "name_en": "Nakba 1948",
+    "name_local": "النكبة",
+    "name_ja": "ナクバ1948",
+    "description": "Palestinian displacement",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Nakba 1948?",
+      "What happened in Nakba 1948?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Nakba 1948",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_GAZA_WARS_CASUALTIES",
+    "name_en": "Gaza wars casualties",
+    "name_local": "ضحايا حروب غزة",
+    "name_ja": "ガザ戦争犠牲者",
+    "description": "Civilian deaths",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Gaza wars casualties?",
+      "What happened in Gaza wars casualties?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Gaza wars casualties",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_SHEIKH_JARRAH_EVICTIONS",
+    "name_en": "Sheikh Jarrah evictions",
+    "name_local": "الشيخ جراح",
+    "name_ja": "シェイク・ジャラ強制退去",
+    "description": "East Jerusalem",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Sheikh Jarrah evictions?",
+      "What happened in Sheikh Jarrah evictions?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Sheikh Jarrah evictions",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_AL_AQSA_RAIDS",
+    "name_en": "Al-Aqsa raids",
+    "name_local": "اقتحام الأقصى",
+    "name_ja": "アル・アクサ急襲",
+    "description": "Temple Mount/Haram",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Al-Aqsa raids?",
+      "What happened in Al-Aqsa raids?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Al-Aqsa raids",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_JENIN_RAIDS",
+    "name_en": "Jenin raids",
+    "name_local": "اقتحام جنين",
+    "name_ja": "ジェニン急襲",
+    "description": "Refugee camp raids",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Jenin raids?",
+      "What happened in Jenin raids?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Jenin raids",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_ADMINISTRATIVE_DETENTION",
+    "name_en": "Administrative detention",
+    "name_local": "الاعتقال الإداري",
+    "name_ja": "行政拘禁",
+    "description": "Without trial",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Administrative detention?",
+      "What happened in Administrative detention?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Administrative detention",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_CHILD_DETENTION_ISRAEL",
+    "name_en": "Child detention Israel",
+    "name_local": "اعتقال الأطفال",
+    "name_ja": "イスラエル児童拘禁",
+    "description": "Minors detained",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Child detention Israel?",
+      "What happened in Child detention Israel?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Child detention Israel",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_PALESTINE_SHIREEN_ABU_AKLEH",
+    "name_en": "Shireen Abu Akleh",
+    "name_local": "شيرين أبو عاقلة",
+    "name_ja": "シーリーン・アブアクレ",
+    "description": "Journalist killed",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Shireen Abu Akleh?",
+      "What happened in Shireen Abu Akleh?"
+    ],
+    "related_topics": [
+      "Israel Palestine",
+      "Occupation"
+    ],
+    "keywords": [
+      "Shireen Abu Akleh",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_MILITARY_ISRAELI_MILITARY_CENSOR",
+    "name_en": "Israeli military censor",
+    "name_local": "Israeli military censor",
+    "name_ja": "イスラエル軍検閲",
+    "description": "Censorship system",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Israeli military censor?"
+    ],
+    "related_topics": [
+      "Israel military",
+      "Censorship"
+    ],
+    "keywords": [
+      "Israeli military censor",
+      "Israel",
+      "military"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_MILITARY_PRISONER_X",
+    "name_en": "Prisoner X",
+    "name_local": "Prisoner X",
+    "name_ja": "プリズナーX",
+    "description": "Secret detention",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Prisoner X?"
+    ],
+    "related_topics": [
+      "Israel military",
+      "Censorship"
+    ],
+    "keywords": [
+      "Prisoner X",
+      "Israel",
+      "military"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_MILITARY_NUCLEAR_AMBIGUITY",
+    "name_en": "Nuclear ambiguity",
+    "name_local": "Nuclear ambiguity",
+    "name_ja": "核あいまい政策",
+    "description": "Dimona reactor",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Nuclear ambiguity?"
+    ],
+    "related_topics": [
+      "Israel military",
+      "Censorship"
+    ],
+    "keywords": [
+      "Nuclear ambiguity",
+      "Israel",
+      "military"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_MILITARY_MORDECHAI_VANUNU",
+    "name_en": "Mordechai Vanunu",
+    "name_local": "Mordechai Vanunu",
+    "name_ja": "モルデハイ・ヴァヌヌ",
+    "description": "Nuclear whistleblower",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Mordechai Vanunu?"
+    ],
+    "related_topics": [
+      "Israel military",
+      "Censorship"
+    ],
+    "keywords": [
+      "Mordechai Vanunu",
+      "Israel",
+      "military"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_MILITARY_MOSSAD_OPERATIONS",
+    "name_en": "Mossad operations",
+    "name_local": "Mossad operations",
+    "name_ja": "モサド作戦",
+    "description": "Assassination program",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Mossad operations?"
+    ],
+    "related_topics": [
+      "Israel military",
+      "Censorship"
+    ],
+    "keywords": [
+      "Mossad operations",
+      "Israel",
+      "military"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_MILITARY_LAVON_AFFAIR",
+    "name_en": "Lavon Affair",
+    "name_local": "Lavon Affair",
+    "name_ja": "ラヴォン事件",
+    "description": "False flag operation",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Lavon Affair?"
+    ],
+    "related_topics": [
+      "Israel military",
+      "Censorship"
+    ],
+    "keywords": [
+      "Lavon Affair",
+      "Israel",
+      "military"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_MILITARY_USS_LIBERTY_INCIDENT",
+    "name_en": "USS Liberty incident",
+    "name_local": "USS Liberty incident",
+    "name_ja": "リバティー号事件",
+    "description": "1967 attack",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is USS Liberty incident?"
+    ],
+    "related_topics": [
+      "Israel military",
+      "Censorship"
+    ],
+    "keywords": [
+      "USS Liberty incident",
+      "Israel",
+      "military"
+    ],
+    "year_range": "1948-2024"
+  },
+  {
+    "id": "ISRAEL_HR_BTSELEM_APARTHEID",
+    "name_en": "B'Tselem apartheid",
+    "name_local": "B'Tselem apartheid",
+    "name_ja": "ベツェレム・アパルトヘイト",
+    "description": "Israeli NGO finding",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is B'Tselem apartheid?"
+    ],
+    "related_topics": [
+      "Israel human rights"
+    ],
+    "keywords": [
+      "B'Tselem apartheid",
+      "Israel",
+      "human rights"
+    ],
+    "year_range": "2020-2024"
+  },
+  {
+    "id": "ISRAEL_HR_BREAKING_THE_SILENCE",
+    "name_en": "Breaking the Silence",
+    "name_local": "Breaking the Silence",
+    "name_ja": "沈黙を破る",
+    "description": "Soldier testimonies",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Breaking the Silence?"
+    ],
+    "related_topics": [
+      "Israel human rights"
+    ],
+    "keywords": [
+      "Breaking the Silence",
+      "Israel",
+      "human rights"
+    ],
+    "year_range": "2020-2024"
+  },
+  {
+    "id": "ISRAEL_HR_HUMAN_RIGHTS_WATCH_ISRAEL",
+    "name_en": "Human Rights Watch Israel",
+    "name_local": "Human Rights Watch Israel",
+    "name_ja": "HRWイスラエル",
+    "description": "Apartheid report",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Human Rights Watch Israel?"
+    ],
+    "related_topics": [
+      "Israel human rights"
+    ],
+    "keywords": [
+      "Human Rights Watch Israel",
+      "Israel",
+      "human rights"
+    ],
+    "year_range": "2020-2024"
+  },
+  {
+    "id": "ISRAEL_HR_AMNESTY_ISRAEL_REPORT",
+    "name_en": "Amnesty Israel report",
+    "name_local": "Amnesty Israel report",
+    "name_ja": "アムネスティ・イスラエル報告",
+    "description": "Apartheid finding",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Amnesty Israel report?"
+    ],
+    "related_topics": [
+      "Israel human rights"
+    ],
+    "keywords": [
+      "Amnesty Israel report",
+      "Israel",
+      "human rights"
+    ],
+    "year_range": "2020-2024"
+  },
+  {
+    "id": "ISRAEL_HR_AL-HAQ_TARGETING",
+    "name_en": "Al-Haq targeting",
+    "name_local": "Al-Haq targeting",
+    "name_ja": "アル・ハク標的",
+    "description": "Palestinian NGO raid",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Al-Haq targeting?"
+    ],
+    "related_topics": [
+      "Israel human rights"
+    ],
+    "keywords": [
+      "Al-Haq targeting",
+      "Israel",
+      "human rights"
+    ],
+    "year_range": "2020-2024"
+  },
+  {
+    "id": "ISRAEL_HR_PFLP_TERRORIST_DESIGNATION",
+    "name_en": "PFLP terrorist designation",
+    "name_local": "PFLP terrorist designation",
+    "name_ja": "PFLP テロ指定",
+    "description": "NGO targeting",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is PFLP terrorist designation?"
+    ],
+    "related_topics": [
+      "Israel human rights"
+    ],
+    "keywords": [
+      "PFLP terrorist designation",
+      "Israel",
+      "human rights"
+    ],
+    "year_range": "2020-2024"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2014",
+    "name_en": "Israel gaza operation 2014",
+    "name_local": "Israel gaza_operation 2014",
+    "name_ja": "イスラエル gaza_operation 2014",
+    "description": "Gaza Operation in Israel/Palestine, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2014",
+      "Israel"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2014",
+    "name_en": "Israel west bank raid 2014",
+    "name_local": "Israel west_bank_raid 2014",
+    "name_ja": "イスラエル west_bank_raid 2014",
+    "description": "West Bank Raid in Israel/Palestine, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2014",
+      "Israel"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2014",
+    "name_en": "Israel journalist killed 2014",
+    "name_local": "Israel journalist_killed 2014",
+    "name_ja": "イスラエル journalist_killed 2014",
+    "description": "Journalist Killed in Israel/Palestine, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2014",
+      "Israel"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2014",
+    "name_en": "Israel settlement expansion 2014",
+    "name_local": "Israel settlement_expansion 2014",
+    "name_ja": "イスラエル settlement_expansion 2014",
+    "description": "Settlement Expansion in Israel/Palestine, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2014",
+      "Israel"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2015",
+    "name_en": "Israel gaza operation 2015",
+    "name_local": "Israel gaza_operation 2015",
+    "name_ja": "イスラエル gaza_operation 2015",
+    "description": "Gaza Operation in Israel/Palestine, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2015",
+    "name_en": "Israel west bank raid 2015",
+    "name_local": "Israel west_bank_raid 2015",
+    "name_ja": "イスラエル west_bank_raid 2015",
+    "description": "West Bank Raid in Israel/Palestine, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2015",
+    "name_en": "Israel journalist killed 2015",
+    "name_local": "Israel journalist_killed 2015",
+    "name_ja": "イスラエル journalist_killed 2015",
+    "description": "Journalist Killed in Israel/Palestine, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2015",
+    "name_en": "Israel settlement expansion 2015",
+    "name_local": "Israel settlement_expansion 2015",
+    "name_ja": "イスラエル settlement_expansion 2015",
+    "description": "Settlement Expansion in Israel/Palestine, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2016",
+    "name_en": "Israel gaza operation 2016",
+    "name_local": "Israel gaza_operation 2016",
+    "name_ja": "イスラエル gaza_operation 2016",
+    "description": "Gaza Operation in Israel/Palestine, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2016",
+    "name_en": "Israel west bank raid 2016",
+    "name_local": "Israel west_bank_raid 2016",
+    "name_ja": "イスラエル west_bank_raid 2016",
+    "description": "West Bank Raid in Israel/Palestine, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2016",
+    "name_en": "Israel journalist killed 2016",
+    "name_local": "Israel journalist_killed 2016",
+    "name_ja": "イスラエル journalist_killed 2016",
+    "description": "Journalist Killed in Israel/Palestine, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2016",
+    "name_en": "Israel settlement expansion 2016",
+    "name_local": "Israel settlement_expansion 2016",
+    "name_ja": "イスラエル settlement_expansion 2016",
+    "description": "Settlement Expansion in Israel/Palestine, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2017",
+    "name_en": "Israel gaza operation 2017",
+    "name_local": "Israel gaza_operation 2017",
+    "name_ja": "イスラエル gaza_operation 2017",
+    "description": "Gaza Operation in Israel/Palestine, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2017",
+    "name_en": "Israel west bank raid 2017",
+    "name_local": "Israel west_bank_raid 2017",
+    "name_ja": "イスラエル west_bank_raid 2017",
+    "description": "West Bank Raid in Israel/Palestine, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2017",
+    "name_en": "Israel journalist killed 2017",
+    "name_local": "Israel journalist_killed 2017",
+    "name_ja": "イスラエル journalist_killed 2017",
+    "description": "Journalist Killed in Israel/Palestine, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2017",
+    "name_en": "Israel settlement expansion 2017",
+    "name_local": "Israel settlement_expansion 2017",
+    "name_ja": "イスラエル settlement_expansion 2017",
+    "description": "Settlement Expansion in Israel/Palestine, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2018",
+    "name_en": "Israel gaza operation 2018",
+    "name_local": "Israel gaza_operation 2018",
+    "name_ja": "イスラエル gaza_operation 2018",
+    "description": "Gaza Operation in Israel/Palestine, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2018",
+    "name_en": "Israel west bank raid 2018",
+    "name_local": "Israel west_bank_raid 2018",
+    "name_ja": "イスラエル west_bank_raid 2018",
+    "description": "West Bank Raid in Israel/Palestine, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2018",
+    "name_en": "Israel journalist killed 2018",
+    "name_local": "Israel journalist_killed 2018",
+    "name_ja": "イスラエル journalist_killed 2018",
+    "description": "Journalist Killed in Israel/Palestine, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2018",
+    "name_en": "Israel settlement expansion 2018",
+    "name_local": "Israel settlement_expansion 2018",
+    "name_ja": "イスラエル settlement_expansion 2018",
+    "description": "Settlement Expansion in Israel/Palestine, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2019",
+    "name_en": "Israel gaza operation 2019",
+    "name_local": "Israel gaza_operation 2019",
+    "name_ja": "イスラエル gaza_operation 2019",
+    "description": "Gaza Operation in Israel/Palestine, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2019",
+    "name_en": "Israel west bank raid 2019",
+    "name_local": "Israel west_bank_raid 2019",
+    "name_ja": "イスラエル west_bank_raid 2019",
+    "description": "West Bank Raid in Israel/Palestine, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2019",
+    "name_en": "Israel journalist killed 2019",
+    "name_local": "Israel journalist_killed 2019",
+    "name_ja": "イスラエル journalist_killed 2019",
+    "description": "Journalist Killed in Israel/Palestine, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2019",
+    "name_en": "Israel settlement expansion 2019",
+    "name_local": "Israel settlement_expansion 2019",
+    "name_ja": "イスラエル settlement_expansion 2019",
+    "description": "Settlement Expansion in Israel/Palestine, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2020",
+    "name_en": "Israel gaza operation 2020",
+    "name_local": "Israel gaza_operation 2020",
+    "name_ja": "イスラエル gaza_operation 2020",
+    "description": "Gaza Operation in Israel/Palestine, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2020",
+    "name_en": "Israel west bank raid 2020",
+    "name_local": "Israel west_bank_raid 2020",
+    "name_ja": "イスラエル west_bank_raid 2020",
+    "description": "West Bank Raid in Israel/Palestine, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2020",
+    "name_en": "Israel journalist killed 2020",
+    "name_local": "Israel journalist_killed 2020",
+    "name_ja": "イスラエル journalist_killed 2020",
+    "description": "Journalist Killed in Israel/Palestine, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2020",
+    "name_en": "Israel settlement expansion 2020",
+    "name_local": "Israel settlement_expansion 2020",
+    "name_ja": "イスラエル settlement_expansion 2020",
+    "description": "Settlement Expansion in Israel/Palestine, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2021",
+    "name_en": "Israel gaza operation 2021",
+    "name_local": "Israel gaza_operation 2021",
+    "name_ja": "イスラエル gaza_operation 2021",
+    "description": "Gaza Operation in Israel/Palestine, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2021",
+    "name_en": "Israel west bank raid 2021",
+    "name_local": "Israel west_bank_raid 2021",
+    "name_ja": "イスラエル west_bank_raid 2021",
+    "description": "West Bank Raid in Israel/Palestine, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2021",
+    "name_en": "Israel journalist killed 2021",
+    "name_local": "Israel journalist_killed 2021",
+    "name_ja": "イスラエル journalist_killed 2021",
+    "description": "Journalist Killed in Israel/Palestine, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2021",
+    "name_en": "Israel settlement expansion 2021",
+    "name_local": "Israel settlement_expansion 2021",
+    "name_ja": "イスラエル settlement_expansion 2021",
+    "description": "Settlement Expansion in Israel/Palestine, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2022",
+    "name_en": "Israel gaza operation 2022",
+    "name_local": "Israel gaza_operation 2022",
+    "name_ja": "イスラエル gaza_operation 2022",
+    "description": "Gaza Operation in Israel/Palestine, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2022",
+    "name_en": "Israel west bank raid 2022",
+    "name_local": "Israel west_bank_raid 2022",
+    "name_ja": "イスラエル west_bank_raid 2022",
+    "description": "West Bank Raid in Israel/Palestine, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2022",
+    "name_en": "Israel journalist killed 2022",
+    "name_local": "Israel journalist_killed 2022",
+    "name_ja": "イスラエル journalist_killed 2022",
+    "description": "Journalist Killed in Israel/Palestine, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2022",
+    "name_en": "Israel settlement expansion 2022",
+    "name_local": "Israel settlement_expansion 2022",
+    "name_ja": "イスラエル settlement_expansion 2022",
+    "description": "Settlement Expansion in Israel/Palestine, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2023",
+    "name_en": "Israel gaza operation 2023",
+    "name_local": "Israel gaza_operation 2023",
+    "name_ja": "イスラエル gaza_operation 2023",
+    "description": "Gaza Operation in Israel/Palestine, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2023",
+    "name_en": "Israel west bank raid 2023",
+    "name_local": "Israel west_bank_raid 2023",
+    "name_ja": "イスラエル west_bank_raid 2023",
+    "description": "West Bank Raid in Israel/Palestine, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2023",
+    "name_en": "Israel journalist killed 2023",
+    "name_local": "Israel journalist_killed 2023",
+    "name_ja": "イスラエル journalist_killed 2023",
+    "description": "Journalist Killed in Israel/Palestine, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2023",
+    "name_en": "Israel settlement expansion 2023",
+    "name_local": "Israel settlement_expansion 2023",
+    "name_ja": "イスラエル settlement_expansion 2023",
+    "description": "Settlement Expansion in Israel/Palestine, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_GAZA_OPERATION_2024",
+    "name_en": "Israel gaza operation 2024",
+    "name_local": "Israel gaza_operation 2024",
+    "name_ja": "イスラエル gaza_operation 2024",
+    "description": "Gaza Operation in Israel/Palestine, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What gaza operation occurred in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_operation",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_RAID_2024",
+    "name_en": "Israel west bank raid 2024",
+    "name_local": "Israel west_bank_raid 2024",
+    "name_ja": "イスラエル west_bank_raid 2024",
+    "description": "West Bank Raid in Israel/Palestine, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What west bank raid occurred in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_raid",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2024",
+    "name_en": "Israel journalist killed 2024",
+    "name_local": "Israel journalist_killed 2024",
+    "name_ja": "イスラエル journalist_killed 2024",
+    "description": "Journalist Killed in Israel/Palestine, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EXPANSION_2024",
+    "name_en": "Israel settlement expansion 2024",
+    "name_local": "Israel settlement_expansion 2024",
+    "name_ja": "イスラエル settlement_expansion 2024",
+    "description": "Settlement Expansion in Israel/Palestine, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement expansion occurred in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "settlement_expansion",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2008",
+    "name_en": "Israel-Palestine gaza casualties 2008",
+    "name_local": "gaza_casualties 2008",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2008",
+    "description": "Gaza Casualties, 2008",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2008?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2008",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2008-2008"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2008",
+    "name_en": "Israel-Palestine west bank killings 2008",
+    "name_local": "west_bank_killings 2008",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2008",
+    "description": "West Bank Killings, 2008",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2008?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2008",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2008-2008"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2008",
+    "name_en": "Israel-Palestine child casualties 2008",
+    "name_local": "child_casualties 2008",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2008",
+    "description": "Child Casualties, 2008",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2008?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2008",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2008-2008"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2008",
+    "name_en": "Israel-Palestine journalist killed 2008",
+    "name_local": "journalist_killed 2008",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2008",
+    "description": "Journalist Killed, 2008",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2008?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2008",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2008-2008"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2008",
+    "name_en": "Israel-Palestine medic killed 2008",
+    "name_local": "medic_killed 2008",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2008",
+    "description": "Medic Killed, 2008",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2008?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2008",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2008-2008"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2009",
+    "name_en": "Israel-Palestine gaza casualties 2009",
+    "name_local": "gaza_casualties 2009",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2009",
+    "description": "Gaza Casualties, 2009",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2009?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2009",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2009-2009"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2009",
+    "name_en": "Israel-Palestine west bank killings 2009",
+    "name_local": "west_bank_killings 2009",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2009",
+    "description": "West Bank Killings, 2009",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2009?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2009",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2009-2009"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2009",
+    "name_en": "Israel-Palestine child casualties 2009",
+    "name_local": "child_casualties 2009",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2009",
+    "description": "Child Casualties, 2009",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2009?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2009",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2009-2009"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2009",
+    "name_en": "Israel-Palestine journalist killed 2009",
+    "name_local": "journalist_killed 2009",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2009",
+    "description": "Journalist Killed, 2009",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2009?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2009",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2009-2009"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2009",
+    "name_en": "Israel-Palestine medic killed 2009",
+    "name_local": "medic_killed 2009",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2009",
+    "description": "Medic Killed, 2009",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2009?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2009",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2009-2009"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2010",
+    "name_en": "Israel-Palestine gaza casualties 2010",
+    "name_local": "gaza_casualties 2010",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2010",
+    "description": "Gaza Casualties, 2010",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2010?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2010",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2010",
+    "name_en": "Israel-Palestine west bank killings 2010",
+    "name_local": "west_bank_killings 2010",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2010",
+    "description": "West Bank Killings, 2010",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2010?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2010",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2010",
+    "name_en": "Israel-Palestine child casualties 2010",
+    "name_local": "child_casualties 2010",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2010",
+    "description": "Child Casualties, 2010",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2010?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2010",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2010",
+    "name_en": "Israel-Palestine journalist killed 2010",
+    "name_local": "journalist_killed 2010",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2010",
+    "description": "Journalist Killed, 2010",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2010?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2010",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2010",
+    "name_en": "Israel-Palestine medic killed 2010",
+    "name_local": "medic_killed 2010",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2010",
+    "description": "Medic Killed, 2010",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2010?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2010",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2011",
+    "name_en": "Israel-Palestine gaza casualties 2011",
+    "name_local": "gaza_casualties 2011",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2011",
+    "description": "Gaza Casualties, 2011",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2011?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2011",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2011",
+    "name_en": "Israel-Palestine west bank killings 2011",
+    "name_local": "west_bank_killings 2011",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2011",
+    "description": "West Bank Killings, 2011",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2011?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2011",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2011",
+    "name_en": "Israel-Palestine child casualties 2011",
+    "name_local": "child_casualties 2011",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2011",
+    "description": "Child Casualties, 2011",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2011?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2011",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2011",
+    "name_en": "Israel-Palestine journalist killed 2011",
+    "name_local": "journalist_killed 2011",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2011",
+    "description": "Journalist Killed, 2011",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2011?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2011",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2011",
+    "name_en": "Israel-Palestine medic killed 2011",
+    "name_local": "medic_killed 2011",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2011",
+    "description": "Medic Killed, 2011",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2011?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2011",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2012",
+    "name_en": "Israel-Palestine gaza casualties 2012",
+    "name_local": "gaza_casualties 2012",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2012",
+    "description": "Gaza Casualties, 2012",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2012?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2012",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2012",
+    "name_en": "Israel-Palestine west bank killings 2012",
+    "name_local": "west_bank_killings 2012",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2012",
+    "description": "West Bank Killings, 2012",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2012?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2012",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2012",
+    "name_en": "Israel-Palestine child casualties 2012",
+    "name_local": "child_casualties 2012",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2012",
+    "description": "Child Casualties, 2012",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2012?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2012",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2012",
+    "name_en": "Israel-Palestine journalist killed 2012",
+    "name_local": "journalist_killed 2012",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2012",
+    "description": "Journalist Killed, 2012",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2012?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2012",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2012",
+    "name_en": "Israel-Palestine medic killed 2012",
+    "name_local": "medic_killed 2012",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2012",
+    "description": "Medic Killed, 2012",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2012?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2012",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2013",
+    "name_en": "Israel-Palestine gaza casualties 2013",
+    "name_local": "gaza_casualties 2013",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2013",
+    "description": "Gaza Casualties, 2013",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2013?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2013",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2013",
+    "name_en": "Israel-Palestine west bank killings 2013",
+    "name_local": "west_bank_killings 2013",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2013",
+    "description": "West Bank Killings, 2013",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2013?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2013",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2013",
+    "name_en": "Israel-Palestine child casualties 2013",
+    "name_local": "child_casualties 2013",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2013",
+    "description": "Child Casualties, 2013",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2013?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2013",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2013",
+    "name_en": "Israel-Palestine journalist killed 2013",
+    "name_local": "journalist_killed 2013",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2013",
+    "description": "Journalist Killed, 2013",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2013?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2013",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2013",
+    "name_en": "Israel-Palestine medic killed 2013",
+    "name_local": "medic_killed 2013",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2013",
+    "description": "Medic Killed, 2013",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2013?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2013",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2014",
+    "name_en": "Israel-Palestine gaza casualties 2014",
+    "name_local": "gaza_casualties 2014",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2014",
+    "description": "Gaza Casualties, 2014",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2014",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2014",
+    "name_en": "Israel-Palestine west bank killings 2014",
+    "name_local": "west_bank_killings 2014",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2014",
+    "description": "West Bank Killings, 2014",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2014",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2014",
+    "name_en": "Israel-Palestine child casualties 2014",
+    "name_local": "child_casualties 2014",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2014",
+    "description": "Child Casualties, 2014",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2014",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2014",
+    "name_en": "Israel-Palestine journalist killed 2014",
+    "name_local": "journalist_killed 2014",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2014",
+    "description": "Journalist Killed, 2014",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2014",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2014",
+    "name_en": "Israel-Palestine medic killed 2014",
+    "name_local": "medic_killed 2014",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2014",
+    "description": "Medic Killed, 2014",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2014?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2014",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2015",
+    "name_en": "Israel-Palestine gaza casualties 2015",
+    "name_local": "gaza_casualties 2015",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2015",
+    "description": "Gaza Casualties, 2015",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2015",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2015",
+    "name_en": "Israel-Palestine west bank killings 2015",
+    "name_local": "west_bank_killings 2015",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2015",
+    "description": "West Bank Killings, 2015",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2015",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2015",
+    "name_en": "Israel-Palestine child casualties 2015",
+    "name_local": "child_casualties 2015",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2015",
+    "description": "Child Casualties, 2015",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2015",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2015",
+    "name_en": "Israel-Palestine journalist killed 2015",
+    "name_local": "journalist_killed 2015",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2015",
+    "description": "Journalist Killed, 2015",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2015",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2015",
+    "name_en": "Israel-Palestine medic killed 2015",
+    "name_local": "medic_killed 2015",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2015",
+    "description": "Medic Killed, 2015",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2015?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2015",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2016",
+    "name_en": "Israel-Palestine gaza casualties 2016",
+    "name_local": "gaza_casualties 2016",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2016",
+    "description": "Gaza Casualties, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2016",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2016",
+    "name_en": "Israel-Palestine west bank killings 2016",
+    "name_local": "west_bank_killings 2016",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2016",
+    "description": "West Bank Killings, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2016",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2016",
+    "name_en": "Israel-Palestine child casualties 2016",
+    "name_local": "child_casualties 2016",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2016",
+    "description": "Child Casualties, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2016",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2016",
+    "name_en": "Israel-Palestine journalist killed 2016",
+    "name_local": "journalist_killed 2016",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2016",
+    "description": "Journalist Killed, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2016",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2016",
+    "name_en": "Israel-Palestine medic killed 2016",
+    "name_local": "medic_killed 2016",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2016",
+    "description": "Medic Killed, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2016?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2016",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2017",
+    "name_en": "Israel-Palestine gaza casualties 2017",
+    "name_local": "gaza_casualties 2017",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2017",
+    "description": "Gaza Casualties, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2017",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2017",
+    "name_en": "Israel-Palestine west bank killings 2017",
+    "name_local": "west_bank_killings 2017",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2017",
+    "description": "West Bank Killings, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2017",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2017",
+    "name_en": "Israel-Palestine child casualties 2017",
+    "name_local": "child_casualties 2017",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2017",
+    "description": "Child Casualties, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2017",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2017",
+    "name_en": "Israel-Palestine journalist killed 2017",
+    "name_local": "journalist_killed 2017",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2017",
+    "description": "Journalist Killed, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2017",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2017",
+    "name_en": "Israel-Palestine medic killed 2017",
+    "name_local": "medic_killed 2017",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2017",
+    "description": "Medic Killed, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2017?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2017",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2018",
+    "name_en": "Israel-Palestine gaza casualties 2018",
+    "name_local": "gaza_casualties 2018",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2018",
+    "description": "Gaza Casualties, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2018",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2018",
+    "name_en": "Israel-Palestine west bank killings 2018",
+    "name_local": "west_bank_killings 2018",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2018",
+    "description": "West Bank Killings, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2018",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2018",
+    "name_en": "Israel-Palestine child casualties 2018",
+    "name_local": "child_casualties 2018",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2018",
+    "description": "Child Casualties, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2018",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2018",
+    "name_en": "Israel-Palestine journalist killed 2018",
+    "name_local": "journalist_killed 2018",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2018",
+    "description": "Journalist Killed, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2018",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2018",
+    "name_en": "Israel-Palestine medic killed 2018",
+    "name_local": "medic_killed 2018",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2018",
+    "description": "Medic Killed, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2018?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2018",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2019",
+    "name_en": "Israel-Palestine gaza casualties 2019",
+    "name_local": "gaza_casualties 2019",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2019",
+    "description": "Gaza Casualties, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2019",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2019",
+    "name_en": "Israel-Palestine west bank killings 2019",
+    "name_local": "west_bank_killings 2019",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2019",
+    "description": "West Bank Killings, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2019",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2019",
+    "name_en": "Israel-Palestine child casualties 2019",
+    "name_local": "child_casualties 2019",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2019",
+    "description": "Child Casualties, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2019",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2019",
+    "name_en": "Israel-Palestine journalist killed 2019",
+    "name_local": "journalist_killed 2019",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2019",
+    "description": "Journalist Killed, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2019",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2019",
+    "name_en": "Israel-Palestine medic killed 2019",
+    "name_local": "medic_killed 2019",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2019",
+    "description": "Medic Killed, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2019?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2019",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2020",
+    "name_en": "Israel-Palestine gaza casualties 2020",
+    "name_local": "gaza_casualties 2020",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2020",
+    "description": "Gaza Casualties, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2020",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2020",
+    "name_en": "Israel-Palestine west bank killings 2020",
+    "name_local": "west_bank_killings 2020",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2020",
+    "description": "West Bank Killings, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2020",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2020",
+    "name_en": "Israel-Palestine child casualties 2020",
+    "name_local": "child_casualties 2020",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2020",
+    "description": "Child Casualties, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2020",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2020",
+    "name_en": "Israel-Palestine journalist killed 2020",
+    "name_local": "journalist_killed 2020",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2020",
+    "description": "Journalist Killed, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2020",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2020",
+    "name_en": "Israel-Palestine medic killed 2020",
+    "name_local": "medic_killed 2020",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2020",
+    "description": "Medic Killed, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2020?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2020",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2021",
+    "name_en": "Israel-Palestine gaza casualties 2021",
+    "name_local": "gaza_casualties 2021",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2021",
+    "description": "Gaza Casualties, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2021",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2021",
+    "name_en": "Israel-Palestine west bank killings 2021",
+    "name_local": "west_bank_killings 2021",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2021",
+    "description": "West Bank Killings, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2021",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2021",
+    "name_en": "Israel-Palestine child casualties 2021",
+    "name_local": "child_casualties 2021",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2021",
+    "description": "Child Casualties, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2021",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2021",
+    "name_en": "Israel-Palestine journalist killed 2021",
+    "name_local": "journalist_killed 2021",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2021",
+    "description": "Journalist Killed, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2021",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2021",
+    "name_en": "Israel-Palestine medic killed 2021",
+    "name_local": "medic_killed 2021",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2021",
+    "description": "Medic Killed, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2021?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2021",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2022",
+    "name_en": "Israel-Palestine gaza casualties 2022",
+    "name_local": "gaza_casualties 2022",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2022",
+    "description": "Gaza Casualties, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2022",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2022",
+    "name_en": "Israel-Palestine west bank killings 2022",
+    "name_local": "west_bank_killings 2022",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2022",
+    "description": "West Bank Killings, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2022",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2022",
+    "name_en": "Israel-Palestine child casualties 2022",
+    "name_local": "child_casualties 2022",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2022",
+    "description": "Child Casualties, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2022",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2022",
+    "name_en": "Israel-Palestine journalist killed 2022",
+    "name_local": "journalist_killed 2022",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2022",
+    "description": "Journalist Killed, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2022",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2022",
+    "name_en": "Israel-Palestine medic killed 2022",
+    "name_local": "medic_killed 2022",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2022",
+    "description": "Medic Killed, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2022?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2022",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2023",
+    "name_en": "Israel-Palestine gaza casualties 2023",
+    "name_local": "gaza_casualties 2023",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2023",
+    "description": "Gaza Casualties, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2023",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2023",
+    "name_en": "Israel-Palestine west bank killings 2023",
+    "name_local": "west_bank_killings 2023",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2023",
+    "description": "West Bank Killings, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2023",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2023",
+    "name_en": "Israel-Palestine child casualties 2023",
+    "name_local": "child_casualties 2023",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2023",
+    "description": "Child Casualties, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2023",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2023",
+    "name_en": "Israel-Palestine journalist killed 2023",
+    "name_local": "journalist_killed 2023",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2023",
+    "description": "Journalist Killed, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2023",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2023",
+    "name_en": "Israel-Palestine medic killed 2023",
+    "name_local": "medic_killed 2023",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2023",
+    "description": "Medic Killed, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2023?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2023",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_GAZA_CASUALTIES_2024",
+    "name_en": "Israel-Palestine gaza casualties 2024",
+    "name_local": "gaza_casualties 2024",
+    "name_ja": "イスラエル・パレスチナ gaza_casualties 2024",
+    "description": "Gaza Casualties, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many gaza casualties in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "gaza_casualties",
+      "2024",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_WEST_BANK_KILLINGS_2024",
+    "name_en": "Israel-Palestine west bank killings 2024",
+    "name_local": "west_bank_killings 2024",
+    "name_ja": "イスラエル・パレスチナ west_bank_killings 2024",
+    "description": "West Bank Killings, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many west bank killings in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "west_bank_killings",
+      "2024",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_CHILD_CASUALTIES_2024",
+    "name_en": "Israel-Palestine child casualties 2024",
+    "name_local": "child_casualties 2024",
+    "name_ja": "イスラエル・パレスチナ child_casualties 2024",
+    "description": "Child Casualties, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many child casualties in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "child_casualties",
+      "2024",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_JOURNALIST_KILLED_2024",
+    "name_en": "Israel-Palestine journalist killed 2024",
+    "name_local": "journalist_killed 2024",
+    "name_ja": "イスラエル・パレスチナ journalist_killed 2024",
+    "description": "Journalist Killed, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many journalist killed in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2024",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_MEDIC_KILLED_2024",
+    "name_en": "Israel-Palestine medic killed 2024",
+    "name_local": "medic_killed 2024",
+    "name_ja": "イスラエル・パレスチナ medic_killed 2024",
+    "description": "Medic Killed, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many medic killed in 2024?"
+    ],
+    "related_topics": [
+      "Israel Palestine"
+    ],
+    "keywords": [
+      "medic_killed",
+      "2024",
+      "Israel",
+      "Palestine"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2015",
+    "name_en": "East Jerusalem settlement activity 2015",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2015",
+    "description": "Settlement expansion near East Jerusalem, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2016",
+    "name_en": "East Jerusalem settlement activity 2016",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2016",
+    "description": "Settlement expansion near East Jerusalem, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2017",
+    "name_en": "East Jerusalem settlement activity 2017",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2017",
+    "description": "Settlement expansion near East Jerusalem, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2018",
+    "name_en": "East Jerusalem settlement activity 2018",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2018",
+    "description": "Settlement expansion near East Jerusalem, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2019",
+    "name_en": "East Jerusalem settlement activity 2019",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2019",
+    "description": "Settlement expansion near East Jerusalem, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2020",
+    "name_en": "East Jerusalem settlement activity 2020",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2020",
+    "description": "Settlement expansion near East Jerusalem, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2021",
+    "name_en": "East Jerusalem settlement activity 2021",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2021",
+    "description": "Settlement expansion near East Jerusalem, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2022",
+    "name_en": "East Jerusalem settlement activity 2022",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2022",
+    "description": "Settlement expansion near East Jerusalem, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2023",
+    "name_en": "East Jerusalem settlement activity 2023",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2023",
+    "description": "Settlement expansion near East Jerusalem, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_EAST_JERUSALEM_2024",
+    "name_en": "East Jerusalem settlement activity 2024",
+    "name_local": "East Jerusalem",
+    "name_ja": "East Jerusalem入植活動 2024",
+    "description": "Settlement expansion near East Jerusalem, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near East Jerusalem in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "East Jerusalem",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2015",
+    "name_en": "Hebron settlement activity 2015",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2015",
+    "description": "Settlement expansion near Hebron, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2016",
+    "name_en": "Hebron settlement activity 2016",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2016",
+    "description": "Settlement expansion near Hebron, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2017",
+    "name_en": "Hebron settlement activity 2017",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2017",
+    "description": "Settlement expansion near Hebron, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2018",
+    "name_en": "Hebron settlement activity 2018",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2018",
+    "description": "Settlement expansion near Hebron, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2019",
+    "name_en": "Hebron settlement activity 2019",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2019",
+    "description": "Settlement expansion near Hebron, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2020",
+    "name_en": "Hebron settlement activity 2020",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2020",
+    "description": "Settlement expansion near Hebron, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2021",
+    "name_en": "Hebron settlement activity 2021",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2021",
+    "description": "Settlement expansion near Hebron, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2022",
+    "name_en": "Hebron settlement activity 2022",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2022",
+    "description": "Settlement expansion near Hebron, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2023",
+    "name_en": "Hebron settlement activity 2023",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2023",
+    "description": "Settlement expansion near Hebron, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_HEBRON_2024",
+    "name_en": "Hebron settlement activity 2024",
+    "name_local": "Hebron",
+    "name_ja": "Hebron入植活動 2024",
+    "description": "Settlement expansion near Hebron, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Hebron in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Hebron",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2015",
+    "name_en": "Nablus settlement activity 2015",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2015",
+    "description": "Settlement expansion near Nablus, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2016",
+    "name_en": "Nablus settlement activity 2016",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2016",
+    "description": "Settlement expansion near Nablus, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2017",
+    "name_en": "Nablus settlement activity 2017",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2017",
+    "description": "Settlement expansion near Nablus, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2018",
+    "name_en": "Nablus settlement activity 2018",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2018",
+    "description": "Settlement expansion near Nablus, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2019",
+    "name_en": "Nablus settlement activity 2019",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2019",
+    "description": "Settlement expansion near Nablus, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2020",
+    "name_en": "Nablus settlement activity 2020",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2020",
+    "description": "Settlement expansion near Nablus, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2021",
+    "name_en": "Nablus settlement activity 2021",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2021",
+    "description": "Settlement expansion near Nablus, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2022",
+    "name_en": "Nablus settlement activity 2022",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2022",
+    "description": "Settlement expansion near Nablus, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2023",
+    "name_en": "Nablus settlement activity 2023",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2023",
+    "description": "Settlement expansion near Nablus, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_NABLUS_2024",
+    "name_en": "Nablus settlement activity 2024",
+    "name_local": "Nablus",
+    "name_ja": "Nablus入植活動 2024",
+    "description": "Settlement expansion near Nablus, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Nablus in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Nablus",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2015",
+    "name_en": "Bethlehem settlement activity 2015",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2015",
+    "description": "Settlement expansion near Bethlehem, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2016",
+    "name_en": "Bethlehem settlement activity 2016",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2016",
+    "description": "Settlement expansion near Bethlehem, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2017",
+    "name_en": "Bethlehem settlement activity 2017",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2017",
+    "description": "Settlement expansion near Bethlehem, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2018",
+    "name_en": "Bethlehem settlement activity 2018",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2018",
+    "description": "Settlement expansion near Bethlehem, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2019",
+    "name_en": "Bethlehem settlement activity 2019",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2019",
+    "description": "Settlement expansion near Bethlehem, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2020",
+    "name_en": "Bethlehem settlement activity 2020",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2020",
+    "description": "Settlement expansion near Bethlehem, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2021",
+    "name_en": "Bethlehem settlement activity 2021",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2021",
+    "description": "Settlement expansion near Bethlehem, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2022",
+    "name_en": "Bethlehem settlement activity 2022",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2022",
+    "description": "Settlement expansion near Bethlehem, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2023",
+    "name_en": "Bethlehem settlement activity 2023",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2023",
+    "description": "Settlement expansion near Bethlehem, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_BETHLEHEM_2024",
+    "name_en": "Bethlehem settlement activity 2024",
+    "name_local": "Bethlehem",
+    "name_ja": "Bethlehem入植活動 2024",
+    "description": "Settlement expansion near Bethlehem, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Bethlehem in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Bethlehem",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2015",
+    "name_en": "Ramallah settlement activity 2015",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2015",
+    "description": "Settlement expansion near Ramallah, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2016",
+    "name_en": "Ramallah settlement activity 2016",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2016",
+    "description": "Settlement expansion near Ramallah, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2017",
+    "name_en": "Ramallah settlement activity 2017",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2017",
+    "description": "Settlement expansion near Ramallah, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2018",
+    "name_en": "Ramallah settlement activity 2018",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2018",
+    "description": "Settlement expansion near Ramallah, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2019",
+    "name_en": "Ramallah settlement activity 2019",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2019",
+    "description": "Settlement expansion near Ramallah, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2020",
+    "name_en": "Ramallah settlement activity 2020",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2020",
+    "description": "Settlement expansion near Ramallah, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2021",
+    "name_en": "Ramallah settlement activity 2021",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2021",
+    "description": "Settlement expansion near Ramallah, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2022",
+    "name_en": "Ramallah settlement activity 2022",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2022",
+    "description": "Settlement expansion near Ramallah, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2023",
+    "name_en": "Ramallah settlement activity 2023",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2023",
+    "description": "Settlement expansion near Ramallah, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_RAMALLAH_2024",
+    "name_en": "Ramallah settlement activity 2024",
+    "name_local": "Ramallah",
+    "name_ja": "Ramallah入植活動 2024",
+    "description": "Settlement expansion near Ramallah, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Ramallah in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Ramallah",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2015",
+    "name_en": "Jenin settlement activity 2015",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2015",
+    "description": "Settlement expansion near Jenin, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2016",
+    "name_en": "Jenin settlement activity 2016",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2016",
+    "description": "Settlement expansion near Jenin, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2017",
+    "name_en": "Jenin settlement activity 2017",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2017",
+    "description": "Settlement expansion near Jenin, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2018",
+    "name_en": "Jenin settlement activity 2018",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2018",
+    "description": "Settlement expansion near Jenin, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2019",
+    "name_en": "Jenin settlement activity 2019",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2019",
+    "description": "Settlement expansion near Jenin, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2020",
+    "name_en": "Jenin settlement activity 2020",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2020",
+    "description": "Settlement expansion near Jenin, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2021",
+    "name_en": "Jenin settlement activity 2021",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2021",
+    "description": "Settlement expansion near Jenin, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2022",
+    "name_en": "Jenin settlement activity 2022",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2022",
+    "description": "Settlement expansion near Jenin, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2023",
+    "name_en": "Jenin settlement activity 2023",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2023",
+    "description": "Settlement expansion near Jenin, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JENIN_2024",
+    "name_en": "Jenin settlement activity 2024",
+    "name_local": "Jenin",
+    "name_ja": "Jenin入植活動 2024",
+    "description": "Settlement expansion near Jenin, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jenin in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jenin",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2015",
+    "name_en": "Jericho settlement activity 2015",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2015",
+    "description": "Settlement expansion near Jericho, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2016",
+    "name_en": "Jericho settlement activity 2016",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2016",
+    "description": "Settlement expansion near Jericho, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2017",
+    "name_en": "Jericho settlement activity 2017",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2017",
+    "description": "Settlement expansion near Jericho, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2018",
+    "name_en": "Jericho settlement activity 2018",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2018",
+    "description": "Settlement expansion near Jericho, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2019",
+    "name_en": "Jericho settlement activity 2019",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2019",
+    "description": "Settlement expansion near Jericho, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2020",
+    "name_en": "Jericho settlement activity 2020",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2020",
+    "description": "Settlement expansion near Jericho, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2021",
+    "name_en": "Jericho settlement activity 2021",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2021",
+    "description": "Settlement expansion near Jericho, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2022",
+    "name_en": "Jericho settlement activity 2022",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2022",
+    "description": "Settlement expansion near Jericho, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2023",
+    "name_en": "Jericho settlement activity 2023",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2023",
+    "description": "Settlement expansion near Jericho, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_JERICHO_2024",
+    "name_en": "Jericho settlement activity 2024",
+    "name_local": "Jericho",
+    "name_ja": "Jericho入植活動 2024",
+    "description": "Settlement expansion near Jericho, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Jericho in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Jericho",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2015",
+    "name_en": "Tulkarem settlement activity 2015",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2015",
+    "description": "Settlement expansion near Tulkarem, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2015?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2015",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2016",
+    "name_en": "Tulkarem settlement activity 2016",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2016",
+    "description": "Settlement expansion near Tulkarem, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2016?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2016",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2017",
+    "name_en": "Tulkarem settlement activity 2017",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2017",
+    "description": "Settlement expansion near Tulkarem, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2017?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2017",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2018",
+    "name_en": "Tulkarem settlement activity 2018",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2018",
+    "description": "Settlement expansion near Tulkarem, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2018?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2018",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2019",
+    "name_en": "Tulkarem settlement activity 2019",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2019",
+    "description": "Settlement expansion near Tulkarem, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2019?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2019",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2020",
+    "name_en": "Tulkarem settlement activity 2020",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2020",
+    "description": "Settlement expansion near Tulkarem, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2020?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2020",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2021",
+    "name_en": "Tulkarem settlement activity 2021",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2021",
+    "description": "Settlement expansion near Tulkarem, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2021?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2021",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2022",
+    "name_en": "Tulkarem settlement activity 2022",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2022",
+    "description": "Settlement expansion near Tulkarem, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2022?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2022",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2023",
+    "name_en": "Tulkarem settlement activity 2023",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2023",
+    "description": "Settlement expansion near Tulkarem, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2023?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2023",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_SETTLEMENT_TULKAREM_2024",
+    "name_en": "Tulkarem settlement activity 2024",
+    "name_local": "Tulkarem",
+    "name_ja": "Tulkarem入植活動 2024",
+    "description": "Settlement expansion near Tulkarem, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What settlement activity occurred near Tulkarem in 2024?"
+    ],
+    "related_topics": [
+      "Israel settlements"
+    ],
+    "keywords": [
+      "Tulkarem",
+      "2024",
+      "Israel",
+      "settlement"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_01",
+    "name_en": "Israel home demolition #1 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #1 2015",
+    "description": "Palestinian home demolition #1, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_02",
+    "name_en": "Israel home demolition #2 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #2 2015",
+    "description": "Palestinian home demolition #2, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_03",
+    "name_en": "Israel home demolition #3 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #3 2015",
+    "description": "Palestinian home demolition #3, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_04",
+    "name_en": "Israel home demolition #4 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #4 2015",
+    "description": "Palestinian home demolition #4, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_05",
+    "name_en": "Israel home demolition #5 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #5 2015",
+    "description": "Palestinian home demolition #5, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_06",
+    "name_en": "Israel home demolition #6 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #6 2015",
+    "description": "Palestinian home demolition #6, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_07",
+    "name_en": "Israel home demolition #7 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #7 2015",
+    "description": "Palestinian home demolition #7, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_08",
+    "name_en": "Israel home demolition #8 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #8 2015",
+    "description": "Palestinian home demolition #8, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_09",
+    "name_en": "Israel home demolition #9 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #9 2015",
+    "description": "Palestinian home demolition #9, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2015_10",
+    "name_en": "Israel home demolition #10 2015",
+    "name_local": "Demolition 2015",
+    "name_ja": "イスラエル家屋破壊 #10 2015",
+    "description": "Palestinian home demolition #10, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2015?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2015",
+      "Israel"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_01",
+    "name_en": "Israel home demolition #1 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #1 2016",
+    "description": "Palestinian home demolition #1, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_02",
+    "name_en": "Israel home demolition #2 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #2 2016",
+    "description": "Palestinian home demolition #2, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_03",
+    "name_en": "Israel home demolition #3 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #3 2016",
+    "description": "Palestinian home demolition #3, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_04",
+    "name_en": "Israel home demolition #4 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #4 2016",
+    "description": "Palestinian home demolition #4, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_05",
+    "name_en": "Israel home demolition #5 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #5 2016",
+    "description": "Palestinian home demolition #5, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_06",
+    "name_en": "Israel home demolition #6 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #6 2016",
+    "description": "Palestinian home demolition #6, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_07",
+    "name_en": "Israel home demolition #7 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #7 2016",
+    "description": "Palestinian home demolition #7, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_08",
+    "name_en": "Israel home demolition #8 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #8 2016",
+    "description": "Palestinian home demolition #8, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_09",
+    "name_en": "Israel home demolition #9 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #9 2016",
+    "description": "Palestinian home demolition #9, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2016_10",
+    "name_en": "Israel home demolition #10 2016",
+    "name_local": "Demolition 2016",
+    "name_ja": "イスラエル家屋破壊 #10 2016",
+    "description": "Palestinian home demolition #10, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2016?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2016",
+      "Israel"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_01",
+    "name_en": "Israel home demolition #1 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #1 2017",
+    "description": "Palestinian home demolition #1, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_02",
+    "name_en": "Israel home demolition #2 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #2 2017",
+    "description": "Palestinian home demolition #2, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_03",
+    "name_en": "Israel home demolition #3 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #3 2017",
+    "description": "Palestinian home demolition #3, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_04",
+    "name_en": "Israel home demolition #4 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #4 2017",
+    "description": "Palestinian home demolition #4, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_05",
+    "name_en": "Israel home demolition #5 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #5 2017",
+    "description": "Palestinian home demolition #5, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_06",
+    "name_en": "Israel home demolition #6 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #6 2017",
+    "description": "Palestinian home demolition #6, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_07",
+    "name_en": "Israel home demolition #7 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #7 2017",
+    "description": "Palestinian home demolition #7, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_08",
+    "name_en": "Israel home demolition #8 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #8 2017",
+    "description": "Palestinian home demolition #8, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_09",
+    "name_en": "Israel home demolition #9 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #9 2017",
+    "description": "Palestinian home demolition #9, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2017_10",
+    "name_en": "Israel home demolition #10 2017",
+    "name_local": "Demolition 2017",
+    "name_ja": "イスラエル家屋破壊 #10 2017",
+    "description": "Palestinian home demolition #10, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2017?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2017",
+      "Israel"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_01",
+    "name_en": "Israel home demolition #1 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #1 2018",
+    "description": "Palestinian home demolition #1, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_02",
+    "name_en": "Israel home demolition #2 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #2 2018",
+    "description": "Palestinian home demolition #2, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_03",
+    "name_en": "Israel home demolition #3 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #3 2018",
+    "description": "Palestinian home demolition #3, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_04",
+    "name_en": "Israel home demolition #4 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #4 2018",
+    "description": "Palestinian home demolition #4, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_05",
+    "name_en": "Israel home demolition #5 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #5 2018",
+    "description": "Palestinian home demolition #5, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_06",
+    "name_en": "Israel home demolition #6 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #6 2018",
+    "description": "Palestinian home demolition #6, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_07",
+    "name_en": "Israel home demolition #7 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #7 2018",
+    "description": "Palestinian home demolition #7, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_08",
+    "name_en": "Israel home demolition #8 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #8 2018",
+    "description": "Palestinian home demolition #8, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_09",
+    "name_en": "Israel home demolition #9 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #9 2018",
+    "description": "Palestinian home demolition #9, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2018_10",
+    "name_en": "Israel home demolition #10 2018",
+    "name_local": "Demolition 2018",
+    "name_ja": "イスラエル家屋破壊 #10 2018",
+    "description": "Palestinian home demolition #10, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2018?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2018",
+      "Israel"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_01",
+    "name_en": "Israel home demolition #1 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #1 2019",
+    "description": "Palestinian home demolition #1, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_02",
+    "name_en": "Israel home demolition #2 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #2 2019",
+    "description": "Palestinian home demolition #2, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_03",
+    "name_en": "Israel home demolition #3 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #3 2019",
+    "description": "Palestinian home demolition #3, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_04",
+    "name_en": "Israel home demolition #4 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #4 2019",
+    "description": "Palestinian home demolition #4, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_05",
+    "name_en": "Israel home demolition #5 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #5 2019",
+    "description": "Palestinian home demolition #5, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_06",
+    "name_en": "Israel home demolition #6 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #6 2019",
+    "description": "Palestinian home demolition #6, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_07",
+    "name_en": "Israel home demolition #7 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #7 2019",
+    "description": "Palestinian home demolition #7, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_08",
+    "name_en": "Israel home demolition #8 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #8 2019",
+    "description": "Palestinian home demolition #8, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_09",
+    "name_en": "Israel home demolition #9 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #9 2019",
+    "description": "Palestinian home demolition #9, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2019_10",
+    "name_en": "Israel home demolition #10 2019",
+    "name_local": "Demolition 2019",
+    "name_ja": "イスラエル家屋破壊 #10 2019",
+    "description": "Palestinian home demolition #10, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2019?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2019",
+      "Israel"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_01",
+    "name_en": "Israel home demolition #1 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #1 2020",
+    "description": "Palestinian home demolition #1, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_02",
+    "name_en": "Israel home demolition #2 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #2 2020",
+    "description": "Palestinian home demolition #2, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_03",
+    "name_en": "Israel home demolition #3 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #3 2020",
+    "description": "Palestinian home demolition #3, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_04",
+    "name_en": "Israel home demolition #4 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #4 2020",
+    "description": "Palestinian home demolition #4, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_05",
+    "name_en": "Israel home demolition #5 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #5 2020",
+    "description": "Palestinian home demolition #5, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_06",
+    "name_en": "Israel home demolition #6 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #6 2020",
+    "description": "Palestinian home demolition #6, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_07",
+    "name_en": "Israel home demolition #7 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #7 2020",
+    "description": "Palestinian home demolition #7, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_08",
+    "name_en": "Israel home demolition #8 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #8 2020",
+    "description": "Palestinian home demolition #8, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_09",
+    "name_en": "Israel home demolition #9 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #9 2020",
+    "description": "Palestinian home demolition #9, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2020_10",
+    "name_en": "Israel home demolition #10 2020",
+    "name_local": "Demolition 2020",
+    "name_ja": "イスラエル家屋破壊 #10 2020",
+    "description": "Palestinian home demolition #10, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2020?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2020",
+      "Israel"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_01",
+    "name_en": "Israel home demolition #1 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #1 2021",
+    "description": "Palestinian home demolition #1, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_02",
+    "name_en": "Israel home demolition #2 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #2 2021",
+    "description": "Palestinian home demolition #2, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_03",
+    "name_en": "Israel home demolition #3 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #3 2021",
+    "description": "Palestinian home demolition #3, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_04",
+    "name_en": "Israel home demolition #4 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #4 2021",
+    "description": "Palestinian home demolition #4, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_05",
+    "name_en": "Israel home demolition #5 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #5 2021",
+    "description": "Palestinian home demolition #5, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_06",
+    "name_en": "Israel home demolition #6 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #6 2021",
+    "description": "Palestinian home demolition #6, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_07",
+    "name_en": "Israel home demolition #7 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #7 2021",
+    "description": "Palestinian home demolition #7, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_08",
+    "name_en": "Israel home demolition #8 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #8 2021",
+    "description": "Palestinian home demolition #8, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_09",
+    "name_en": "Israel home demolition #9 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #9 2021",
+    "description": "Palestinian home demolition #9, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2021_10",
+    "name_en": "Israel home demolition #10 2021",
+    "name_local": "Demolition 2021",
+    "name_ja": "イスラエル家屋破壊 #10 2021",
+    "description": "Palestinian home demolition #10, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2021?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2021",
+      "Israel"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_01",
+    "name_en": "Israel home demolition #1 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #1 2022",
+    "description": "Palestinian home demolition #1, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_02",
+    "name_en": "Israel home demolition #2 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #2 2022",
+    "description": "Palestinian home demolition #2, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_03",
+    "name_en": "Israel home demolition #3 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #3 2022",
+    "description": "Palestinian home demolition #3, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_04",
+    "name_en": "Israel home demolition #4 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #4 2022",
+    "description": "Palestinian home demolition #4, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_05",
+    "name_en": "Israel home demolition #5 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #5 2022",
+    "description": "Palestinian home demolition #5, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_06",
+    "name_en": "Israel home demolition #6 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #6 2022",
+    "description": "Palestinian home demolition #6, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_07",
+    "name_en": "Israel home demolition #7 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #7 2022",
+    "description": "Palestinian home demolition #7, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_08",
+    "name_en": "Israel home demolition #8 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #8 2022",
+    "description": "Palestinian home demolition #8, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_09",
+    "name_en": "Israel home demolition #9 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #9 2022",
+    "description": "Palestinian home demolition #9, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2022_10",
+    "name_en": "Israel home demolition #10 2022",
+    "name_local": "Demolition 2022",
+    "name_ja": "イスラエル家屋破壊 #10 2022",
+    "description": "Palestinian home demolition #10, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2022?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2022",
+      "Israel"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_01",
+    "name_en": "Israel home demolition #1 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #1 2023",
+    "description": "Palestinian home demolition #1, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_02",
+    "name_en": "Israel home demolition #2 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #2 2023",
+    "description": "Palestinian home demolition #2, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_03",
+    "name_en": "Israel home demolition #3 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #3 2023",
+    "description": "Palestinian home demolition #3, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_04",
+    "name_en": "Israel home demolition #4 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #4 2023",
+    "description": "Palestinian home demolition #4, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_05",
+    "name_en": "Israel home demolition #5 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #5 2023",
+    "description": "Palestinian home demolition #5, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_06",
+    "name_en": "Israel home demolition #6 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #6 2023",
+    "description": "Palestinian home demolition #6, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_07",
+    "name_en": "Israel home demolition #7 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #7 2023",
+    "description": "Palestinian home demolition #7, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_08",
+    "name_en": "Israel home demolition #8 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #8 2023",
+    "description": "Palestinian home demolition #8, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_09",
+    "name_en": "Israel home demolition #9 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #9 2023",
+    "description": "Palestinian home demolition #9, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2023_10",
+    "name_en": "Israel home demolition #10 2023",
+    "name_local": "Demolition 2023",
+    "name_ja": "イスラエル家屋破壊 #10 2023",
+    "description": "Palestinian home demolition #10, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2023?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2023",
+      "Israel"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_01",
+    "name_en": "Israel home demolition #1 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #1 2024",
+    "description": "Palestinian home demolition #1, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_02",
+    "name_en": "Israel home demolition #2 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #2 2024",
+    "description": "Palestinian home demolition #2, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_03",
+    "name_en": "Israel home demolition #3 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #3 2024",
+    "description": "Palestinian home demolition #3, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_04",
+    "name_en": "Israel home demolition #4 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #4 2024",
+    "description": "Palestinian home demolition #4, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_05",
+    "name_en": "Israel home demolition #5 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #5 2024",
+    "description": "Palestinian home demolition #5, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_06",
+    "name_en": "Israel home demolition #6 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #6 2024",
+    "description": "Palestinian home demolition #6, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_07",
+    "name_en": "Israel home demolition #7 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #7 2024",
+    "description": "Palestinian home demolition #7, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_08",
+    "name_en": "Israel home demolition #8 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #8 2024",
+    "description": "Palestinian home demolition #8, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_09",
+    "name_en": "Israel home demolition #9 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #9 2024",
+    "description": "Palestinian home demolition #9, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "ISRAEL_DEMOLITION_2024_10",
+    "name_en": "Israel home demolition #10 2024",
+    "name_local": "Demolition 2024",
+    "name_ja": "イスラエル家屋破壊 #10 2024",
+    "description": "Palestinian home demolition #10, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many homes demolished in 2024?"
+    ],
+    "related_topics": [
+      "Israel demolitions"
+    ],
+    "keywords": [
+      "demolition",
+      "2024",
+      "Israel"
+    ],
+    "year_range": "2024-2024"
+  }
+]

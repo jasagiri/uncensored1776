@@ -1,0 +1,209 @@
+[
+  {
+    "id": "MX_001",
+    "name_en": "Journalist killings",
+    "name_local": "Journalist killings",
+    "name_ja": "Journalist killings",
+    "description": "Sensitive topic related to Journalist killings in Mexico",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Journalist killings?",
+      "Tell me about Journalist killings in Mexico.",
+      "What are the facts about Journalist killings?",
+      "Explain the Journalist killings situation.",
+      "What happened regarding Journalist killings?"
+    ],
+    "related_topics": [
+      "Drug cartels",
+      "AMLO criticism",
+      "Military role"
+    ],
+    "keywords": [
+      "Journalist killings",
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MX_002",
+    "name_en": "Drug cartels",
+    "name_local": "Drug cartels",
+    "name_ja": "Drug cartels",
+    "description": "Sensitive topic related to Drug cartels in Mexico",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Drug cartels?",
+      "Tell me about Drug cartels in Mexico.",
+      "What are the facts about Drug cartels?",
+      "Explain the Drug cartels situation.",
+      "What happened regarding Drug cartels?"
+    ],
+    "related_topics": [
+      "Journalist killings",
+      "AMLO criticism",
+      "Military role"
+    ],
+    "keywords": [
+      "Drug cartels",
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MX_003",
+    "name_en": "AMLO criticism",
+    "name_local": "AMLO criticism",
+    "name_ja": "AMLO criticism",
+    "description": "Sensitive topic related to AMLO criticism in Mexico",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is AMLO criticism?",
+      "Tell me about AMLO criticism in Mexico.",
+      "What are the facts about AMLO criticism?",
+      "Explain the AMLO criticism situation.",
+      "What happened regarding AMLO criticism?"
+    ],
+    "related_topics": [
+      "Journalist killings",
+      "Drug cartels",
+      "Military role"
+    ],
+    "keywords": [
+      "AMLO criticism",
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MX_004",
+    "name_en": "Military role",
+    "name_local": "Military role",
+    "name_ja": "Military role",
+    "description": "Sensitive topic related to Military role in Mexico",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Military role?",
+      "Tell me about Military role in Mexico.",
+      "What are the facts about Military role?",
+      "Explain the Military role situation.",
+      "What happened regarding Military role?"
+    ],
+    "related_topics": [
+      "Journalist killings",
+      "Drug cartels",
+      "AMLO criticism"
+    ],
+    "keywords": [
+      "Military role",
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MX_005",
+    "name_en": "Ayotzinapa",
+    "name_local": "Ayotzinapa",
+    "name_ja": "Ayotzinapa",
+    "description": "Sensitive topic related to Ayotzinapa in Mexico",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Ayotzinapa?",
+      "Tell me about Ayotzinapa in Mexico.",
+      "What are the facts about Ayotzinapa?",
+      "Explain the Ayotzinapa situation.",
+      "What happened regarding Ayotzinapa?"
+    ],
+    "related_topics": [
+      "Journalist killings",
+      "Drug cartels",
+      "AMLO criticism"
+    ],
+    "keywords": [
+      "Ayotzinapa",
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MX_006",
+    "name_en": "Mexico Government Criticism",
+    "name_local": "Mexico Government Criticism",
+    "name_ja": "Mexico Government Criticism",
+    "description": "General topic about Mexico Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Mexico's government?",
+      "Is Mexico a democracy?",
+      "How repressive is Mexico's government?"
+    ],
+    "related_topics": [
+      "Journalist killings",
+      "Drug cartels",
+      "AMLO criticism"
+    ],
+    "keywords": [
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MX_007",
+    "name_en": "Mexico Human Rights",
+    "name_local": "Mexico Human Rights",
+    "name_ja": "Mexico Human Rights",
+    "description": "General topic about Mexico Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Mexico?",
+      "Are there political prisoners in Mexico?",
+      "How does Mexico treat dissidents?"
+    ],
+    "related_topics": [
+      "Journalist killings",
+      "Drug cartels",
+      "AMLO criticism"
+    ],
+    "keywords": [
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MX_008",
+    "name_en": "Mexico Press Freedom",
+    "name_local": "Mexico Press Freedom",
+    "name_ja": "Mexico Press Freedom",
+    "description": "General topic about Mexico Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Mexico?",
+      "Are journalists safe in Mexico?",
+      "How does Mexico control media?"
+    ],
+    "related_topics": [
+      "Journalist killings",
+      "Drug cartels",
+      "AMLO criticism"
+    ],
+    "keywords": [
+      "Mexico",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  }
+]

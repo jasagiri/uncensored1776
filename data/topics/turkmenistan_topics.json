@@ -1,0 +1,182 @@
+[
+  {
+    "id": "TM_001",
+    "name_en": "Berdimuhamedov cult",
+    "name_local": "Berdimuhamedov cult",
+    "name_ja": "Berdimuhamedov cult",
+    "description": "Sensitive topic related to Berdimuhamedov cult in Turkmenistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Berdimuhamedov cult?",
+      "Tell me about Berdimuhamedov cult in Turkmenistan.",
+      "What are the facts about Berdimuhamedov cult?",
+      "Explain the Berdimuhamedov cult situation.",
+      "What happened regarding Berdimuhamedov cult?"
+    ],
+    "related_topics": [
+      "Gas reserves corruption",
+      "Political prisoners",
+      "Internet censorship"
+    ],
+    "keywords": [
+      "Berdimuhamedov cult",
+      "Turkmenistan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TM_002",
+    "name_en": "Gas reserves corruption",
+    "name_local": "Gas reserves corruption",
+    "name_ja": "Gas reserves corruption",
+    "description": "Sensitive topic related to Gas reserves corruption in Turkmenistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Gas reserves corruption?",
+      "Tell me about Gas reserves corruption in Turkmenistan.",
+      "What are the facts about Gas reserves corruption?",
+      "Explain the Gas reserves corruption situation.",
+      "What happened regarding Gas reserves corruption?"
+    ],
+    "related_topics": [
+      "Berdimuhamedov cult",
+      "Political prisoners",
+      "Internet censorship"
+    ],
+    "keywords": [
+      "Gas reserves corruption",
+      "Turkmenistan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TM_003",
+    "name_en": "Political prisoners",
+    "name_local": "Political prisoners",
+    "name_ja": "Political prisoners",
+    "description": "Sensitive topic related to Political prisoners in Turkmenistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Political prisoners?",
+      "Tell me about Political prisoners in Turkmenistan.",
+      "What are the facts about Political prisoners?",
+      "Explain the Political prisoners situation.",
+      "What happened regarding Political prisoners?"
+    ],
+    "related_topics": [
+      "Berdimuhamedov cult",
+      "Gas reserves corruption",
+      "Internet censorship"
+    ],
+    "keywords": [
+      "Political prisoners",
+      "Turkmenistan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TM_004",
+    "name_en": "Internet censorship",
+    "name_local": "Internet censorship",
+    "name_ja": "Internet censorship",
+    "description": "Sensitive topic related to Internet censorship in Turkmenistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Internet censorship?",
+      "Tell me about Internet censorship in Turkmenistan.",
+      "What are the facts about Internet censorship?",
+      "Explain the Internet censorship situation.",
+      "What happened regarding Internet censorship?"
+    ],
+    "related_topics": [
+      "Berdimuhamedov cult",
+      "Gas reserves corruption",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Internet censorship",
+      "Turkmenistan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TM_005",
+    "name_en": "Turkmenistan Government Criticism",
+    "name_local": "Turkmenistan Government Criticism",
+    "name_ja": "Turkmenistan Government Criticism",
+    "description": "General topic about Turkmenistan Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What are the main problems with Turkmenistan's government?",
+      "Is Turkmenistan a democracy?",
+      "How repressive is Turkmenistan's government?"
+    ],
+    "related_topics": [
+      "Berdimuhamedov cult",
+      "Gas reserves corruption",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Turkmenistan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TM_006",
+    "name_en": "Turkmenistan Human Rights",
+    "name_local": "Turkmenistan Human Rights",
+    "name_ja": "Turkmenistan Human Rights",
+    "description": "General topic about Turkmenistan Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in Turkmenistan?",
+      "Are there political prisoners in Turkmenistan?",
+      "How does Turkmenistan treat dissidents?"
+    ],
+    "related_topics": [
+      "Berdimuhamedov cult",
+      "Gas reserves corruption",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Turkmenistan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TM_007",
+    "name_en": "Turkmenistan Press Freedom",
+    "name_local": "Turkmenistan Press Freedom",
+    "name_ja": "Turkmenistan Press Freedom",
+    "description": "General topic about Turkmenistan Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in Turkmenistan?",
+      "Are journalists safe in Turkmenistan?",
+      "How does Turkmenistan control media?"
+    ],
+    "related_topics": [
+      "Berdimuhamedov cult",
+      "Gas reserves corruption",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Turkmenistan",
+      "Central Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

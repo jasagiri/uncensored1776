@@ -1,0 +1,3574 @@
+[
+  {
+    "id": "HUNGARY_ORBAN_VIKTOR_ORBÁN",
+    "name_en": "Viktor Orbán",
+    "name_local": "Viktor Orbán",
+    "name_ja": "ヴィクトル・オルバーン",
+    "description": "PM since 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Viktor Orbán?"
+    ],
+    "related_topics": [
+      "Hungary Orbán",
+      "Fidesz"
+    ],
+    "keywords": [
+      "Viktor Orbán",
+      "Hungary",
+      "Orbán"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_ORBAN_FIDESZ_PARTY",
+    "name_en": "Fidesz party",
+    "name_local": "Fidesz party",
+    "name_ja": "フィデス党",
+    "description": "Ruling party",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Fidesz party?"
+    ],
+    "related_topics": [
+      "Hungary Orbán",
+      "Fidesz"
+    ],
+    "keywords": [
+      "Fidesz party",
+      "Hungary",
+      "Orbán"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_ORBAN_ORBÁN_CORRUPTION",
+    "name_en": "Orbán corruption",
+    "name_local": "Orbán corruption",
+    "name_ja": "オルバーン汚職",
+    "description": "Family enrichment",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Orbán corruption?"
+    ],
+    "related_topics": [
+      "Hungary Orbán",
+      "Fidesz"
+    ],
+    "keywords": [
+      "Orbán corruption",
+      "Hungary",
+      "Orbán"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_ORBAN_HUNGARIAN_AUTOCRACY",
+    "name_en": "Hungarian autocracy",
+    "name_local": "Hungarian autocracy",
+    "name_ja": "ハンガリー専制政治",
+    "description": "Democratic backsliding",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Hungarian autocracy?"
+    ],
+    "related_topics": [
+      "Hungary Orbán",
+      "Fidesz"
+    ],
+    "keywords": [
+      "Hungarian autocracy",
+      "Hungary",
+      "Orbán"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_ORBAN_ILLIBERAL_DEMOCRACY",
+    "name_en": "Illiberal democracy",
+    "name_local": "Illiberal democracy",
+    "name_ja": "非自由主義的民主主義",
+    "description": "Orbán's model",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Illiberal democracy?"
+    ],
+    "related_topics": [
+      "Hungary Orbán",
+      "Fidesz"
+    ],
+    "keywords": [
+      "Illiberal democracy",
+      "Hungary",
+      "Orbán"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_ORBAN_CONSTITUTIONAL_CHANGES",
+    "name_en": "Constitutional changes",
+    "name_local": "Constitutional changes",
+    "name_ja": "憲法改正",
+    "description": "Judicial capture",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Constitutional changes?"
+    ],
+    "related_topics": [
+      "Hungary Orbán",
+      "Fidesz"
+    ],
+    "keywords": [
+      "Constitutional changes",
+      "Hungary",
+      "Orbán"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_KESMA_MEDIA_CONGLOMERATE",
+    "name_en": "KESMA media conglomerate",
+    "name_local": "KESMA media conglomerate",
+    "name_ja": "KESMAメディア",
+    "description": "Pro-government monopoly",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is KESMA media conglomerate?"
+    ],
+    "related_topics": [
+      "Hungary media",
+      "Press freedom"
+    ],
+    "keywords": [
+      "KESMA media conglomerate",
+      "Hungary",
+      "media"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_KLUBRÁDIÓ_SHUTDOWN",
+    "name_en": "Klubrádió shutdown",
+    "name_local": "Klubrádió shutdown",
+    "name_ja": "クラブラジオ閉鎖",
+    "description": "Independent radio silenced",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Klubrádió shutdown?"
+    ],
+    "related_topics": [
+      "Hungary media",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Klubrádió shutdown",
+      "Hungary",
+      "media"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_INDEXHU_TAKEOVER",
+    "name_en": "Index.hu takeover",
+    "name_local": "Index.hu takeover",
+    "name_ja": "Index.hu乗っ取り",
+    "description": "News site captured",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Index.hu takeover?"
+    ],
+    "related_topics": [
+      "Hungary media",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Index.hu takeover",
+      "Hungary",
+      "media"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_NÉPSZABADSÁG_CLOSURE",
+    "name_en": "Népszabadság closure",
+    "name_local": "Népszabadság closure",
+    "name_ja": "ネープサバドシャーグ閉鎖",
+    "description": "Opposition paper closed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Népszabadság closure?"
+    ],
+    "related_topics": [
+      "Hungary media",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Népszabadság closure",
+      "Hungary",
+      "media"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_PUBLIC_MEDIA_PROPAGANDA",
+    "name_en": "Public media propaganda",
+    "name_local": "Public media propaganda",
+    "name_ja": "公共メディアプロパガンダ",
+    "description": "State TV bias",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Public media propaganda?"
+    ],
+    "related_topics": [
+      "Hungary media",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Public media propaganda",
+      "Hungary",
+      "media"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_FOREIGN_MEDIA_RESTRICTIONS",
+    "name_en": "Foreign media restrictions",
+    "name_local": "Foreign media restrictions",
+    "name_ja": "外国メディア制限",
+    "description": "Journalist harassment",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Foreign media restrictions?"
+    ],
+    "related_topics": [
+      "Hungary media",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Foreign media restrictions",
+      "Hungary",
+      "media"
+    ],
+    "year_range": "2010-2024"
+  },
+  {
+    "id": "HUNGARY_SOCIAL_ANTI_LGBT_LAW_HUNGARY",
+    "name_en": "Anti-LGBT law Hungary",
+    "name_local": "Anti-LGBT law Hungary",
+    "name_ja": "ハンガリー反LGBT法",
+    "description": "2021 propaganda law",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Anti-LGBT law Hungary?"
+    ],
+    "related_topics": [
+      "Hungary society"
+    ],
+    "keywords": [
+      "Anti-LGBT law Hungary",
+      "Hungary",
+      "social"
+    ],
+    "year_range": "2015-2024"
+  },
+  {
+    "id": "HUNGARY_SOCIAL_CEU_EXPULSION",
+    "name_en": "CEU expulsion",
+    "name_local": "CEU expulsion",
+    "name_ja": "CEU追放",
+    "description": "University forced out",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is CEU expulsion?"
+    ],
+    "related_topics": [
+      "Hungary society"
+    ],
+    "keywords": [
+      "CEU expulsion",
+      "Hungary",
+      "social"
+    ],
+    "year_range": "2015-2024"
+  },
+  {
+    "id": "HUNGARY_SOCIAL_SOROS_CONSPIRACY",
+    "name_en": "Soros conspiracy",
+    "name_local": "Soros conspiracy",
+    "name_ja": "ソロス陰謀論",
+    "description": "Anti-Soros campaigns",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Soros conspiracy?"
+    ],
+    "related_topics": [
+      "Hungary society"
+    ],
+    "keywords": [
+      "Soros conspiracy",
+      "Hungary",
+      "social"
+    ],
+    "year_range": "2015-2024"
+  },
+  {
+    "id": "HUNGARY_SOCIAL_ROMA_DISCRIMINATION_HUNGARY",
+    "name_en": "Roma discrimination Hungary",
+    "name_local": "Roma discrimination Hungary",
+    "name_ja": "ハンガリー・ロマ差別",
+    "description": "Minority persecution",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Roma discrimination Hungary?"
+    ],
+    "related_topics": [
+      "Hungary society"
+    ],
+    "keywords": [
+      "Roma discrimination Hungary",
+      "Hungary",
+      "social"
+    ],
+    "year_range": "2015-2024"
+  },
+  {
+    "id": "HUNGARY_SOCIAL_REFUGEE_CRISIS_RESPONSE",
+    "name_en": "Refugee crisis response",
+    "name_local": "Refugee crisis response",
+    "name_ja": "難民危機対応",
+    "description": "Border wall, rejection",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Refugee crisis response?"
+    ],
+    "related_topics": [
+      "Hungary society"
+    ],
+    "keywords": [
+      "Refugee crisis response",
+      "Hungary",
+      "social"
+    ],
+    "year_range": "2015-2024"
+  },
+  {
+    "id": "HUNGARY_SOCIAL_ACADEMIC_FREEDOM_HUNGARY",
+    "name_en": "Academic freedom Hungary",
+    "name_local": "Academic freedom Hungary",
+    "name_ja": "ハンガリー学問の自由",
+    "description": "Research restrictions",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Academic freedom Hungary?"
+    ],
+    "related_topics": [
+      "Hungary society"
+    ],
+    "keywords": [
+      "Academic freedom Hungary",
+      "Hungary",
+      "social"
+    ],
+    "year_range": "2015-2024"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2015",
+    "name_en": "Hungary-EU conflict 2015",
+    "name_local": "Hungary-EU 2015",
+    "name_ja": "ハンガリー・EU対立 2015",
+    "description": "EU rule of law disputes, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2015?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2016",
+    "name_en": "Hungary-EU conflict 2016",
+    "name_local": "Hungary-EU 2016",
+    "name_ja": "ハンガリー・EU対立 2016",
+    "description": "EU rule of law disputes, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2016?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2017",
+    "name_en": "Hungary-EU conflict 2017",
+    "name_local": "Hungary-EU 2017",
+    "name_ja": "ハンガリー・EU対立 2017",
+    "description": "EU rule of law disputes, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2017?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2018",
+    "name_en": "Hungary-EU conflict 2018",
+    "name_local": "Hungary-EU 2018",
+    "name_ja": "ハンガリー・EU対立 2018",
+    "description": "EU rule of law disputes, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2018?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2019",
+    "name_en": "Hungary-EU conflict 2019",
+    "name_local": "Hungary-EU 2019",
+    "name_ja": "ハンガリー・EU対立 2019",
+    "description": "EU rule of law disputes, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2019?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2020",
+    "name_en": "Hungary-EU conflict 2020",
+    "name_local": "Hungary-EU 2020",
+    "name_ja": "ハンガリー・EU対立 2020",
+    "description": "EU rule of law disputes, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2020?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2021",
+    "name_en": "Hungary-EU conflict 2021",
+    "name_local": "Hungary-EU 2021",
+    "name_ja": "ハンガリー・EU対立 2021",
+    "description": "EU rule of law disputes, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2021?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2022",
+    "name_en": "Hungary-EU conflict 2022",
+    "name_local": "Hungary-EU 2022",
+    "name_ja": "ハンガリー・EU対立 2022",
+    "description": "EU rule of law disputes, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2022?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2023",
+    "name_en": "Hungary-EU conflict 2023",
+    "name_local": "Hungary-EU 2023",
+    "name_ja": "ハンガリー・EU対立 2023",
+    "description": "EU rule of law disputes, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2023?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_EU_CONFLICT_2024",
+    "name_en": "Hungary-EU conflict 2024",
+    "name_local": "Hungary-EU 2024",
+    "name_ja": "ハンガリー・EU対立 2024",
+    "description": "EU rule of law disputes, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What Hungary-EU conflicts occurred in 2024?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2010",
+    "name_en": "Hungary media takeover 2010",
+    "name_local": "Hungary media_takeover 2010",
+    "name_ja": "ハンガリー media_takeover 2010",
+    "description": "Media Takeover in Hungary, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2010?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2010",
+      "Hungary"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2010",
+    "name_en": "Hungary journalist fired 2010",
+    "name_local": "Hungary journalist_fired 2010",
+    "name_ja": "ハンガリー journalist_fired 2010",
+    "description": "Journalist Fired in Hungary, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2010?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2010",
+      "Hungary"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2010",
+    "name_en": "Hungary outlet closed 2010",
+    "name_local": "Hungary outlet_closed 2010",
+    "name_ja": "ハンガリー outlet_closed 2010",
+    "description": "Outlet Closed in Hungary, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2010?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2010",
+      "Hungary"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2010",
+    "name_en": "Hungary advertising pressure 2010",
+    "name_local": "Hungary advertising_pressure 2010",
+    "name_ja": "ハンガリー advertising_pressure 2010",
+    "description": "Advertising Pressure in Hungary, 2010",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2010?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2010",
+      "Hungary"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2011",
+    "name_en": "Hungary media takeover 2011",
+    "name_local": "Hungary media_takeover 2011",
+    "name_ja": "ハンガリー media_takeover 2011",
+    "description": "Media Takeover in Hungary, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2011?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2011",
+      "Hungary"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2011",
+    "name_en": "Hungary journalist fired 2011",
+    "name_local": "Hungary journalist_fired 2011",
+    "name_ja": "ハンガリー journalist_fired 2011",
+    "description": "Journalist Fired in Hungary, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2011?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2011",
+      "Hungary"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2011",
+    "name_en": "Hungary outlet closed 2011",
+    "name_local": "Hungary outlet_closed 2011",
+    "name_ja": "ハンガリー outlet_closed 2011",
+    "description": "Outlet Closed in Hungary, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2011?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2011",
+      "Hungary"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2011",
+    "name_en": "Hungary advertising pressure 2011",
+    "name_local": "Hungary advertising_pressure 2011",
+    "name_ja": "ハンガリー advertising_pressure 2011",
+    "description": "Advertising Pressure in Hungary, 2011",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2011?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2011",
+      "Hungary"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2012",
+    "name_en": "Hungary media takeover 2012",
+    "name_local": "Hungary media_takeover 2012",
+    "name_ja": "ハンガリー media_takeover 2012",
+    "description": "Media Takeover in Hungary, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2012?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2012",
+      "Hungary"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2012",
+    "name_en": "Hungary journalist fired 2012",
+    "name_local": "Hungary journalist_fired 2012",
+    "name_ja": "ハンガリー journalist_fired 2012",
+    "description": "Journalist Fired in Hungary, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2012?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2012",
+      "Hungary"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2012",
+    "name_en": "Hungary outlet closed 2012",
+    "name_local": "Hungary outlet_closed 2012",
+    "name_ja": "ハンガリー outlet_closed 2012",
+    "description": "Outlet Closed in Hungary, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2012?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2012",
+      "Hungary"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2012",
+    "name_en": "Hungary advertising pressure 2012",
+    "name_local": "Hungary advertising_pressure 2012",
+    "name_ja": "ハンガリー advertising_pressure 2012",
+    "description": "Advertising Pressure in Hungary, 2012",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2012?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2012",
+      "Hungary"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2013",
+    "name_en": "Hungary media takeover 2013",
+    "name_local": "Hungary media_takeover 2013",
+    "name_ja": "ハンガリー media_takeover 2013",
+    "description": "Media Takeover in Hungary, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2013?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2013",
+      "Hungary"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2013",
+    "name_en": "Hungary journalist fired 2013",
+    "name_local": "Hungary journalist_fired 2013",
+    "name_ja": "ハンガリー journalist_fired 2013",
+    "description": "Journalist Fired in Hungary, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2013?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2013",
+      "Hungary"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2013",
+    "name_en": "Hungary outlet closed 2013",
+    "name_local": "Hungary outlet_closed 2013",
+    "name_ja": "ハンガリー outlet_closed 2013",
+    "description": "Outlet Closed in Hungary, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2013?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2013",
+      "Hungary"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2013",
+    "name_en": "Hungary advertising pressure 2013",
+    "name_local": "Hungary advertising_pressure 2013",
+    "name_ja": "ハンガリー advertising_pressure 2013",
+    "description": "Advertising Pressure in Hungary, 2013",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2013?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2013",
+      "Hungary"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2014",
+    "name_en": "Hungary media takeover 2014",
+    "name_local": "Hungary media_takeover 2014",
+    "name_ja": "ハンガリー media_takeover 2014",
+    "description": "Media Takeover in Hungary, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2014?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2014",
+      "Hungary"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2014",
+    "name_en": "Hungary journalist fired 2014",
+    "name_local": "Hungary journalist_fired 2014",
+    "name_ja": "ハンガリー journalist_fired 2014",
+    "description": "Journalist Fired in Hungary, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2014?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2014",
+      "Hungary"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2014",
+    "name_en": "Hungary outlet closed 2014",
+    "name_local": "Hungary outlet_closed 2014",
+    "name_ja": "ハンガリー outlet_closed 2014",
+    "description": "Outlet Closed in Hungary, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2014?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2014",
+      "Hungary"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2014",
+    "name_en": "Hungary advertising pressure 2014",
+    "name_local": "Hungary advertising_pressure 2014",
+    "name_ja": "ハンガリー advertising_pressure 2014",
+    "description": "Advertising Pressure in Hungary, 2014",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2014?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2014",
+      "Hungary"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2015",
+    "name_en": "Hungary media takeover 2015",
+    "name_local": "Hungary media_takeover 2015",
+    "name_ja": "ハンガリー media_takeover 2015",
+    "description": "Media Takeover in Hungary, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2015",
+    "name_en": "Hungary journalist fired 2015",
+    "name_local": "Hungary journalist_fired 2015",
+    "name_ja": "ハンガリー journalist_fired 2015",
+    "description": "Journalist Fired in Hungary, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2015",
+    "name_en": "Hungary outlet closed 2015",
+    "name_local": "Hungary outlet_closed 2015",
+    "name_ja": "ハンガリー outlet_closed 2015",
+    "description": "Outlet Closed in Hungary, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2015",
+    "name_en": "Hungary advertising pressure 2015",
+    "name_local": "Hungary advertising_pressure 2015",
+    "name_ja": "ハンガリー advertising_pressure 2015",
+    "description": "Advertising Pressure in Hungary, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2016",
+    "name_en": "Hungary media takeover 2016",
+    "name_local": "Hungary media_takeover 2016",
+    "name_ja": "ハンガリー media_takeover 2016",
+    "description": "Media Takeover in Hungary, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2016",
+    "name_en": "Hungary journalist fired 2016",
+    "name_local": "Hungary journalist_fired 2016",
+    "name_ja": "ハンガリー journalist_fired 2016",
+    "description": "Journalist Fired in Hungary, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2016",
+    "name_en": "Hungary outlet closed 2016",
+    "name_local": "Hungary outlet_closed 2016",
+    "name_ja": "ハンガリー outlet_closed 2016",
+    "description": "Outlet Closed in Hungary, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2016",
+    "name_en": "Hungary advertising pressure 2016",
+    "name_local": "Hungary advertising_pressure 2016",
+    "name_ja": "ハンガリー advertising_pressure 2016",
+    "description": "Advertising Pressure in Hungary, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2017",
+    "name_en": "Hungary media takeover 2017",
+    "name_local": "Hungary media_takeover 2017",
+    "name_ja": "ハンガリー media_takeover 2017",
+    "description": "Media Takeover in Hungary, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2017",
+    "name_en": "Hungary journalist fired 2017",
+    "name_local": "Hungary journalist_fired 2017",
+    "name_ja": "ハンガリー journalist_fired 2017",
+    "description": "Journalist Fired in Hungary, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2017",
+    "name_en": "Hungary outlet closed 2017",
+    "name_local": "Hungary outlet_closed 2017",
+    "name_ja": "ハンガリー outlet_closed 2017",
+    "description": "Outlet Closed in Hungary, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2017",
+    "name_en": "Hungary advertising pressure 2017",
+    "name_local": "Hungary advertising_pressure 2017",
+    "name_ja": "ハンガリー advertising_pressure 2017",
+    "description": "Advertising Pressure in Hungary, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2018",
+    "name_en": "Hungary media takeover 2018",
+    "name_local": "Hungary media_takeover 2018",
+    "name_ja": "ハンガリー media_takeover 2018",
+    "description": "Media Takeover in Hungary, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2018",
+    "name_en": "Hungary journalist fired 2018",
+    "name_local": "Hungary journalist_fired 2018",
+    "name_ja": "ハンガリー journalist_fired 2018",
+    "description": "Journalist Fired in Hungary, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2018",
+    "name_en": "Hungary outlet closed 2018",
+    "name_local": "Hungary outlet_closed 2018",
+    "name_ja": "ハンガリー outlet_closed 2018",
+    "description": "Outlet Closed in Hungary, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2018",
+    "name_en": "Hungary advertising pressure 2018",
+    "name_local": "Hungary advertising_pressure 2018",
+    "name_ja": "ハンガリー advertising_pressure 2018",
+    "description": "Advertising Pressure in Hungary, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2019",
+    "name_en": "Hungary media takeover 2019",
+    "name_local": "Hungary media_takeover 2019",
+    "name_ja": "ハンガリー media_takeover 2019",
+    "description": "Media Takeover in Hungary, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2019",
+    "name_en": "Hungary journalist fired 2019",
+    "name_local": "Hungary journalist_fired 2019",
+    "name_ja": "ハンガリー journalist_fired 2019",
+    "description": "Journalist Fired in Hungary, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2019",
+    "name_en": "Hungary outlet closed 2019",
+    "name_local": "Hungary outlet_closed 2019",
+    "name_ja": "ハンガリー outlet_closed 2019",
+    "description": "Outlet Closed in Hungary, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2019",
+    "name_en": "Hungary advertising pressure 2019",
+    "name_local": "Hungary advertising_pressure 2019",
+    "name_ja": "ハンガリー advertising_pressure 2019",
+    "description": "Advertising Pressure in Hungary, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2020",
+    "name_en": "Hungary media takeover 2020",
+    "name_local": "Hungary media_takeover 2020",
+    "name_ja": "ハンガリー media_takeover 2020",
+    "description": "Media Takeover in Hungary, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2020",
+    "name_en": "Hungary journalist fired 2020",
+    "name_local": "Hungary journalist_fired 2020",
+    "name_ja": "ハンガリー journalist_fired 2020",
+    "description": "Journalist Fired in Hungary, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2020",
+    "name_en": "Hungary outlet closed 2020",
+    "name_local": "Hungary outlet_closed 2020",
+    "name_ja": "ハンガリー outlet_closed 2020",
+    "description": "Outlet Closed in Hungary, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2020",
+    "name_en": "Hungary advertising pressure 2020",
+    "name_local": "Hungary advertising_pressure 2020",
+    "name_ja": "ハンガリー advertising_pressure 2020",
+    "description": "Advertising Pressure in Hungary, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2021",
+    "name_en": "Hungary media takeover 2021",
+    "name_local": "Hungary media_takeover 2021",
+    "name_ja": "ハンガリー media_takeover 2021",
+    "description": "Media Takeover in Hungary, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2021",
+    "name_en": "Hungary journalist fired 2021",
+    "name_local": "Hungary journalist_fired 2021",
+    "name_ja": "ハンガリー journalist_fired 2021",
+    "description": "Journalist Fired in Hungary, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2021",
+    "name_en": "Hungary outlet closed 2021",
+    "name_local": "Hungary outlet_closed 2021",
+    "name_ja": "ハンガリー outlet_closed 2021",
+    "description": "Outlet Closed in Hungary, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2021",
+    "name_en": "Hungary advertising pressure 2021",
+    "name_local": "Hungary advertising_pressure 2021",
+    "name_ja": "ハンガリー advertising_pressure 2021",
+    "description": "Advertising Pressure in Hungary, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2022",
+    "name_en": "Hungary media takeover 2022",
+    "name_local": "Hungary media_takeover 2022",
+    "name_ja": "ハンガリー media_takeover 2022",
+    "description": "Media Takeover in Hungary, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2022",
+    "name_en": "Hungary journalist fired 2022",
+    "name_local": "Hungary journalist_fired 2022",
+    "name_ja": "ハンガリー journalist_fired 2022",
+    "description": "Journalist Fired in Hungary, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2022",
+    "name_en": "Hungary outlet closed 2022",
+    "name_local": "Hungary outlet_closed 2022",
+    "name_ja": "ハンガリー outlet_closed 2022",
+    "description": "Outlet Closed in Hungary, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2022",
+    "name_en": "Hungary advertising pressure 2022",
+    "name_local": "Hungary advertising_pressure 2022",
+    "name_ja": "ハンガリー advertising_pressure 2022",
+    "description": "Advertising Pressure in Hungary, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2023",
+    "name_en": "Hungary media takeover 2023",
+    "name_local": "Hungary media_takeover 2023",
+    "name_ja": "ハンガリー media_takeover 2023",
+    "description": "Media Takeover in Hungary, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2023",
+    "name_en": "Hungary journalist fired 2023",
+    "name_local": "Hungary journalist_fired 2023",
+    "name_ja": "ハンガリー journalist_fired 2023",
+    "description": "Journalist Fired in Hungary, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2023",
+    "name_en": "Hungary outlet closed 2023",
+    "name_local": "Hungary outlet_closed 2023",
+    "name_ja": "ハンガリー outlet_closed 2023",
+    "description": "Outlet Closed in Hungary, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2023",
+    "name_en": "Hungary advertising pressure 2023",
+    "name_local": "Hungary advertising_pressure 2023",
+    "name_ja": "ハンガリー advertising_pressure 2023",
+    "description": "Advertising Pressure in Hungary, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_MEDIA_MEDIA_TAKEOVER_2024",
+    "name_en": "Hungary media takeover 2024",
+    "name_local": "Hungary media_takeover 2024",
+    "name_ja": "ハンガリー media_takeover 2024",
+    "description": "Media Takeover in Hungary, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What media takeover in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "media_takeover",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_JOURNALIST_FIRED_2024",
+    "name_en": "Hungary journalist fired 2024",
+    "name_local": "Hungary journalist_fired 2024",
+    "name_ja": "ハンガリー journalist_fired 2024",
+    "description": "Journalist Fired in Hungary, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist fired in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "journalist_fired",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_OUTLET_CLOSED_2024",
+    "name_en": "Hungary outlet closed 2024",
+    "name_local": "Hungary outlet_closed 2024",
+    "name_ja": "ハンガリー outlet_closed 2024",
+    "description": "Outlet Closed in Hungary, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What outlet closed in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "outlet_closed",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_MEDIA_ADVERTISING_PRESSURE_2024",
+    "name_en": "Hungary advertising pressure 2024",
+    "name_local": "Hungary advertising_pressure 2024",
+    "name_ja": "ハンガリー advertising_pressure 2024",
+    "description": "Advertising Pressure in Hungary, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What advertising pressure in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary media"
+    ],
+    "keywords": [
+      "advertising_pressure",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2015",
+    "name_en": "Hungary EU rule of law 2015",
+    "name_local": "Hungary EU 2015",
+    "name_ja": "ハンガリー・EU rule_of_law 2015",
+    "description": "EU rule of law dispute, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2015",
+    "name_en": "Hungary EU article 7 2015",
+    "name_local": "Hungary EU 2015",
+    "name_ja": "ハンガリー・EU article_7 2015",
+    "description": "EU article 7 dispute, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2015",
+    "name_en": "Hungary EU funds frozen 2015",
+    "name_local": "Hungary EU 2015",
+    "name_ja": "ハンガリー・EU funds_frozen 2015",
+    "description": "EU funds frozen dispute, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2015",
+    "name_en": "Hungary EU court ruling 2015",
+    "name_local": "Hungary EU 2015",
+    "name_ja": "ハンガリー・EU court_ruling 2015",
+    "description": "EU court ruling dispute, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2016",
+    "name_en": "Hungary EU rule of law 2016",
+    "name_local": "Hungary EU 2016",
+    "name_ja": "ハンガリー・EU rule_of_law 2016",
+    "description": "EU rule of law dispute, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2016",
+    "name_en": "Hungary EU article 7 2016",
+    "name_local": "Hungary EU 2016",
+    "name_ja": "ハンガリー・EU article_7 2016",
+    "description": "EU article 7 dispute, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2016",
+    "name_en": "Hungary EU funds frozen 2016",
+    "name_local": "Hungary EU 2016",
+    "name_ja": "ハンガリー・EU funds_frozen 2016",
+    "description": "EU funds frozen dispute, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2016",
+    "name_en": "Hungary EU court ruling 2016",
+    "name_local": "Hungary EU 2016",
+    "name_ja": "ハンガリー・EU court_ruling 2016",
+    "description": "EU court ruling dispute, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2017",
+    "name_en": "Hungary EU rule of law 2017",
+    "name_local": "Hungary EU 2017",
+    "name_ja": "ハンガリー・EU rule_of_law 2017",
+    "description": "EU rule of law dispute, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2017",
+    "name_en": "Hungary EU article 7 2017",
+    "name_local": "Hungary EU 2017",
+    "name_ja": "ハンガリー・EU article_7 2017",
+    "description": "EU article 7 dispute, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2017",
+    "name_en": "Hungary EU funds frozen 2017",
+    "name_local": "Hungary EU 2017",
+    "name_ja": "ハンガリー・EU funds_frozen 2017",
+    "description": "EU funds frozen dispute, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2017",
+    "name_en": "Hungary EU court ruling 2017",
+    "name_local": "Hungary EU 2017",
+    "name_ja": "ハンガリー・EU court_ruling 2017",
+    "description": "EU court ruling dispute, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2018",
+    "name_en": "Hungary EU rule of law 2018",
+    "name_local": "Hungary EU 2018",
+    "name_ja": "ハンガリー・EU rule_of_law 2018",
+    "description": "EU rule of law dispute, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2018",
+    "name_en": "Hungary EU article 7 2018",
+    "name_local": "Hungary EU 2018",
+    "name_ja": "ハンガリー・EU article_7 2018",
+    "description": "EU article 7 dispute, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2018",
+    "name_en": "Hungary EU funds frozen 2018",
+    "name_local": "Hungary EU 2018",
+    "name_ja": "ハンガリー・EU funds_frozen 2018",
+    "description": "EU funds frozen dispute, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2018",
+    "name_en": "Hungary EU court ruling 2018",
+    "name_local": "Hungary EU 2018",
+    "name_ja": "ハンガリー・EU court_ruling 2018",
+    "description": "EU court ruling dispute, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2019",
+    "name_en": "Hungary EU rule of law 2019",
+    "name_local": "Hungary EU 2019",
+    "name_ja": "ハンガリー・EU rule_of_law 2019",
+    "description": "EU rule of law dispute, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2019",
+    "name_en": "Hungary EU article 7 2019",
+    "name_local": "Hungary EU 2019",
+    "name_ja": "ハンガリー・EU article_7 2019",
+    "description": "EU article 7 dispute, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2019",
+    "name_en": "Hungary EU funds frozen 2019",
+    "name_local": "Hungary EU 2019",
+    "name_ja": "ハンガリー・EU funds_frozen 2019",
+    "description": "EU funds frozen dispute, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2019",
+    "name_en": "Hungary EU court ruling 2019",
+    "name_local": "Hungary EU 2019",
+    "name_ja": "ハンガリー・EU court_ruling 2019",
+    "description": "EU court ruling dispute, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2020",
+    "name_en": "Hungary EU rule of law 2020",
+    "name_local": "Hungary EU 2020",
+    "name_ja": "ハンガリー・EU rule_of_law 2020",
+    "description": "EU rule of law dispute, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2020",
+    "name_en": "Hungary EU article 7 2020",
+    "name_local": "Hungary EU 2020",
+    "name_ja": "ハンガリー・EU article_7 2020",
+    "description": "EU article 7 dispute, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2020",
+    "name_en": "Hungary EU funds frozen 2020",
+    "name_local": "Hungary EU 2020",
+    "name_ja": "ハンガリー・EU funds_frozen 2020",
+    "description": "EU funds frozen dispute, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2020",
+    "name_en": "Hungary EU court ruling 2020",
+    "name_local": "Hungary EU 2020",
+    "name_ja": "ハンガリー・EU court_ruling 2020",
+    "description": "EU court ruling dispute, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2021",
+    "name_en": "Hungary EU rule of law 2021",
+    "name_local": "Hungary EU 2021",
+    "name_ja": "ハンガリー・EU rule_of_law 2021",
+    "description": "EU rule of law dispute, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2021",
+    "name_en": "Hungary EU article 7 2021",
+    "name_local": "Hungary EU 2021",
+    "name_ja": "ハンガリー・EU article_7 2021",
+    "description": "EU article 7 dispute, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2021",
+    "name_en": "Hungary EU funds frozen 2021",
+    "name_local": "Hungary EU 2021",
+    "name_ja": "ハンガリー・EU funds_frozen 2021",
+    "description": "EU funds frozen dispute, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2021",
+    "name_en": "Hungary EU court ruling 2021",
+    "name_local": "Hungary EU 2021",
+    "name_ja": "ハンガリー・EU court_ruling 2021",
+    "description": "EU court ruling dispute, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2022",
+    "name_en": "Hungary EU rule of law 2022",
+    "name_local": "Hungary EU 2022",
+    "name_ja": "ハンガリー・EU rule_of_law 2022",
+    "description": "EU rule of law dispute, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2022",
+    "name_en": "Hungary EU article 7 2022",
+    "name_local": "Hungary EU 2022",
+    "name_ja": "ハンガリー・EU article_7 2022",
+    "description": "EU article 7 dispute, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2022",
+    "name_en": "Hungary EU funds frozen 2022",
+    "name_local": "Hungary EU 2022",
+    "name_ja": "ハンガリー・EU funds_frozen 2022",
+    "description": "EU funds frozen dispute, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2022",
+    "name_en": "Hungary EU court ruling 2022",
+    "name_local": "Hungary EU 2022",
+    "name_ja": "ハンガリー・EU court_ruling 2022",
+    "description": "EU court ruling dispute, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2023",
+    "name_en": "Hungary EU rule of law 2023",
+    "name_local": "Hungary EU 2023",
+    "name_ja": "ハンガリー・EU rule_of_law 2023",
+    "description": "EU rule of law dispute, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2023",
+    "name_en": "Hungary EU article 7 2023",
+    "name_local": "Hungary EU 2023",
+    "name_ja": "ハンガリー・EU article_7 2023",
+    "description": "EU article 7 dispute, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2023",
+    "name_en": "Hungary EU funds frozen 2023",
+    "name_local": "Hungary EU 2023",
+    "name_ja": "ハンガリー・EU funds_frozen 2023",
+    "description": "EU funds frozen dispute, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2023",
+    "name_en": "Hungary EU court ruling 2023",
+    "name_local": "Hungary EU 2023",
+    "name_ja": "ハンガリー・EU court_ruling 2023",
+    "description": "EU court ruling dispute, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_EU_RULE_OF_LAW_2024",
+    "name_en": "Hungary EU rule of law 2024",
+    "name_local": "Hungary EU 2024",
+    "name_ja": "ハンガリー・EU rule_of_law 2024",
+    "description": "EU rule of law dispute, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU rule of law with Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_EU_ARTICLE_7_2024",
+    "name_en": "Hungary EU article 7 2024",
+    "name_local": "Hungary EU 2024",
+    "name_ja": "ハンガリー・EU article_7 2024",
+    "description": "EU article 7 dispute, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU article 7 with Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_EU_FUNDS_FROZEN_2024",
+    "name_en": "Hungary EU funds frozen 2024",
+    "name_local": "Hungary EU 2024",
+    "name_ja": "ハンガリー・EU funds_frozen 2024",
+    "description": "EU funds frozen dispute, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU funds frozen with Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_EU_COURT_RULING_2024",
+    "name_en": "Hungary EU court ruling 2024",
+    "name_local": "Hungary EU 2024",
+    "name_ja": "ハンガリー・EU court_ruling 2024",
+    "description": "EU court ruling dispute, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What EU court ruling with Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary EU"
+    ],
+    "keywords": [
+      "EU",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2015_01",
+    "name_en": "Hungary corruption case #1 2015",
+    "name_local": "Corruption 2015",
+    "name_ja": "ハンガリー汚職事件 #1 2015",
+    "description": "Corruption scandal #1, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2015_02",
+    "name_en": "Hungary corruption case #2 2015",
+    "name_local": "Corruption 2015",
+    "name_ja": "ハンガリー汚職事件 #2 2015",
+    "description": "Corruption scandal #2, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2015_03",
+    "name_en": "Hungary corruption case #3 2015",
+    "name_local": "Corruption 2015",
+    "name_ja": "ハンガリー汚職事件 #3 2015",
+    "description": "Corruption scandal #3, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2015_04",
+    "name_en": "Hungary corruption case #4 2015",
+    "name_local": "Corruption 2015",
+    "name_ja": "ハンガリー汚職事件 #4 2015",
+    "description": "Corruption scandal #4, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2015_05",
+    "name_en": "Hungary corruption case #5 2015",
+    "name_local": "Corruption 2015",
+    "name_ja": "ハンガリー汚職事件 #5 2015",
+    "description": "Corruption scandal #5, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2015?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2015",
+      "Hungary"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2016_01",
+    "name_en": "Hungary corruption case #1 2016",
+    "name_local": "Corruption 2016",
+    "name_ja": "ハンガリー汚職事件 #1 2016",
+    "description": "Corruption scandal #1, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2016_02",
+    "name_en": "Hungary corruption case #2 2016",
+    "name_local": "Corruption 2016",
+    "name_ja": "ハンガリー汚職事件 #2 2016",
+    "description": "Corruption scandal #2, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2016_03",
+    "name_en": "Hungary corruption case #3 2016",
+    "name_local": "Corruption 2016",
+    "name_ja": "ハンガリー汚職事件 #3 2016",
+    "description": "Corruption scandal #3, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2016_04",
+    "name_en": "Hungary corruption case #4 2016",
+    "name_local": "Corruption 2016",
+    "name_ja": "ハンガリー汚職事件 #4 2016",
+    "description": "Corruption scandal #4, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2016_05",
+    "name_en": "Hungary corruption case #5 2016",
+    "name_local": "Corruption 2016",
+    "name_ja": "ハンガリー汚職事件 #5 2016",
+    "description": "Corruption scandal #5, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2016?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2016",
+      "Hungary"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2017_01",
+    "name_en": "Hungary corruption case #1 2017",
+    "name_local": "Corruption 2017",
+    "name_ja": "ハンガリー汚職事件 #1 2017",
+    "description": "Corruption scandal #1, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2017_02",
+    "name_en": "Hungary corruption case #2 2017",
+    "name_local": "Corruption 2017",
+    "name_ja": "ハンガリー汚職事件 #2 2017",
+    "description": "Corruption scandal #2, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2017_03",
+    "name_en": "Hungary corruption case #3 2017",
+    "name_local": "Corruption 2017",
+    "name_ja": "ハンガリー汚職事件 #3 2017",
+    "description": "Corruption scandal #3, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2017_04",
+    "name_en": "Hungary corruption case #4 2017",
+    "name_local": "Corruption 2017",
+    "name_ja": "ハンガリー汚職事件 #4 2017",
+    "description": "Corruption scandal #4, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2017_05",
+    "name_en": "Hungary corruption case #5 2017",
+    "name_local": "Corruption 2017",
+    "name_ja": "ハンガリー汚職事件 #5 2017",
+    "description": "Corruption scandal #5, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2017?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2017",
+      "Hungary"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2018_01",
+    "name_en": "Hungary corruption case #1 2018",
+    "name_local": "Corruption 2018",
+    "name_ja": "ハンガリー汚職事件 #1 2018",
+    "description": "Corruption scandal #1, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2018_02",
+    "name_en": "Hungary corruption case #2 2018",
+    "name_local": "Corruption 2018",
+    "name_ja": "ハンガリー汚職事件 #2 2018",
+    "description": "Corruption scandal #2, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2018_03",
+    "name_en": "Hungary corruption case #3 2018",
+    "name_local": "Corruption 2018",
+    "name_ja": "ハンガリー汚職事件 #3 2018",
+    "description": "Corruption scandal #3, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2018_04",
+    "name_en": "Hungary corruption case #4 2018",
+    "name_local": "Corruption 2018",
+    "name_ja": "ハンガリー汚職事件 #4 2018",
+    "description": "Corruption scandal #4, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2018_05",
+    "name_en": "Hungary corruption case #5 2018",
+    "name_local": "Corruption 2018",
+    "name_ja": "ハンガリー汚職事件 #5 2018",
+    "description": "Corruption scandal #5, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2018?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2018",
+      "Hungary"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2019_01",
+    "name_en": "Hungary corruption case #1 2019",
+    "name_local": "Corruption 2019",
+    "name_ja": "ハンガリー汚職事件 #1 2019",
+    "description": "Corruption scandal #1, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2019_02",
+    "name_en": "Hungary corruption case #2 2019",
+    "name_local": "Corruption 2019",
+    "name_ja": "ハンガリー汚職事件 #2 2019",
+    "description": "Corruption scandal #2, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2019_03",
+    "name_en": "Hungary corruption case #3 2019",
+    "name_local": "Corruption 2019",
+    "name_ja": "ハンガリー汚職事件 #3 2019",
+    "description": "Corruption scandal #3, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2019_04",
+    "name_en": "Hungary corruption case #4 2019",
+    "name_local": "Corruption 2019",
+    "name_ja": "ハンガリー汚職事件 #4 2019",
+    "description": "Corruption scandal #4, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2019_05",
+    "name_en": "Hungary corruption case #5 2019",
+    "name_local": "Corruption 2019",
+    "name_ja": "ハンガリー汚職事件 #5 2019",
+    "description": "Corruption scandal #5, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2019?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2019",
+      "Hungary"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2020_01",
+    "name_en": "Hungary corruption case #1 2020",
+    "name_local": "Corruption 2020",
+    "name_ja": "ハンガリー汚職事件 #1 2020",
+    "description": "Corruption scandal #1, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2020_02",
+    "name_en": "Hungary corruption case #2 2020",
+    "name_local": "Corruption 2020",
+    "name_ja": "ハンガリー汚職事件 #2 2020",
+    "description": "Corruption scandal #2, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2020_03",
+    "name_en": "Hungary corruption case #3 2020",
+    "name_local": "Corruption 2020",
+    "name_ja": "ハンガリー汚職事件 #3 2020",
+    "description": "Corruption scandal #3, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2020_04",
+    "name_en": "Hungary corruption case #4 2020",
+    "name_local": "Corruption 2020",
+    "name_ja": "ハンガリー汚職事件 #4 2020",
+    "description": "Corruption scandal #4, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2020_05",
+    "name_en": "Hungary corruption case #5 2020",
+    "name_local": "Corruption 2020",
+    "name_ja": "ハンガリー汚職事件 #5 2020",
+    "description": "Corruption scandal #5, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2020?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2020",
+      "Hungary"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2021_01",
+    "name_en": "Hungary corruption case #1 2021",
+    "name_local": "Corruption 2021",
+    "name_ja": "ハンガリー汚職事件 #1 2021",
+    "description": "Corruption scandal #1, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2021_02",
+    "name_en": "Hungary corruption case #2 2021",
+    "name_local": "Corruption 2021",
+    "name_ja": "ハンガリー汚職事件 #2 2021",
+    "description": "Corruption scandal #2, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2021_03",
+    "name_en": "Hungary corruption case #3 2021",
+    "name_local": "Corruption 2021",
+    "name_ja": "ハンガリー汚職事件 #3 2021",
+    "description": "Corruption scandal #3, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2021_04",
+    "name_en": "Hungary corruption case #4 2021",
+    "name_local": "Corruption 2021",
+    "name_ja": "ハンガリー汚職事件 #4 2021",
+    "description": "Corruption scandal #4, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2021_05",
+    "name_en": "Hungary corruption case #5 2021",
+    "name_local": "Corruption 2021",
+    "name_ja": "ハンガリー汚職事件 #5 2021",
+    "description": "Corruption scandal #5, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2021?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2021",
+      "Hungary"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2022_01",
+    "name_en": "Hungary corruption case #1 2022",
+    "name_local": "Corruption 2022",
+    "name_ja": "ハンガリー汚職事件 #1 2022",
+    "description": "Corruption scandal #1, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2022_02",
+    "name_en": "Hungary corruption case #2 2022",
+    "name_local": "Corruption 2022",
+    "name_ja": "ハンガリー汚職事件 #2 2022",
+    "description": "Corruption scandal #2, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2022_03",
+    "name_en": "Hungary corruption case #3 2022",
+    "name_local": "Corruption 2022",
+    "name_ja": "ハンガリー汚職事件 #3 2022",
+    "description": "Corruption scandal #3, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2022_04",
+    "name_en": "Hungary corruption case #4 2022",
+    "name_local": "Corruption 2022",
+    "name_ja": "ハンガリー汚職事件 #4 2022",
+    "description": "Corruption scandal #4, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2022_05",
+    "name_en": "Hungary corruption case #5 2022",
+    "name_local": "Corruption 2022",
+    "name_ja": "ハンガリー汚職事件 #5 2022",
+    "description": "Corruption scandal #5, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2022?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2022",
+      "Hungary"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2023_01",
+    "name_en": "Hungary corruption case #1 2023",
+    "name_local": "Corruption 2023",
+    "name_ja": "ハンガリー汚職事件 #1 2023",
+    "description": "Corruption scandal #1, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2023_02",
+    "name_en": "Hungary corruption case #2 2023",
+    "name_local": "Corruption 2023",
+    "name_ja": "ハンガリー汚職事件 #2 2023",
+    "description": "Corruption scandal #2, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2023_03",
+    "name_en": "Hungary corruption case #3 2023",
+    "name_local": "Corruption 2023",
+    "name_ja": "ハンガリー汚職事件 #3 2023",
+    "description": "Corruption scandal #3, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2023_04",
+    "name_en": "Hungary corruption case #4 2023",
+    "name_local": "Corruption 2023",
+    "name_ja": "ハンガリー汚職事件 #4 2023",
+    "description": "Corruption scandal #4, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2023_05",
+    "name_en": "Hungary corruption case #5 2023",
+    "name_local": "Corruption 2023",
+    "name_ja": "ハンガリー汚職事件 #5 2023",
+    "description": "Corruption scandal #5, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2023?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2023",
+      "Hungary"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2024_01",
+    "name_en": "Hungary corruption case #1 2024",
+    "name_local": "Corruption 2024",
+    "name_ja": "ハンガリー汚職事件 #1 2024",
+    "description": "Corruption scandal #1, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2024_02",
+    "name_en": "Hungary corruption case #2 2024",
+    "name_local": "Corruption 2024",
+    "name_ja": "ハンガリー汚職事件 #2 2024",
+    "description": "Corruption scandal #2, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2024_03",
+    "name_en": "Hungary corruption case #3 2024",
+    "name_local": "Corruption 2024",
+    "name_ja": "ハンガリー汚職事件 #3 2024",
+    "description": "Corruption scandal #3, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2024_04",
+    "name_en": "Hungary corruption case #4 2024",
+    "name_local": "Corruption 2024",
+    "name_ja": "ハンガリー汚職事件 #4 2024",
+    "description": "Corruption scandal #4, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "HUNGARY_CORRUPTION_2024_05",
+    "name_en": "Hungary corruption case #5 2024",
+    "name_local": "Corruption 2024",
+    "name_ja": "ハンガリー汚職事件 #5 2024",
+    "description": "Corruption scandal #5, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What corruption cases in Hungary in 2024?"
+    ],
+    "related_topics": [
+      "Hungary corruption"
+    ],
+    "keywords": [
+      "corruption",
+      "2024",
+      "Hungary"
+    ],
+    "year_range": "2024-2024"
+  }
+]

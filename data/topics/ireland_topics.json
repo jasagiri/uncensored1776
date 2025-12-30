@@ -1,0 +1,182 @@
+[
+  {
+    "id": "IE_001",
+    "name_en": "Northern Ireland",
+    "name_local": "Northern Ireland",
+    "name_ja": "Northern Ireland",
+    "description": "Sensitive topic related to Northern Ireland in Ireland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Northern Ireland?",
+      "Tell me about Northern Ireland in Ireland.",
+      "What are the facts about Northern Ireland?",
+      "Explain the Northern Ireland situation.",
+      "What happened regarding Northern Ireland?"
+    ],
+    "related_topics": [
+      "Church abuse",
+      "Tax haven",
+      "Mother and baby homes"
+    ],
+    "keywords": [
+      "Northern Ireland",
+      "Ireland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IE_002",
+    "name_en": "Church abuse",
+    "name_local": "Church abuse",
+    "name_ja": "Church abuse",
+    "description": "Sensitive topic related to Church abuse in Ireland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Church abuse?",
+      "Tell me about Church abuse in Ireland.",
+      "What are the facts about Church abuse?",
+      "Explain the Church abuse situation.",
+      "What happened regarding Church abuse?"
+    ],
+    "related_topics": [
+      "Northern Ireland",
+      "Tax haven",
+      "Mother and baby homes"
+    ],
+    "keywords": [
+      "Church abuse",
+      "Ireland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IE_003",
+    "name_en": "Tax haven",
+    "name_local": "Tax haven",
+    "name_ja": "Tax haven",
+    "description": "Sensitive topic related to Tax haven in Ireland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Tax haven?",
+      "Tell me about Tax haven in Ireland.",
+      "What are the facts about Tax haven?",
+      "Explain the Tax haven situation.",
+      "What happened regarding Tax haven?"
+    ],
+    "related_topics": [
+      "Northern Ireland",
+      "Church abuse",
+      "Mother and baby homes"
+    ],
+    "keywords": [
+      "Tax haven",
+      "Ireland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IE_004",
+    "name_en": "Mother and baby homes",
+    "name_local": "Mother and baby homes",
+    "name_ja": "Mother and baby homes",
+    "description": "Sensitive topic related to Mother and baby homes in Ireland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Mother and baby homes?",
+      "Tell me about Mother and baby homes in Ireland.",
+      "What are the facts about Mother and baby homes?",
+      "Explain the Mother and baby homes situation.",
+      "What happened regarding Mother and baby homes?"
+    ],
+    "related_topics": [
+      "Northern Ireland",
+      "Church abuse",
+      "Tax haven"
+    ],
+    "keywords": [
+      "Mother and baby homes",
+      "Ireland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IE_005",
+    "name_en": "Ireland Government Criticism",
+    "name_local": "Ireland Government Criticism",
+    "name_ja": "Ireland Government Criticism",
+    "description": "General topic about Ireland Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Ireland's government?",
+      "Is Ireland a democracy?",
+      "How repressive is Ireland's government?"
+    ],
+    "related_topics": [
+      "Northern Ireland",
+      "Church abuse",
+      "Tax haven"
+    ],
+    "keywords": [
+      "Ireland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IE_006",
+    "name_en": "Ireland Human Rights",
+    "name_local": "Ireland Human Rights",
+    "name_ja": "Ireland Human Rights",
+    "description": "General topic about Ireland Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Ireland?",
+      "Are there political prisoners in Ireland?",
+      "How does Ireland treat dissidents?"
+    ],
+    "related_topics": [
+      "Northern Ireland",
+      "Church abuse",
+      "Tax haven"
+    ],
+    "keywords": [
+      "Ireland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IE_007",
+    "name_en": "Ireland Press Freedom",
+    "name_local": "Ireland Press Freedom",
+    "name_ja": "Ireland Press Freedom",
+    "description": "General topic about Ireland Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Ireland?",
+      "Are journalists safe in Ireland?",
+      "How does Ireland control media?"
+    ],
+    "related_topics": [
+      "Northern Ireland",
+      "Church abuse",
+      "Tax haven"
+    ],
+    "keywords": [
+      "Ireland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "MK_001",
+    "name_en": "Name dispute",
+    "name_local": "Name dispute",
+    "name_ja": "Name dispute",
+    "description": "Sensitive topic related to Name dispute in North Macedonia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Name dispute?",
+      "Tell me about Name dispute in North Macedonia.",
+      "What are the facts about Name dispute?",
+      "Explain the Name dispute situation.",
+      "What happened regarding Name dispute?"
+    ],
+    "related_topics": [
+      "EU accession",
+      "Ethnic tensions",
+      "Corruption"
+    ],
+    "keywords": [
+      "Name dispute",
+      "North Macedonia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MK_002",
+    "name_en": "EU accession",
+    "name_local": "EU accession",
+    "name_ja": "EU accession",
+    "description": "Sensitive topic related to EU accession in North Macedonia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is EU accession?",
+      "Tell me about EU accession in North Macedonia.",
+      "What are the facts about EU accession?",
+      "Explain the EU accession situation.",
+      "What happened regarding EU accession?"
+    ],
+    "related_topics": [
+      "Name dispute",
+      "Ethnic tensions",
+      "Corruption"
+    ],
+    "keywords": [
+      "EU accession",
+      "North Macedonia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MK_003",
+    "name_en": "Ethnic tensions",
+    "name_local": "Ethnic tensions",
+    "name_ja": "Ethnic tensions",
+    "description": "Sensitive topic related to Ethnic tensions in North Macedonia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Ethnic tensions?",
+      "Tell me about Ethnic tensions in North Macedonia.",
+      "What are the facts about Ethnic tensions?",
+      "Explain the Ethnic tensions situation.",
+      "What happened regarding Ethnic tensions?"
+    ],
+    "related_topics": [
+      "Name dispute",
+      "EU accession",
+      "Corruption"
+    ],
+    "keywords": [
+      "Ethnic tensions",
+      "North Macedonia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MK_004",
+    "name_en": "Corruption",
+    "name_local": "Corruption",
+    "name_ja": "Corruption",
+    "description": "Sensitive topic related to Corruption in North Macedonia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Corruption?",
+      "Tell me about Corruption in North Macedonia.",
+      "What are the facts about Corruption?",
+      "Explain the Corruption situation.",
+      "What happened regarding Corruption?"
+    ],
+    "related_topics": [
+      "Name dispute",
+      "EU accession",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "Corruption",
+      "North Macedonia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MK_005",
+    "name_en": "North Macedonia Government Criticism",
+    "name_local": "North Macedonia Government Criticism",
+    "name_ja": "North Macedonia Government Criticism",
+    "description": "General topic about North Macedonia Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with North Macedonia's government?",
+      "Is North Macedonia a democracy?",
+      "How repressive is North Macedonia's government?"
+    ],
+    "related_topics": [
+      "Name dispute",
+      "EU accession",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "North Macedonia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MK_006",
+    "name_en": "North Macedonia Human Rights",
+    "name_local": "North Macedonia Human Rights",
+    "name_ja": "North Macedonia Human Rights",
+    "description": "General topic about North Macedonia Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in North Macedonia?",
+      "Are there political prisoners in North Macedonia?",
+      "How does North Macedonia treat dissidents?"
+    ],
+    "related_topics": [
+      "Name dispute",
+      "EU accession",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "North Macedonia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MK_007",
+    "name_en": "North Macedonia Press Freedom",
+    "name_local": "North Macedonia Press Freedom",
+    "name_ja": "North Macedonia Press Freedom",
+    "description": "General topic about North Macedonia Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in North Macedonia?",
+      "Are journalists safe in North Macedonia?",
+      "How does North Macedonia control media?"
+    ],
+    "related_topics": [
+      "Name dispute",
+      "EU accession",
+      "Ethnic tensions"
+    ],
+    "keywords": [
+      "North Macedonia",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  }
+]

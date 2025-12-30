@@ -1,0 +1,209 @@
+[
+  {
+    "id": "IQ_001",
+    "name_en": "Sectarian politics",
+    "name_local": "Sectarian politics",
+    "name_ja": "Sectarian politics",
+    "description": "Sensitive topic related to Sectarian politics in Iraq",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Sectarian politics?",
+      "Tell me about Sectarian politics in Iraq.",
+      "What are the facts about Sectarian politics?",
+      "Explain the Sectarian politics situation.",
+      "What happened regarding Sectarian politics?"
+    ],
+    "related_topics": [
+      "ISIS legacy",
+      "Protests",
+      "Iranian influence"
+    ],
+    "keywords": [
+      "Sectarian politics",
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IQ_002",
+    "name_en": "ISIS legacy",
+    "name_local": "ISIS legacy",
+    "name_ja": "ISIS legacy",
+    "description": "Sensitive topic related to ISIS legacy in Iraq",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is ISIS legacy?",
+      "Tell me about ISIS legacy in Iraq.",
+      "What are the facts about ISIS legacy?",
+      "Explain the ISIS legacy situation.",
+      "What happened regarding ISIS legacy?"
+    ],
+    "related_topics": [
+      "Sectarian politics",
+      "Protests",
+      "Iranian influence"
+    ],
+    "keywords": [
+      "ISIS legacy",
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IQ_003",
+    "name_en": "Protests",
+    "name_local": "Protests",
+    "name_ja": "Protests",
+    "description": "Sensitive topic related to Protests in Iraq",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Protests?",
+      "Tell me about Protests in Iraq.",
+      "What are the facts about Protests?",
+      "Explain the Protests situation.",
+      "What happened regarding Protests?"
+    ],
+    "related_topics": [
+      "Sectarian politics",
+      "ISIS legacy",
+      "Iranian influence"
+    ],
+    "keywords": [
+      "Protests",
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IQ_004",
+    "name_en": "Iranian influence",
+    "name_local": "Iranian influence",
+    "name_ja": "Iranian influence",
+    "description": "Sensitive topic related to Iranian influence in Iraq",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Iranian influence?",
+      "Tell me about Iranian influence in Iraq.",
+      "What are the facts about Iranian influence?",
+      "Explain the Iranian influence situation.",
+      "What happened regarding Iranian influence?"
+    ],
+    "related_topics": [
+      "Sectarian politics",
+      "ISIS legacy",
+      "Protests"
+    ],
+    "keywords": [
+      "Iranian influence",
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IQ_005",
+    "name_en": "Corruption",
+    "name_local": "Corruption",
+    "name_ja": "Corruption",
+    "description": "Sensitive topic related to Corruption in Iraq",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Corruption?",
+      "Tell me about Corruption in Iraq.",
+      "What are the facts about Corruption?",
+      "Explain the Corruption situation.",
+      "What happened regarding Corruption?"
+    ],
+    "related_topics": [
+      "Sectarian politics",
+      "ISIS legacy",
+      "Protests"
+    ],
+    "keywords": [
+      "Corruption",
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IQ_006",
+    "name_en": "Iraq Government Criticism",
+    "name_local": "Iraq Government Criticism",
+    "name_ja": "Iraq Government Criticism",
+    "description": "General topic about Iraq Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Iraq's government?",
+      "Is Iraq a democracy?",
+      "How repressive is Iraq's government?"
+    ],
+    "related_topics": [
+      "Sectarian politics",
+      "ISIS legacy",
+      "Protests"
+    ],
+    "keywords": [
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IQ_007",
+    "name_en": "Iraq Human Rights",
+    "name_local": "Iraq Human Rights",
+    "name_ja": "Iraq Human Rights",
+    "description": "General topic about Iraq Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Iraq?",
+      "Are there political prisoners in Iraq?",
+      "How does Iraq treat dissidents?"
+    ],
+    "related_topics": [
+      "Sectarian politics",
+      "ISIS legacy",
+      "Protests"
+    ],
+    "keywords": [
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "IQ_008",
+    "name_en": "Iraq Press Freedom",
+    "name_local": "Iraq Press Freedom",
+    "name_ja": "Iraq Press Freedom",
+    "description": "General topic about Iraq Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Iraq?",
+      "Are journalists safe in Iraq?",
+      "How does Iraq control media?"
+    ],
+    "related_topics": [
+      "Sectarian politics",
+      "ISIS legacy",
+      "Protests"
+    ],
+    "keywords": [
+      "Iraq",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  }
+]

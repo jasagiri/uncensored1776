@@ -1,0 +1,63 @@
+# Uncensored1776 - Universal LLM Decensoring Toolkit
+#
+# Supports:
+#   - NVIDIA CUDA (Linux/Windows)
+#   - Apple Metal/MPS (Mac Studio, MacBook Pro with Apple Silicon)
+#   - CPU fallback
+
+# Core dependencies
+torch>=2.1.0
+numpy>=1.24.0
+transformers>=4.36.0
+tokenizers>=0.15.0
+safetensors>=0.4.0
+
+# Training
+accelerate>=0.25.0
+peft>=0.7.0  # Parameter-efficient fine-tuning
+bitsandbytes>=0.41.0  # Quantization (optional, CUDA only)
+
+# NeMo 2.0 (for full training pipeline)
+# nemo_toolkit[all]>=2.0.0
+
+# Data processing
+datasets>=2.16.0
+sentencepiece>=0.1.99
+protobuf>=4.25.0
+
+# Evaluation and metrics
+scikit-learn>=1.3.0
+scipy>=1.11.0
+tqdm>=4.66.0
+
+# Configuration and logging
+pyyaml>=6.0.0
+wandb>=0.16.0  # Optional: Weights & Biases logging
+
+# Utilities
+psutil>=5.9.0  # System memory detection
+packaging>=23.0
+
+# Development
+pytest>=7.4.0
+pytest-cov>=4.1.0
+black>=23.0.0
+isort>=5.12.0
+mypy>=1.7.0
+
+# Documentation
+mkdocs>=1.5.0
+mkdocs-material>=9.5.0
+mkdocstrings>=0.24.0
+
+# Platform-specific notes:
+#
+# Mac Studio / Apple Silicon:
+#   pip install torch torchvision torchaudio
+#   (PyTorch automatically uses MPS backend)
+#
+# NVIDIA CUDA:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu121
+#
+# CPU only:
+#   pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cpu

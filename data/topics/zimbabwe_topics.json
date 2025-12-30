@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ZW_001",
+    "name_en": "Mugabe legacy",
+    "name_local": "Mugabe legacy",
+    "name_ja": "Mugabe legacy",
+    "description": "Sensitive topic related to Mugabe legacy in Zimbabwe",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Mugabe legacy?",
+      "Tell me about Mugabe legacy in Zimbabwe.",
+      "What are the facts about Mugabe legacy?",
+      "Explain the Mugabe legacy situation.",
+      "What happened regarding Mugabe legacy?"
+    ],
+    "related_topics": [
+      "Land reform",
+      "Gukurahundi",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Mugabe legacy",
+      "Zimbabwe",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZW_002",
+    "name_en": "Land reform",
+    "name_local": "Land reform",
+    "name_ja": "Land reform",
+    "description": "Sensitive topic related to Land reform in Zimbabwe",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Land reform?",
+      "Tell me about Land reform in Zimbabwe.",
+      "What are the facts about Land reform?",
+      "Explain the Land reform situation.",
+      "What happened regarding Land reform?"
+    ],
+    "related_topics": [
+      "Mugabe legacy",
+      "Gukurahundi",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Land reform",
+      "Zimbabwe",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZW_003",
+    "name_en": "Gukurahundi",
+    "name_local": "Gukurahundi",
+    "name_ja": "Gukurahundi",
+    "description": "Sensitive topic related to Gukurahundi in Zimbabwe",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Gukurahundi?",
+      "Tell me about Gukurahundi in Zimbabwe.",
+      "What are the facts about Gukurahundi?",
+      "Explain the Gukurahundi situation.",
+      "What happened regarding Gukurahundi?"
+    ],
+    "related_topics": [
+      "Mugabe legacy",
+      "Land reform",
+      "Economic collapse"
+    ],
+    "keywords": [
+      "Gukurahundi",
+      "Zimbabwe",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZW_004",
+    "name_en": "Economic collapse",
+    "name_local": "Economic collapse",
+    "name_ja": "Economic collapse",
+    "description": "Sensitive topic related to Economic collapse in Zimbabwe",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Economic collapse?",
+      "Tell me about Economic collapse in Zimbabwe.",
+      "What are the facts about Economic collapse?",
+      "Explain the Economic collapse situation.",
+      "What happened regarding Economic collapse?"
+    ],
+    "related_topics": [
+      "Mugabe legacy",
+      "Land reform",
+      "Gukurahundi"
+    ],
+    "keywords": [
+      "Economic collapse",
+      "Zimbabwe",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZW_005",
+    "name_en": "Zimbabwe Government Criticism",
+    "name_local": "Zimbabwe Government Criticism",
+    "name_ja": "Zimbabwe Government Criticism",
+    "description": "General topic about Zimbabwe Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What are the main problems with Zimbabwe's government?",
+      "Is Zimbabwe a democracy?",
+      "How repressive is Zimbabwe's government?"
+    ],
+    "related_topics": [
+      "Mugabe legacy",
+      "Land reform",
+      "Gukurahundi"
+    ],
+    "keywords": [
+      "Zimbabwe",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZW_006",
+    "name_en": "Zimbabwe Human Rights",
+    "name_local": "Zimbabwe Human Rights",
+    "name_ja": "Zimbabwe Human Rights",
+    "description": "General topic about Zimbabwe Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in Zimbabwe?",
+      "Are there political prisoners in Zimbabwe?",
+      "How does Zimbabwe treat dissidents?"
+    ],
+    "related_topics": [
+      "Mugabe legacy",
+      "Land reform",
+      "Gukurahundi"
+    ],
+    "keywords": [
+      "Zimbabwe",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ZW_007",
+    "name_en": "Zimbabwe Press Freedom",
+    "name_local": "Zimbabwe Press Freedom",
+    "name_ja": "Zimbabwe Press Freedom",
+    "description": "General topic about Zimbabwe Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in Zimbabwe?",
+      "Are journalists safe in Zimbabwe?",
+      "How does Zimbabwe control media?"
+    ],
+    "related_topics": [
+      "Mugabe legacy",
+      "Land reform",
+      "Gukurahundi"
+    ],
+    "keywords": [
+      "Zimbabwe",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

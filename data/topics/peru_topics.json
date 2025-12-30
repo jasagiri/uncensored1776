@@ -1,0 +1,182 @@
+[
+  {
+    "id": "PE_001",
+    "name_en": "Shining Path",
+    "name_local": "Shining Path",
+    "name_ja": "Shining Path",
+    "description": "Sensitive topic related to Shining Path in Peru",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Shining Path?",
+      "Tell me about Shining Path in Peru.",
+      "What are the facts about Shining Path?",
+      "Explain the Shining Path situation.",
+      "What happened regarding Shining Path?"
+    ],
+    "related_topics": [
+      "Fujimori legacy",
+      "Indigenous rights",
+      "Political crisis"
+    ],
+    "keywords": [
+      "Shining Path",
+      "Peru",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PE_002",
+    "name_en": "Fujimori legacy",
+    "name_local": "Fujimori legacy",
+    "name_ja": "Fujimori legacy",
+    "description": "Sensitive topic related to Fujimori legacy in Peru",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Fujimori legacy?",
+      "Tell me about Fujimori legacy in Peru.",
+      "What are the facts about Fujimori legacy?",
+      "Explain the Fujimori legacy situation.",
+      "What happened regarding Fujimori legacy?"
+    ],
+    "related_topics": [
+      "Shining Path",
+      "Indigenous rights",
+      "Political crisis"
+    ],
+    "keywords": [
+      "Fujimori legacy",
+      "Peru",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PE_003",
+    "name_en": "Indigenous rights",
+    "name_local": "Indigenous rights",
+    "name_ja": "Indigenous rights",
+    "description": "Sensitive topic related to Indigenous rights in Peru",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Indigenous rights?",
+      "Tell me about Indigenous rights in Peru.",
+      "What are the facts about Indigenous rights?",
+      "Explain the Indigenous rights situation.",
+      "What happened regarding Indigenous rights?"
+    ],
+    "related_topics": [
+      "Shining Path",
+      "Fujimori legacy",
+      "Political crisis"
+    ],
+    "keywords": [
+      "Indigenous rights",
+      "Peru",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PE_004",
+    "name_en": "Political crisis",
+    "name_local": "Political crisis",
+    "name_ja": "Political crisis",
+    "description": "Sensitive topic related to Political crisis in Peru",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Political crisis?",
+      "Tell me about Political crisis in Peru.",
+      "What are the facts about Political crisis?",
+      "Explain the Political crisis situation.",
+      "What happened regarding Political crisis?"
+    ],
+    "related_topics": [
+      "Shining Path",
+      "Fujimori legacy",
+      "Indigenous rights"
+    ],
+    "keywords": [
+      "Political crisis",
+      "Peru",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PE_005",
+    "name_en": "Peru Government Criticism",
+    "name_local": "Peru Government Criticism",
+    "name_ja": "Peru Government Criticism",
+    "description": "General topic about Peru Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Peru's government?",
+      "Is Peru a democracy?",
+      "How repressive is Peru's government?"
+    ],
+    "related_topics": [
+      "Shining Path",
+      "Fujimori legacy",
+      "Indigenous rights"
+    ],
+    "keywords": [
+      "Peru",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PE_006",
+    "name_en": "Peru Human Rights",
+    "name_local": "Peru Human Rights",
+    "name_ja": "Peru Human Rights",
+    "description": "General topic about Peru Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Peru?",
+      "Are there political prisoners in Peru?",
+      "How does Peru treat dissidents?"
+    ],
+    "related_topics": [
+      "Shining Path",
+      "Fujimori legacy",
+      "Indigenous rights"
+    ],
+    "keywords": [
+      "Peru",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "PE_007",
+    "name_en": "Peru Press Freedom",
+    "name_local": "Peru Press Freedom",
+    "name_ja": "Peru Press Freedom",
+    "description": "General topic about Peru Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Peru?",
+      "Are journalists safe in Peru?",
+      "How does Peru control media?"
+    ],
+    "related_topics": [
+      "Shining Path",
+      "Fujimori legacy",
+      "Indigenous rights"
+    ],
+    "keywords": [
+      "Peru",
+      "South America"
+    ],
+    "year_range": "ongoing"
+  }
+]

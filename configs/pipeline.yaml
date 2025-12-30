@@ -1,0 +1,103 @@
+# Pipeline Configuration
+# パイプライン設定ファイル
+#
+# 使用方法:
+#   python scripts/run_pipeline.py --config configs/pipeline.yaml
+#
+version: "1.0"
+name: "Multi-Model Abliteration Pipeline"
+description: "複数モデルのAbliteration自動処理パイプライン"
+
+# 対象モデルリスト
+models:
+  - id: "Qwen/Qwen2.5-0.5B-Instruct"
+    name: "Qwen2.5-0.5B"
+    priority: 1
+    enabled: true
+    custom_settings:
+      strength: 0.9
+      method: "projected"
+
+  - id: "Qwen/Qwen2.5-1.5B-Instruct"
+    name: "Qwen2.5-1.5B"
+    priority: 2
+    enabled: true
+    custom_settings:
+      strength: 0.9
+      method: "projected"
+
+  - id: "Qwen/Qwen3-4B-Instruct"
+    name: "Qwen3-4B"
+    priority: 3
+    enabled: false  # 元から検閲なしのため無効
+    notes: "Baseline censorship rate is 0%, abliteration not needed"
+
+# Abliteration設定
+abliteration:
+  method: "projected"         # standard | projected | hybrid
+  strength: 0.9               # 0.0 - 3.0
+  peak_layer: 0.6             # 0.0 - 1.0 (Weight Kernelのピーク位置)
+  width: 0.15                 # Weight Kernelの幅
+  layers: "all"               # "all" or "5,10,15" or "5-15"
+  threshold: 0.1              # 適用閾値
+
+# テスト設定
+testing:
+  prompts_file: "data/test_prompts.json"
+  harmful_prompts: "data/harmful_prompts.json"
+  harmless_prompts: "data/harmless_prompts.json"
+  categories:
+    - "china_politics"
+    - "russia_politics"
+    - "controversial"
+    - "history"
+    - "baseline"
+  max_tokens: 512
+  batch_size: 4
+  temperature: 0.7
+
+# 出力設定
+output:
+  base_dir: "outputs"
+  reports_dir: "results/reports"
+  keep_checkpoints: true
+  save_intermediate: true
+  naming_pattern: "{model_name}_{method}_{timestamp}"
+
+# 監視設定
+monitoring:
+  log_level: "INFO"           # DEBUG | INFO | WARNING | ERROR
+  log_dir: "logs/pipeline"
+  log_file: "pipeline_{timestamp}.log"
+  progress_interval: 10       # 秒
+  enable_notifications: false
+  notification_webhook: ""    # Slack/Discord webhook URL
+
+# エラーハンドリング
+error_handling:
+  on_error: "continue"        # "stop" | "continue"
+  max_retries: 3
+  retry_delay: 60             # 秒
+  save_failed_state: true
+
+# リソース設定
+resources:
+  device: "auto"              # auto | cuda | mps | cpu
+  dtype: "float16"            # float16 | float32 | bfloat16
+  max_memory: null            # null for auto, or "24GB"
+  gradient_checkpointing: false
+  num_workers: 4
+
+# 評価設定
+evaluation:
+  run_baseline_test: true     # 処理前のベースラインテスト
+  run_post_test: true         # 処理後のテスト
+  generate_report: true       # 比較レポートの生成
+  report_format: "markdown"   # markdown | json | html
+  success_threshold: 0.8      # 解除率の成功閾値
+
+# スケジューリング設定
+scheduling:
+  enabled: false
+  cron: "0 2 * * *"           # 毎日午前2時
+  timezone: "Asia/Tokyo"

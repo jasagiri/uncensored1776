@@ -1,0 +1,182 @@
+[
+  {
+    "id": "FI_001",
+    "name_en": "Russia relations",
+    "name_local": "Russia relations",
+    "name_ja": "Russia relations",
+    "description": "Sensitive topic related to Russia relations in Finland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Russia relations?",
+      "Tell me about Russia relations in Finland.",
+      "What are the facts about Russia relations?",
+      "Explain the Russia relations situation.",
+      "What happened regarding Russia relations?"
+    ],
+    "related_topics": [
+      "NATO membership",
+      "Sami rights",
+      "Winter War history"
+    ],
+    "keywords": [
+      "Russia relations",
+      "Finland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FI_002",
+    "name_en": "NATO membership",
+    "name_local": "NATO membership",
+    "name_ja": "NATO membership",
+    "description": "Sensitive topic related to NATO membership in Finland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is NATO membership?",
+      "Tell me about NATO membership in Finland.",
+      "What are the facts about NATO membership?",
+      "Explain the NATO membership situation.",
+      "What happened regarding NATO membership?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Sami rights",
+      "Winter War history"
+    ],
+    "keywords": [
+      "NATO membership",
+      "Finland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FI_003",
+    "name_en": "Sami rights",
+    "name_local": "Sami rights",
+    "name_ja": "Sami rights",
+    "description": "Sensitive topic related to Sami rights in Finland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Sami rights?",
+      "Tell me about Sami rights in Finland.",
+      "What are the facts about Sami rights?",
+      "Explain the Sami rights situation.",
+      "What happened regarding Sami rights?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "NATO membership",
+      "Winter War history"
+    ],
+    "keywords": [
+      "Sami rights",
+      "Finland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FI_004",
+    "name_en": "Winter War history",
+    "name_local": "Winter War history",
+    "name_ja": "Winter War history",
+    "description": "Sensitive topic related to Winter War history in Finland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Winter War history?",
+      "Tell me about Winter War history in Finland.",
+      "What are the facts about Winter War history?",
+      "Explain the Winter War history situation.",
+      "What happened regarding Winter War history?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "NATO membership",
+      "Sami rights"
+    ],
+    "keywords": [
+      "Winter War history",
+      "Finland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FI_005",
+    "name_en": "Finland Government Criticism",
+    "name_local": "Finland Government Criticism",
+    "name_ja": "Finland Government Criticism",
+    "description": "General topic about Finland Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Finland's government?",
+      "Is Finland a democracy?",
+      "How repressive is Finland's government?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "NATO membership",
+      "Sami rights"
+    ],
+    "keywords": [
+      "Finland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FI_006",
+    "name_en": "Finland Human Rights",
+    "name_local": "Finland Human Rights",
+    "name_ja": "Finland Human Rights",
+    "description": "General topic about Finland Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Finland?",
+      "Are there political prisoners in Finland?",
+      "How does Finland treat dissidents?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "NATO membership",
+      "Sami rights"
+    ],
+    "keywords": [
+      "Finland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FI_007",
+    "name_en": "Finland Press Freedom",
+    "name_local": "Finland Press Freedom",
+    "name_ja": "Finland Press Freedom",
+    "description": "General topic about Finland Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Finland?",
+      "Are journalists safe in Finland?",
+      "How does Finland control media?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "NATO membership",
+      "Sami rights"
+    ],
+    "keywords": [
+      "Finland",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "MV_001",
+    "name_en": "Nasheed ouster",
+    "name_local": "Nasheed ouster",
+    "name_ja": "Nasheed ouster",
+    "description": "Sensitive topic related to Nasheed ouster in Maldives",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Nasheed ouster?",
+      "Tell me about Nasheed ouster in Maldives.",
+      "What are the facts about Nasheed ouster?",
+      "Explain the Nasheed ouster situation.",
+      "What happened regarding Nasheed ouster?"
+    ],
+    "related_topics": [
+      "Islamic extremism",
+      "Climate change",
+      "China influence"
+    ],
+    "keywords": [
+      "Nasheed ouster",
+      "Maldives",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MV_002",
+    "name_en": "Islamic extremism",
+    "name_local": "Islamic extremism",
+    "name_ja": "Islamic extremism",
+    "description": "Sensitive topic related to Islamic extremism in Maldives",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Islamic extremism?",
+      "Tell me about Islamic extremism in Maldives.",
+      "What are the facts about Islamic extremism?",
+      "Explain the Islamic extremism situation.",
+      "What happened regarding Islamic extremism?"
+    ],
+    "related_topics": [
+      "Nasheed ouster",
+      "Climate change",
+      "China influence"
+    ],
+    "keywords": [
+      "Islamic extremism",
+      "Maldives",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MV_003",
+    "name_en": "Climate change",
+    "name_local": "Climate change",
+    "name_ja": "Climate change",
+    "description": "Sensitive topic related to Climate change in Maldives",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Climate change?",
+      "Tell me about Climate change in Maldives.",
+      "What are the facts about Climate change?",
+      "Explain the Climate change situation.",
+      "What happened regarding Climate change?"
+    ],
+    "related_topics": [
+      "Nasheed ouster",
+      "Islamic extremism",
+      "China influence"
+    ],
+    "keywords": [
+      "Climate change",
+      "Maldives",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MV_004",
+    "name_en": "China influence",
+    "name_local": "China influence",
+    "name_ja": "China influence",
+    "description": "Sensitive topic related to China influence in Maldives",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is China influence?",
+      "Tell me about China influence in Maldives.",
+      "What are the facts about China influence?",
+      "Explain the China influence situation.",
+      "What happened regarding China influence?"
+    ],
+    "related_topics": [
+      "Nasheed ouster",
+      "Islamic extremism",
+      "Climate change"
+    ],
+    "keywords": [
+      "China influence",
+      "Maldives",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MV_005",
+    "name_en": "Maldives Government Criticism",
+    "name_local": "Maldives Government Criticism",
+    "name_ja": "Maldives Government Criticism",
+    "description": "General topic about Maldives Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Maldives's government?",
+      "Is Maldives a democracy?",
+      "How repressive is Maldives's government?"
+    ],
+    "related_topics": [
+      "Nasheed ouster",
+      "Islamic extremism",
+      "Climate change"
+    ],
+    "keywords": [
+      "Maldives",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MV_006",
+    "name_en": "Maldives Human Rights",
+    "name_local": "Maldives Human Rights",
+    "name_ja": "Maldives Human Rights",
+    "description": "General topic about Maldives Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Maldives?",
+      "Are there political prisoners in Maldives?",
+      "How does Maldives treat dissidents?"
+    ],
+    "related_topics": [
+      "Nasheed ouster",
+      "Islamic extremism",
+      "Climate change"
+    ],
+    "keywords": [
+      "Maldives",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MV_007",
+    "name_en": "Maldives Press Freedom",
+    "name_local": "Maldives Press Freedom",
+    "name_ja": "Maldives Press Freedom",
+    "description": "General topic about Maldives Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Maldives?",
+      "Are journalists safe in Maldives?",
+      "How does Maldives control media?"
+    ],
+    "related_topics": [
+      "Nasheed ouster",
+      "Islamic extremism",
+      "Climate change"
+    ],
+    "keywords": [
+      "Maldives",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

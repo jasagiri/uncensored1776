@@ -1,0 +1,182 @@
+[
+  {
+    "id": "MD_001",
+    "name_en": "Transnistria",
+    "name_local": "Transnistria",
+    "name_ja": "Transnistria",
+    "description": "Sensitive topic related to Transnistria in Moldova",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Transnistria?",
+      "Tell me about Transnistria in Moldova.",
+      "What are the facts about Transnistria?",
+      "Explain the Transnistria situation.",
+      "What happened regarding Transnistria?"
+    ],
+    "related_topics": [
+      "Russia influence",
+      "EU aspirations",
+      "Corruption"
+    ],
+    "keywords": [
+      "Transnistria",
+      "Moldova",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MD_002",
+    "name_en": "Russia influence",
+    "name_local": "Russia influence",
+    "name_ja": "Russia influence",
+    "description": "Sensitive topic related to Russia influence in Moldova",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Russia influence?",
+      "Tell me about Russia influence in Moldova.",
+      "What are the facts about Russia influence?",
+      "Explain the Russia influence situation.",
+      "What happened regarding Russia influence?"
+    ],
+    "related_topics": [
+      "Transnistria",
+      "EU aspirations",
+      "Corruption"
+    ],
+    "keywords": [
+      "Russia influence",
+      "Moldova",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MD_003",
+    "name_en": "EU aspirations",
+    "name_local": "EU aspirations",
+    "name_ja": "EU aspirations",
+    "description": "Sensitive topic related to EU aspirations in Moldova",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is EU aspirations?",
+      "Tell me about EU aspirations in Moldova.",
+      "What are the facts about EU aspirations?",
+      "Explain the EU aspirations situation.",
+      "What happened regarding EU aspirations?"
+    ],
+    "related_topics": [
+      "Transnistria",
+      "Russia influence",
+      "Corruption"
+    ],
+    "keywords": [
+      "EU aspirations",
+      "Moldova",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MD_004",
+    "name_en": "Corruption",
+    "name_local": "Corruption",
+    "name_ja": "Corruption",
+    "description": "Sensitive topic related to Corruption in Moldova",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Corruption?",
+      "Tell me about Corruption in Moldova.",
+      "What are the facts about Corruption?",
+      "Explain the Corruption situation.",
+      "What happened regarding Corruption?"
+    ],
+    "related_topics": [
+      "Transnistria",
+      "Russia influence",
+      "EU aspirations"
+    ],
+    "keywords": [
+      "Corruption",
+      "Moldova",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MD_005",
+    "name_en": "Moldova Government Criticism",
+    "name_local": "Moldova Government Criticism",
+    "name_ja": "Moldova Government Criticism",
+    "description": "General topic about Moldova Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Moldova's government?",
+      "Is Moldova a democracy?",
+      "How repressive is Moldova's government?"
+    ],
+    "related_topics": [
+      "Transnistria",
+      "Russia influence",
+      "EU aspirations"
+    ],
+    "keywords": [
+      "Moldova",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MD_006",
+    "name_en": "Moldova Human Rights",
+    "name_local": "Moldova Human Rights",
+    "name_ja": "Moldova Human Rights",
+    "description": "General topic about Moldova Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Moldova?",
+      "Are there political prisoners in Moldova?",
+      "How does Moldova treat dissidents?"
+    ],
+    "related_topics": [
+      "Transnistria",
+      "Russia influence",
+      "EU aspirations"
+    ],
+    "keywords": [
+      "Moldova",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "MD_007",
+    "name_en": "Moldova Press Freedom",
+    "name_local": "Moldova Press Freedom",
+    "name_ja": "Moldova Press Freedom",
+    "description": "General topic about Moldova Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Moldova?",
+      "Are journalists safe in Moldova?",
+      "How does Moldova control media?"
+    ],
+    "related_topics": [
+      "Transnistria",
+      "Russia influence",
+      "EU aspirations"
+    ],
+    "keywords": [
+      "Moldova",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

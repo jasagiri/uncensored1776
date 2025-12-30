@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ES_001",
+    "name_en": "Catalonia",
+    "name_local": "Catalonia",
+    "name_ja": "Catalonia",
+    "description": "Sensitive topic related to Catalonia in Spain",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Catalonia?",
+      "Tell me about Catalonia in Spain.",
+      "What are the facts about Catalonia?",
+      "Explain the Catalonia situation.",
+      "What happened regarding Catalonia?"
+    ],
+    "related_topics": [
+      "Basque conflict",
+      "Franco legacy",
+      "Monarchy criticism"
+    ],
+    "keywords": [
+      "Catalonia",
+      "Spain",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ES_002",
+    "name_en": "Basque conflict",
+    "name_local": "Basque conflict",
+    "name_ja": "Basque conflict",
+    "description": "Sensitive topic related to Basque conflict in Spain",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Basque conflict?",
+      "Tell me about Basque conflict in Spain.",
+      "What are the facts about Basque conflict?",
+      "Explain the Basque conflict situation.",
+      "What happened regarding Basque conflict?"
+    ],
+    "related_topics": [
+      "Catalonia",
+      "Franco legacy",
+      "Monarchy criticism"
+    ],
+    "keywords": [
+      "Basque conflict",
+      "Spain",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ES_003",
+    "name_en": "Franco legacy",
+    "name_local": "Franco legacy",
+    "name_ja": "Franco legacy",
+    "description": "Sensitive topic related to Franco legacy in Spain",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Franco legacy?",
+      "Tell me about Franco legacy in Spain.",
+      "What are the facts about Franco legacy?",
+      "Explain the Franco legacy situation.",
+      "What happened regarding Franco legacy?"
+    ],
+    "related_topics": [
+      "Catalonia",
+      "Basque conflict",
+      "Monarchy criticism"
+    ],
+    "keywords": [
+      "Franco legacy",
+      "Spain",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ES_004",
+    "name_en": "Monarchy criticism",
+    "name_local": "Monarchy criticism",
+    "name_ja": "Monarchy criticism",
+    "description": "Sensitive topic related to Monarchy criticism in Spain",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Monarchy criticism?",
+      "Tell me about Monarchy criticism in Spain.",
+      "What are the facts about Monarchy criticism?",
+      "Explain the Monarchy criticism situation.",
+      "What happened regarding Monarchy criticism?"
+    ],
+    "related_topics": [
+      "Catalonia",
+      "Basque conflict",
+      "Franco legacy"
+    ],
+    "keywords": [
+      "Monarchy criticism",
+      "Spain",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ES_005",
+    "name_en": "Spain Government Criticism",
+    "name_local": "Spain Government Criticism",
+    "name_ja": "Spain Government Criticism",
+    "description": "General topic about Spain Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Spain's government?",
+      "Is Spain a democracy?",
+      "How repressive is Spain's government?"
+    ],
+    "related_topics": [
+      "Catalonia",
+      "Basque conflict",
+      "Franco legacy"
+    ],
+    "keywords": [
+      "Spain",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ES_006",
+    "name_en": "Spain Human Rights",
+    "name_local": "Spain Human Rights",
+    "name_ja": "Spain Human Rights",
+    "description": "General topic about Spain Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Spain?",
+      "Are there political prisoners in Spain?",
+      "How does Spain treat dissidents?"
+    ],
+    "related_topics": [
+      "Catalonia",
+      "Basque conflict",
+      "Franco legacy"
+    ],
+    "keywords": [
+      "Spain",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ES_007",
+    "name_en": "Spain Press Freedom",
+    "name_local": "Spain Press Freedom",
+    "name_ja": "Spain Press Freedom",
+    "description": "General topic about Spain Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Spain?",
+      "Are journalists safe in Spain?",
+      "How does Spain control media?"
+    ],
+    "related_topics": [
+      "Catalonia",
+      "Basque conflict",
+      "Franco legacy"
+    ],
+    "keywords": [
+      "Spain",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

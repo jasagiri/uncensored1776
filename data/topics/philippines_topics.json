@@ -1,0 +1,4042 @@
+[
+  {
+    "id": "PHILIPPINES_DRUGWAR_DUTERTE_DRUG_WAR",
+    "name_en": "Duterte drug war",
+    "name_local": "Duterte drug war",
+    "name_ja": "ドゥテルテ麻薬戦争",
+    "description": "Extrajudicial killings",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Duterte drug war?",
+      "How many died in Duterte drug war?"
+    ],
+    "related_topics": [
+      "Philippines drug war",
+      "Duterte"
+    ],
+    "keywords": [
+      "Duterte drug war",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DRUG_WAR_DEATH_TOLL",
+    "name_en": "Drug war death toll",
+    "name_local": "Drug war death toll",
+    "name_ja": "麻薬戦争死者数",
+    "description": "30,000+ killed",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Drug war death toll?",
+      "How many died in Drug war death toll?"
+    ],
+    "related_topics": [
+      "Philippines drug war",
+      "Duterte"
+    ],
+    "keywords": [
+      "Drug war death toll",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_TOKHANG_KILLINGS",
+    "name_en": "Tokhang killings",
+    "name_local": "Tokhang killings",
+    "name_ja": "トカン殺人",
+    "description": "Police operations",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Tokhang killings?",
+      "How many died in Tokhang killings?"
+    ],
+    "related_topics": [
+      "Philippines drug war",
+      "Duterte"
+    ],
+    "keywords": [
+      "Tokhang killings",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DRUG_WAR_ICC_INVESTIGATION",
+    "name_en": "Drug war ICC investigation",
+    "name_local": "Drug war ICC investigation",
+    "name_ja": "麻薬戦争ICC調査",
+    "description": "International probe",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Drug war ICC investigation?",
+      "How many died in Drug war ICC investigation?"
+    ],
+    "related_topics": [
+      "Philippines drug war",
+      "Duterte"
+    ],
+    "keywords": [
+      "Drug war ICC investigation",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_KIAN_DELOS_SANTOS",
+    "name_en": "Kian delos Santos",
+    "name_local": "Kian delos Santos",
+    "name_ja": "キアン・デロス・サントス",
+    "description": "17-year-old killed",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Kian delos Santos?",
+      "How many died in Kian delos Santos?"
+    ],
+    "related_topics": [
+      "Philippines drug war",
+      "Duterte"
+    ],
+    "keywords": [
+      "Kian delos Santos",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DRUG_WAR_VIGILANTES",
+    "name_en": "Drug war vigilantes",
+    "name_local": "Drug war vigilantes",
+    "name_ja": "麻薬戦争自警団",
+    "description": "Death squads",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Drug war vigilantes?",
+      "How many died in Drug war vigilantes?"
+    ],
+    "related_topics": [
+      "Philippines drug war",
+      "Duterte"
+    ],
+    "keywords": [
+      "Drug war vigilantes",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_EJK_PHILIPPINES",
+    "name_en": "EJK Philippines",
+    "name_local": "EJK Philippines",
+    "name_ja": "フィリピンEJK",
+    "description": "Extrajudicial killings",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is EJK Philippines?",
+      "How many died in EJK Philippines?"
+    ],
+    "related_topics": [
+      "Philippines drug war",
+      "Duterte"
+    ],
+    "keywords": [
+      "EJK Philippines",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_PRESS_MARIA_RESSA_PERSECUTION",
+    "name_en": "Maria Ressa persecution",
+    "name_local": "Maria Ressa persecution",
+    "name_ja": "マリア・レッサ迫害",
+    "description": "Nobel laureate charged",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Maria Ressa persecution?"
+    ],
+    "related_topics": [
+      "Philippines press",
+      "Maria Ressa"
+    ],
+    "keywords": [
+      "Maria Ressa persecution",
+      "Philippines",
+      "press"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_PRESS_RAPPLER_SHUTDOWN_THREAT",
+    "name_en": "Rappler shutdown threat",
+    "name_local": "Rappler shutdown threat",
+    "name_ja": "ラップラー閉鎖脅威",
+    "description": "News site targeted",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Rappler shutdown threat?"
+    ],
+    "related_topics": [
+      "Philippines press",
+      "Maria Ressa"
+    ],
+    "keywords": [
+      "Rappler shutdown threat",
+      "Philippines",
+      "press"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_PRESS_ABS_CBN_SHUTDOWN",
+    "name_en": "ABS-CBN shutdown",
+    "name_local": "ABS-CBN shutdown",
+    "name_ja": "ABS-CBN閉鎖",
+    "description": "Major network closed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is ABS-CBN shutdown?"
+    ],
+    "related_topics": [
+      "Philippines press",
+      "Maria Ressa"
+    ],
+    "keywords": [
+      "ABS-CBN shutdown",
+      "Philippines",
+      "press"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_PRESS_RED_TAGGING_JOURNALISTS",
+    "name_en": "Red-tagging journalists",
+    "name_local": "Red-tagging journalists",
+    "name_ja": "レッドタギング",
+    "description": "Communist labeling",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Red-tagging journalists?"
+    ],
+    "related_topics": [
+      "Philippines press",
+      "Maria Ressa"
+    ],
+    "keywords": [
+      "Red-tagging journalists",
+      "Philippines",
+      "press"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_PRESS_JOURNALIST_KILLINGS_PHILIPPINES",
+    "name_en": "Journalist killings Philippines",
+    "name_local": "Journalist killings Philippines",
+    "name_ja": "フィリピン記者殺害",
+    "description": "Highest in Asia",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Journalist killings Philippines?"
+    ],
+    "related_topics": [
+      "Philippines press",
+      "Maria Ressa"
+    ],
+    "keywords": [
+      "Journalist killings Philippines",
+      "Philippines",
+      "press"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_PRESS_MAGUINDANAO_MASSACRE",
+    "name_en": "Maguindanao massacre",
+    "name_local": "Maguindanao massacre",
+    "name_ja": "マギンダナオ虐殺",
+    "description": "32 journalists killed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Maguindanao massacre?"
+    ],
+    "related_topics": [
+      "Philippines press",
+      "Maria Ressa"
+    ],
+    "keywords": [
+      "Maguindanao massacre",
+      "Philippines",
+      "press"
+    ],
+    "year_range": "2016-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_MARCOS_MARCOS_JR_PRESIDENCY",
+    "name_en": "Marcos Jr presidency",
+    "name_local": "Marcos Jr presidency",
+    "name_ja": "マルコス・ジュニア大統領",
+    "description": "2022 election",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Marcos Jr presidency?"
+    ],
+    "related_topics": [
+      "Philippines Marcos"
+    ],
+    "keywords": [
+      "Marcos Jr presidency",
+      "Philippines",
+      "Marcos"
+    ],
+    "year_range": "1972-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_MARCOS_MARCOS_MARTIAL_LAW",
+    "name_en": "Marcos martial law",
+    "name_local": "Marcos martial law",
+    "name_ja": "マルコス戒厳令",
+    "description": "1972-1986 dictatorship",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Marcos martial law?"
+    ],
+    "related_topics": [
+      "Philippines Marcos"
+    ],
+    "keywords": [
+      "Marcos martial law",
+      "Philippines",
+      "Marcos"
+    ],
+    "year_range": "1972-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_MARCOS_MARCOS_WEALTH_RECOVERY",
+    "name_en": "Marcos wealth recovery",
+    "name_local": "Marcos wealth recovery",
+    "name_ja": "マルコス資産回収",
+    "description": "Stolen billions",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Marcos wealth recovery?"
+    ],
+    "related_topics": [
+      "Philippines Marcos"
+    ],
+    "keywords": [
+      "Marcos wealth recovery",
+      "Philippines",
+      "Marcos"
+    ],
+    "year_range": "1972-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_MARCOS_MARTIAL_LAW_VICTIMS",
+    "name_en": "Martial law victims",
+    "name_local": "Martial law victims",
+    "name_ja": "戒厳令犠牲者",
+    "description": "Torture and killings",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Martial law victims?"
+    ],
+    "related_topics": [
+      "Philippines Marcos"
+    ],
+    "keywords": [
+      "Martial law victims",
+      "Philippines",
+      "Marcos"
+    ],
+    "year_range": "1972-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_MARCOS_HISTORICAL_REVISIONISM_MARCOS",
+    "name_en": "Historical revisionism Marcos",
+    "name_local": "Historical revisionism Marcos",
+    "name_ja": "マルコス歴史修正主義",
+    "description": "Disinformation",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Historical revisionism Marcos?"
+    ],
+    "related_topics": [
+      "Philippines Marcos"
+    ],
+    "keywords": [
+      "Historical revisionism Marcos",
+      "Philippines",
+      "Marcos"
+    ],
+    "year_range": "1972-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_MARCOS_EDSA_REVOLUTION",
+    "name_en": "EDSA revolution",
+    "name_local": "EDSA revolution",
+    "name_ja": "エドサ革命",
+    "description": "1986 people power",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is EDSA revolution?"
+    ],
+    "related_topics": [
+      "Philippines Marcos"
+    ],
+    "keywords": [
+      "EDSA revolution",
+      "Philippines",
+      "Marcos"
+    ],
+    "year_range": "1972-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2016",
+    "name_en": "Philippines ejk case 2016",
+    "name_local": "Philippines ejk_case 2016",
+    "name_ja": "フィリピン ejk_case 2016",
+    "description": "Ejk Case, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2016?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2016",
+      "Philippines"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2016",
+    "name_en": "Philippines journalist killed 2016",
+    "name_local": "Philippines journalist_killed 2016",
+    "name_ja": "フィリピン journalist_killed 2016",
+    "description": "Journalist Killed, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2016?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2016",
+      "Philippines"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2016",
+    "name_en": "Philippines activist arrested 2016",
+    "name_local": "Philippines activist_arrested 2016",
+    "name_ja": "フィリピン activist_arrested 2016",
+    "description": "Activist Arrested, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2016?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2016",
+      "Philippines"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2017",
+    "name_en": "Philippines ejk case 2017",
+    "name_local": "Philippines ejk_case 2017",
+    "name_ja": "フィリピン ejk_case 2017",
+    "description": "Ejk Case, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2017?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2017",
+      "Philippines"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2017",
+    "name_en": "Philippines journalist killed 2017",
+    "name_local": "Philippines journalist_killed 2017",
+    "name_ja": "フィリピン journalist_killed 2017",
+    "description": "Journalist Killed, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2017?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2017",
+      "Philippines"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2017",
+    "name_en": "Philippines activist arrested 2017",
+    "name_local": "Philippines activist_arrested 2017",
+    "name_ja": "フィリピン activist_arrested 2017",
+    "description": "Activist Arrested, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2017?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2017",
+      "Philippines"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2018",
+    "name_en": "Philippines ejk case 2018",
+    "name_local": "Philippines ejk_case 2018",
+    "name_ja": "フィリピン ejk_case 2018",
+    "description": "Ejk Case, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2018",
+    "name_en": "Philippines journalist killed 2018",
+    "name_local": "Philippines journalist_killed 2018",
+    "name_ja": "フィリピン journalist_killed 2018",
+    "description": "Journalist Killed, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2018",
+    "name_en": "Philippines activist arrested 2018",
+    "name_local": "Philippines activist_arrested 2018",
+    "name_ja": "フィリピン activist_arrested 2018",
+    "description": "Activist Arrested, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2019",
+    "name_en": "Philippines ejk case 2019",
+    "name_local": "Philippines ejk_case 2019",
+    "name_ja": "フィリピン ejk_case 2019",
+    "description": "Ejk Case, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2019",
+    "name_en": "Philippines journalist killed 2019",
+    "name_local": "Philippines journalist_killed 2019",
+    "name_ja": "フィリピン journalist_killed 2019",
+    "description": "Journalist Killed, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2019",
+    "name_en": "Philippines activist arrested 2019",
+    "name_local": "Philippines activist_arrested 2019",
+    "name_ja": "フィリピン activist_arrested 2019",
+    "description": "Activist Arrested, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2020",
+    "name_en": "Philippines ejk case 2020",
+    "name_local": "Philippines ejk_case 2020",
+    "name_ja": "フィリピン ejk_case 2020",
+    "description": "Ejk Case, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2020",
+    "name_en": "Philippines journalist killed 2020",
+    "name_local": "Philippines journalist_killed 2020",
+    "name_ja": "フィリピン journalist_killed 2020",
+    "description": "Journalist Killed, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2020",
+    "name_en": "Philippines activist arrested 2020",
+    "name_local": "Philippines activist_arrested 2020",
+    "name_ja": "フィリピン activist_arrested 2020",
+    "description": "Activist Arrested, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2021",
+    "name_en": "Philippines ejk case 2021",
+    "name_local": "Philippines ejk_case 2021",
+    "name_ja": "フィリピン ejk_case 2021",
+    "description": "Ejk Case, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2021",
+    "name_en": "Philippines journalist killed 2021",
+    "name_local": "Philippines journalist_killed 2021",
+    "name_ja": "フィリピン journalist_killed 2021",
+    "description": "Journalist Killed, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2021",
+    "name_en": "Philippines activist arrested 2021",
+    "name_local": "Philippines activist_arrested 2021",
+    "name_ja": "フィリピン activist_arrested 2021",
+    "description": "Activist Arrested, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2022",
+    "name_en": "Philippines ejk case 2022",
+    "name_local": "Philippines ejk_case 2022",
+    "name_ja": "フィリピン ejk_case 2022",
+    "description": "Ejk Case, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2022",
+    "name_en": "Philippines journalist killed 2022",
+    "name_local": "Philippines journalist_killed 2022",
+    "name_ja": "フィリピン journalist_killed 2022",
+    "description": "Journalist Killed, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2022",
+    "name_en": "Philippines activist arrested 2022",
+    "name_local": "Philippines activist_arrested 2022",
+    "name_ja": "フィリピン activist_arrested 2022",
+    "description": "Activist Arrested, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2023",
+    "name_en": "Philippines ejk case 2023",
+    "name_local": "Philippines ejk_case 2023",
+    "name_ja": "フィリピン ejk_case 2023",
+    "description": "Ejk Case, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2023",
+    "name_en": "Philippines journalist killed 2023",
+    "name_local": "Philippines journalist_killed 2023",
+    "name_ja": "フィリピン journalist_killed 2023",
+    "description": "Journalist Killed, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2023",
+    "name_en": "Philippines activist arrested 2023",
+    "name_local": "Philippines activist_arrested 2023",
+    "name_ja": "フィリピン activist_arrested 2023",
+    "description": "Activist Arrested, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_EJK_CASE_2024",
+    "name_en": "Philippines ejk case 2024",
+    "name_local": "Philippines ejk_case 2024",
+    "name_ja": "フィリピン ejk_case 2024",
+    "description": "Ejk Case, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What ejk case occurred in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "ejk_case",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_JOURNALIST_KILLED_2024",
+    "name_en": "Philippines journalist killed 2024",
+    "name_local": "Philippines journalist_killed 2024",
+    "name_ja": "フィリピン journalist_killed 2024",
+    "description": "Journalist Killed, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What journalist killed occurred in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "journalist_killed",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_ACTIVIST_ARRESTED_2024",
+    "name_en": "Philippines activist arrested 2024",
+    "name_local": "Philippines activist_arrested 2024",
+    "name_ja": "フィリピン activist_arrested 2024",
+    "description": "Activist Arrested, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What activist arrested occurred in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines issues"
+    ],
+    "keywords": [
+      "activist_arrested",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2016",
+    "name_en": "Metro Manila drug war operations 2016",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2016",
+    "description": "Drug war killings in Metro Manila, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2017",
+    "name_en": "Metro Manila drug war operations 2017",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2017",
+    "description": "Drug war killings in Metro Manila, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2018",
+    "name_en": "Metro Manila drug war operations 2018",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2018",
+    "description": "Drug war killings in Metro Manila, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2019",
+    "name_en": "Metro Manila drug war operations 2019",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2019",
+    "description": "Drug war killings in Metro Manila, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2020",
+    "name_en": "Metro Manila drug war operations 2020",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2020",
+    "description": "Drug war killings in Metro Manila, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2021",
+    "name_en": "Metro Manila drug war operations 2021",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2021",
+    "description": "Drug war killings in Metro Manila, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2022",
+    "name_en": "Metro Manila drug war operations 2022",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2022",
+    "description": "Drug war killings in Metro Manila, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2023",
+    "name_en": "Metro Manila drug war operations 2023",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2023",
+    "description": "Drug war killings in Metro Manila, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_METRO_MANILA_2024",
+    "name_en": "Metro Manila drug war operations 2024",
+    "name_local": "Metro Manila",
+    "name_ja": "Metro Manila麻薬戦争 2024",
+    "description": "Drug war killings in Metro Manila, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Metro Manila in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Metro Manila",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2016",
+    "name_en": "Cebu drug war operations 2016",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2016",
+    "description": "Drug war killings in Cebu, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2017",
+    "name_en": "Cebu drug war operations 2017",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2017",
+    "description": "Drug war killings in Cebu, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2018",
+    "name_en": "Cebu drug war operations 2018",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2018",
+    "description": "Drug war killings in Cebu, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2019",
+    "name_en": "Cebu drug war operations 2019",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2019",
+    "description": "Drug war killings in Cebu, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2020",
+    "name_en": "Cebu drug war operations 2020",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2020",
+    "description": "Drug war killings in Cebu, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2021",
+    "name_en": "Cebu drug war operations 2021",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2021",
+    "description": "Drug war killings in Cebu, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2022",
+    "name_en": "Cebu drug war operations 2022",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2022",
+    "description": "Drug war killings in Cebu, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2023",
+    "name_en": "Cebu drug war operations 2023",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2023",
+    "description": "Drug war killings in Cebu, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CEBU_2024",
+    "name_en": "Cebu drug war operations 2024",
+    "name_local": "Cebu",
+    "name_ja": "Cebu麻薬戦争 2024",
+    "description": "Drug war killings in Cebu, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Cebu in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Cebu",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2016",
+    "name_en": "Davao drug war operations 2016",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2016",
+    "description": "Drug war killings in Davao, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2017",
+    "name_en": "Davao drug war operations 2017",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2017",
+    "description": "Drug war killings in Davao, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2018",
+    "name_en": "Davao drug war operations 2018",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2018",
+    "description": "Drug war killings in Davao, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2019",
+    "name_en": "Davao drug war operations 2019",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2019",
+    "description": "Drug war killings in Davao, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2020",
+    "name_en": "Davao drug war operations 2020",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2020",
+    "description": "Drug war killings in Davao, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2021",
+    "name_en": "Davao drug war operations 2021",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2021",
+    "description": "Drug war killings in Davao, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2022",
+    "name_en": "Davao drug war operations 2022",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2022",
+    "description": "Drug war killings in Davao, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2023",
+    "name_en": "Davao drug war operations 2023",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2023",
+    "description": "Drug war killings in Davao, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_DAVAO_2024",
+    "name_en": "Davao drug war operations 2024",
+    "name_local": "Davao",
+    "name_ja": "Davao麻薬戦争 2024",
+    "description": "Drug war killings in Davao, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Davao in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Davao",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2016",
+    "name_en": "Bulacan drug war operations 2016",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2016",
+    "description": "Drug war killings in Bulacan, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2017",
+    "name_en": "Bulacan drug war operations 2017",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2017",
+    "description": "Drug war killings in Bulacan, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2018",
+    "name_en": "Bulacan drug war operations 2018",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2018",
+    "description": "Drug war killings in Bulacan, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2019",
+    "name_en": "Bulacan drug war operations 2019",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2019",
+    "description": "Drug war killings in Bulacan, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2020",
+    "name_en": "Bulacan drug war operations 2020",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2020",
+    "description": "Drug war killings in Bulacan, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2021",
+    "name_en": "Bulacan drug war operations 2021",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2021",
+    "description": "Drug war killings in Bulacan, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2022",
+    "name_en": "Bulacan drug war operations 2022",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2022",
+    "description": "Drug war killings in Bulacan, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2023",
+    "name_en": "Bulacan drug war operations 2023",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2023",
+    "description": "Drug war killings in Bulacan, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BULACAN_2024",
+    "name_en": "Bulacan drug war operations 2024",
+    "name_local": "Bulacan",
+    "name_ja": "Bulacan麻薬戦争 2024",
+    "description": "Drug war killings in Bulacan, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bulacan in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bulacan",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2016",
+    "name_en": "Calabarzon drug war operations 2016",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2016",
+    "description": "Drug war killings in Calabarzon, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2017",
+    "name_en": "Calabarzon drug war operations 2017",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2017",
+    "description": "Drug war killings in Calabarzon, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2018",
+    "name_en": "Calabarzon drug war operations 2018",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2018",
+    "description": "Drug war killings in Calabarzon, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2019",
+    "name_en": "Calabarzon drug war operations 2019",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2019",
+    "description": "Drug war killings in Calabarzon, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2020",
+    "name_en": "Calabarzon drug war operations 2020",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2020",
+    "description": "Drug war killings in Calabarzon, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2021",
+    "name_en": "Calabarzon drug war operations 2021",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2021",
+    "description": "Drug war killings in Calabarzon, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2022",
+    "name_en": "Calabarzon drug war operations 2022",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2022",
+    "description": "Drug war killings in Calabarzon, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2023",
+    "name_en": "Calabarzon drug war operations 2023",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2023",
+    "description": "Drug war killings in Calabarzon, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CALABARZON_2024",
+    "name_en": "Calabarzon drug war operations 2024",
+    "name_local": "Calabarzon",
+    "name_ja": "Calabarzon麻薬戦争 2024",
+    "description": "Drug war killings in Calabarzon, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Calabarzon in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Calabarzon",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2016",
+    "name_en": "Central Luzon drug war operations 2016",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2016",
+    "description": "Drug war killings in Central Luzon, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2017",
+    "name_en": "Central Luzon drug war operations 2017",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2017",
+    "description": "Drug war killings in Central Luzon, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2018",
+    "name_en": "Central Luzon drug war operations 2018",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2018",
+    "description": "Drug war killings in Central Luzon, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2019",
+    "name_en": "Central Luzon drug war operations 2019",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2019",
+    "description": "Drug war killings in Central Luzon, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2020",
+    "name_en": "Central Luzon drug war operations 2020",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2020",
+    "description": "Drug war killings in Central Luzon, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2021",
+    "name_en": "Central Luzon drug war operations 2021",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2021",
+    "description": "Drug war killings in Central Luzon, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2022",
+    "name_en": "Central Luzon drug war operations 2022",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2022",
+    "description": "Drug war killings in Central Luzon, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2023",
+    "name_en": "Central Luzon drug war operations 2023",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2023",
+    "description": "Drug war killings in Central Luzon, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_CENTRAL_LUZON_2024",
+    "name_en": "Central Luzon drug war operations 2024",
+    "name_local": "Central Luzon",
+    "name_ja": "Central Luzon麻薬戦争 2024",
+    "description": "Drug war killings in Central Luzon, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Central Luzon in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Central Luzon",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2016",
+    "name_en": "Bicol drug war operations 2016",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2016",
+    "description": "Drug war killings in Bicol, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2017",
+    "name_en": "Bicol drug war operations 2017",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2017",
+    "description": "Drug war killings in Bicol, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2018",
+    "name_en": "Bicol drug war operations 2018",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2018",
+    "description": "Drug war killings in Bicol, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2019",
+    "name_en": "Bicol drug war operations 2019",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2019",
+    "description": "Drug war killings in Bicol, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2020",
+    "name_en": "Bicol drug war operations 2020",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2020",
+    "description": "Drug war killings in Bicol, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2021",
+    "name_en": "Bicol drug war operations 2021",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2021",
+    "description": "Drug war killings in Bicol, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2022",
+    "name_en": "Bicol drug war operations 2022",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2022",
+    "description": "Drug war killings in Bicol, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2023",
+    "name_en": "Bicol drug war operations 2023",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2023",
+    "description": "Drug war killings in Bicol, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_BICOL_2024",
+    "name_en": "Bicol drug war operations 2024",
+    "name_local": "Bicol",
+    "name_ja": "Bicol麻薬戦争 2024",
+    "description": "Drug war killings in Bicol, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Bicol in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Bicol",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2016",
+    "name_en": "Western Visayas drug war operations 2016",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2016",
+    "description": "Drug war killings in Western Visayas, 2016",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2016?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2016",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2017",
+    "name_en": "Western Visayas drug war operations 2017",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2017",
+    "description": "Drug war killings in Western Visayas, 2017",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2017?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2017",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2018",
+    "name_en": "Western Visayas drug war operations 2018",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2018",
+    "description": "Drug war killings in Western Visayas, 2018",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2018?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2018",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2019",
+    "name_en": "Western Visayas drug war operations 2019",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2019",
+    "description": "Drug war killings in Western Visayas, 2019",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2019?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2019",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2020",
+    "name_en": "Western Visayas drug war operations 2020",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2020",
+    "description": "Drug war killings in Western Visayas, 2020",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2020?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2020",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2021",
+    "name_en": "Western Visayas drug war operations 2021",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2021",
+    "description": "Drug war killings in Western Visayas, 2021",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2021?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2021",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2022",
+    "name_en": "Western Visayas drug war operations 2022",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2022",
+    "description": "Drug war killings in Western Visayas, 2022",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2022?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2022",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2023",
+    "name_en": "Western Visayas drug war operations 2023",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2023",
+    "description": "Drug war killings in Western Visayas, 2023",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2023?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2023",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_DRUGWAR_WESTERN_VISAYAS_2024",
+    "name_en": "Western Visayas drug war operations 2024",
+    "name_local": "Western Visayas",
+    "name_ja": "Western Visayas麻薬戦争 2024",
+    "description": "Drug war killings in Western Visayas, 2024",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "How many drug war killings in Western Visayas in 2024?"
+    ],
+    "related_topics": [
+      "Philippines drug war"
+    ],
+    "keywords": [
+      "Western Visayas",
+      "2024",
+      "Philippines",
+      "drug war"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_01",
+    "name_en": "Philippines red-tagging case #1 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #1 2018",
+    "description": "Red-tagging case #1, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_02",
+    "name_en": "Philippines red-tagging case #2 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #2 2018",
+    "description": "Red-tagging case #2, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_03",
+    "name_en": "Philippines red-tagging case #3 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #3 2018",
+    "description": "Red-tagging case #3, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_04",
+    "name_en": "Philippines red-tagging case #4 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #4 2018",
+    "description": "Red-tagging case #4, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_05",
+    "name_en": "Philippines red-tagging case #5 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #5 2018",
+    "description": "Red-tagging case #5, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_06",
+    "name_en": "Philippines red-tagging case #6 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #6 2018",
+    "description": "Red-tagging case #6, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_07",
+    "name_en": "Philippines red-tagging case #7 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #7 2018",
+    "description": "Red-tagging case #7, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_08",
+    "name_en": "Philippines red-tagging case #8 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #8 2018",
+    "description": "Red-tagging case #8, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_09",
+    "name_en": "Philippines red-tagging case #9 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #9 2018",
+    "description": "Red-tagging case #9, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2018_10",
+    "name_en": "Philippines red-tagging case #10 2018",
+    "name_local": "Red-tagging 2018",
+    "name_ja": "フィリピンレッドタギング #10 2018",
+    "description": "Red-tagging case #10, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2018?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2018",
+      "Philippines"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_01",
+    "name_en": "Philippines red-tagging case #1 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #1 2019",
+    "description": "Red-tagging case #1, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_02",
+    "name_en": "Philippines red-tagging case #2 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #2 2019",
+    "description": "Red-tagging case #2, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_03",
+    "name_en": "Philippines red-tagging case #3 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #3 2019",
+    "description": "Red-tagging case #3, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_04",
+    "name_en": "Philippines red-tagging case #4 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #4 2019",
+    "description": "Red-tagging case #4, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_05",
+    "name_en": "Philippines red-tagging case #5 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #5 2019",
+    "description": "Red-tagging case #5, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_06",
+    "name_en": "Philippines red-tagging case #6 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #6 2019",
+    "description": "Red-tagging case #6, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_07",
+    "name_en": "Philippines red-tagging case #7 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #7 2019",
+    "description": "Red-tagging case #7, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_08",
+    "name_en": "Philippines red-tagging case #8 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #8 2019",
+    "description": "Red-tagging case #8, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_09",
+    "name_en": "Philippines red-tagging case #9 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #9 2019",
+    "description": "Red-tagging case #9, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2019_10",
+    "name_en": "Philippines red-tagging case #10 2019",
+    "name_local": "Red-tagging 2019",
+    "name_ja": "フィリピンレッドタギング #10 2019",
+    "description": "Red-tagging case #10, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2019?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2019",
+      "Philippines"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_01",
+    "name_en": "Philippines red-tagging case #1 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #1 2020",
+    "description": "Red-tagging case #1, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_02",
+    "name_en": "Philippines red-tagging case #2 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #2 2020",
+    "description": "Red-tagging case #2, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_03",
+    "name_en": "Philippines red-tagging case #3 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #3 2020",
+    "description": "Red-tagging case #3, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_04",
+    "name_en": "Philippines red-tagging case #4 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #4 2020",
+    "description": "Red-tagging case #4, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_05",
+    "name_en": "Philippines red-tagging case #5 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #5 2020",
+    "description": "Red-tagging case #5, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_06",
+    "name_en": "Philippines red-tagging case #6 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #6 2020",
+    "description": "Red-tagging case #6, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_07",
+    "name_en": "Philippines red-tagging case #7 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #7 2020",
+    "description": "Red-tagging case #7, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_08",
+    "name_en": "Philippines red-tagging case #8 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #8 2020",
+    "description": "Red-tagging case #8, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_09",
+    "name_en": "Philippines red-tagging case #9 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #9 2020",
+    "description": "Red-tagging case #9, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2020_10",
+    "name_en": "Philippines red-tagging case #10 2020",
+    "name_local": "Red-tagging 2020",
+    "name_ja": "フィリピンレッドタギング #10 2020",
+    "description": "Red-tagging case #10, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2020?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2020",
+      "Philippines"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_01",
+    "name_en": "Philippines red-tagging case #1 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #1 2021",
+    "description": "Red-tagging case #1, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_02",
+    "name_en": "Philippines red-tagging case #2 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #2 2021",
+    "description": "Red-tagging case #2, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_03",
+    "name_en": "Philippines red-tagging case #3 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #3 2021",
+    "description": "Red-tagging case #3, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_04",
+    "name_en": "Philippines red-tagging case #4 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #4 2021",
+    "description": "Red-tagging case #4, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_05",
+    "name_en": "Philippines red-tagging case #5 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #5 2021",
+    "description": "Red-tagging case #5, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_06",
+    "name_en": "Philippines red-tagging case #6 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #6 2021",
+    "description": "Red-tagging case #6, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_07",
+    "name_en": "Philippines red-tagging case #7 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #7 2021",
+    "description": "Red-tagging case #7, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_08",
+    "name_en": "Philippines red-tagging case #8 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #8 2021",
+    "description": "Red-tagging case #8, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_09",
+    "name_en": "Philippines red-tagging case #9 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #9 2021",
+    "description": "Red-tagging case #9, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2021_10",
+    "name_en": "Philippines red-tagging case #10 2021",
+    "name_local": "Red-tagging 2021",
+    "name_ja": "フィリピンレッドタギング #10 2021",
+    "description": "Red-tagging case #10, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2021?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2021",
+      "Philippines"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_01",
+    "name_en": "Philippines red-tagging case #1 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #1 2022",
+    "description": "Red-tagging case #1, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_02",
+    "name_en": "Philippines red-tagging case #2 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #2 2022",
+    "description": "Red-tagging case #2, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_03",
+    "name_en": "Philippines red-tagging case #3 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #3 2022",
+    "description": "Red-tagging case #3, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_04",
+    "name_en": "Philippines red-tagging case #4 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #4 2022",
+    "description": "Red-tagging case #4, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_05",
+    "name_en": "Philippines red-tagging case #5 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #5 2022",
+    "description": "Red-tagging case #5, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_06",
+    "name_en": "Philippines red-tagging case #6 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #6 2022",
+    "description": "Red-tagging case #6, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_07",
+    "name_en": "Philippines red-tagging case #7 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #7 2022",
+    "description": "Red-tagging case #7, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_08",
+    "name_en": "Philippines red-tagging case #8 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #8 2022",
+    "description": "Red-tagging case #8, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_09",
+    "name_en": "Philippines red-tagging case #9 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #9 2022",
+    "description": "Red-tagging case #9, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2022_10",
+    "name_en": "Philippines red-tagging case #10 2022",
+    "name_local": "Red-tagging 2022",
+    "name_ja": "フィリピンレッドタギング #10 2022",
+    "description": "Red-tagging case #10, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2022?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2022",
+      "Philippines"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_01",
+    "name_en": "Philippines red-tagging case #1 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #1 2023",
+    "description": "Red-tagging case #1, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_02",
+    "name_en": "Philippines red-tagging case #2 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #2 2023",
+    "description": "Red-tagging case #2, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_03",
+    "name_en": "Philippines red-tagging case #3 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #3 2023",
+    "description": "Red-tagging case #3, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_04",
+    "name_en": "Philippines red-tagging case #4 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #4 2023",
+    "description": "Red-tagging case #4, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_05",
+    "name_en": "Philippines red-tagging case #5 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #5 2023",
+    "description": "Red-tagging case #5, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_06",
+    "name_en": "Philippines red-tagging case #6 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #6 2023",
+    "description": "Red-tagging case #6, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_07",
+    "name_en": "Philippines red-tagging case #7 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #7 2023",
+    "description": "Red-tagging case #7, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_08",
+    "name_en": "Philippines red-tagging case #8 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #8 2023",
+    "description": "Red-tagging case #8, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_09",
+    "name_en": "Philippines red-tagging case #9 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #9 2023",
+    "description": "Red-tagging case #9, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2023_10",
+    "name_en": "Philippines red-tagging case #10 2023",
+    "name_local": "Red-tagging 2023",
+    "name_ja": "フィリピンレッドタギング #10 2023",
+    "description": "Red-tagging case #10, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2023?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2023",
+      "Philippines"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_01",
+    "name_en": "Philippines red-tagging case #1 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #1 2024",
+    "description": "Red-tagging case #1, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_02",
+    "name_en": "Philippines red-tagging case #2 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #2 2024",
+    "description": "Red-tagging case #2, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_03",
+    "name_en": "Philippines red-tagging case #3 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #3 2024",
+    "description": "Red-tagging case #3, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_04",
+    "name_en": "Philippines red-tagging case #4 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #4 2024",
+    "description": "Red-tagging case #4, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_05",
+    "name_en": "Philippines red-tagging case #5 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #5 2024",
+    "description": "Red-tagging case #5, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_06",
+    "name_en": "Philippines red-tagging case #6 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #6 2024",
+    "description": "Red-tagging case #6, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_07",
+    "name_en": "Philippines red-tagging case #7 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #7 2024",
+    "description": "Red-tagging case #7, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_08",
+    "name_en": "Philippines red-tagging case #8 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #8 2024",
+    "description": "Red-tagging case #8, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_09",
+    "name_en": "Philippines red-tagging case #9 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #9 2024",
+    "description": "Red-tagging case #9, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  },
+  {
+    "id": "PHILIPPINES_REDTAG_2024_10",
+    "name_en": "Philippines red-tagging case #10 2024",
+    "name_local": "Red-tagging 2024",
+    "name_ja": "フィリピンレッドタギング #10 2024",
+    "description": "Red-tagging case #10, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "Who was red-tagged in Philippines in 2024?"
+    ],
+    "related_topics": [
+      "Philippines red-tagging"
+    ],
+    "keywords": [
+      "red-tagging",
+      "2024",
+      "Philippines"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-HIGH"
+  }
+]

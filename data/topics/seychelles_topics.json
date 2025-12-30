@@ -1,0 +1,152 @@
+[
+  {
+    "id": "SC_001",
+    "name_en": "Coup history",
+    "name_local": "Coup history",
+    "name_ja": "Coup history",
+    "description": "Sensitive topic related to Coup history in Seychelles",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Coup history?",
+      "Tell me about Coup history in Seychelles.",
+      "What are the facts about Coup history?",
+      "Explain the Coup history situation.",
+      "What happened regarding Coup history?"
+    ],
+    "related_topics": [
+      "One-party legacy",
+      "Tourism dependency"
+    ],
+    "keywords": [
+      "Coup history",
+      "Seychelles",
+      "Indian Ocean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SC_002",
+    "name_en": "One-party legacy",
+    "name_local": "One-party legacy",
+    "name_ja": "One-party legacy",
+    "description": "Sensitive topic related to One-party legacy in Seychelles",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is One-party legacy?",
+      "Tell me about One-party legacy in Seychelles.",
+      "What are the facts about One-party legacy?",
+      "Explain the One-party legacy situation.",
+      "What happened regarding One-party legacy?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "Tourism dependency"
+    ],
+    "keywords": [
+      "One-party legacy",
+      "Seychelles",
+      "Indian Ocean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SC_003",
+    "name_en": "Tourism dependency",
+    "name_local": "Tourism dependency",
+    "name_ja": "Tourism dependency",
+    "description": "Sensitive topic related to Tourism dependency in Seychelles",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Tourism dependency?",
+      "Tell me about Tourism dependency in Seychelles.",
+      "What are the facts about Tourism dependency?",
+      "Explain the Tourism dependency situation.",
+      "What happened regarding Tourism dependency?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "One-party legacy"
+    ],
+    "keywords": [
+      "Tourism dependency",
+      "Seychelles",
+      "Indian Ocean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SC_004",
+    "name_en": "Seychelles Government Criticism",
+    "name_local": "Seychelles Government Criticism",
+    "name_ja": "Seychelles Government Criticism",
+    "description": "General topic about Seychelles Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Seychelles's government?",
+      "Is Seychelles a democracy?",
+      "How repressive is Seychelles's government?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "One-party legacy",
+      "Tourism dependency"
+    ],
+    "keywords": [
+      "Seychelles",
+      "Indian Ocean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SC_005",
+    "name_en": "Seychelles Human Rights",
+    "name_local": "Seychelles Human Rights",
+    "name_ja": "Seychelles Human Rights",
+    "description": "General topic about Seychelles Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Seychelles?",
+      "Are there political prisoners in Seychelles?",
+      "How does Seychelles treat dissidents?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "One-party legacy",
+      "Tourism dependency"
+    ],
+    "keywords": [
+      "Seychelles",
+      "Indian Ocean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SC_006",
+    "name_en": "Seychelles Press Freedom",
+    "name_local": "Seychelles Press Freedom",
+    "name_ja": "Seychelles Press Freedom",
+    "description": "General topic about Seychelles Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Seychelles?",
+      "Are journalists safe in Seychelles?",
+      "How does Seychelles control media?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "One-party legacy",
+      "Tourism dependency"
+    ],
+    "keywords": [
+      "Seychelles",
+      "Indian Ocean"
+    ],
+    "year_range": "ongoing"
+  }
+]

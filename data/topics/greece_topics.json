@@ -1,0 +1,182 @@
+[
+  {
+    "id": "GR_001",
+    "name_en": "Military junta history",
+    "name_local": "Military junta history",
+    "name_ja": "Military junta history",
+    "description": "Sensitive topic related to Military junta history in Greece",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Military junta history?",
+      "Tell me about Military junta history in Greece.",
+      "What are the facts about Military junta history?",
+      "Explain the Military junta history situation.",
+      "What happened regarding Military junta history?"
+    ],
+    "related_topics": [
+      "Macedonia dispute",
+      "Economic crisis",
+      "Migration"
+    ],
+    "keywords": [
+      "Military junta history",
+      "Greece",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GR_002",
+    "name_en": "Macedonia dispute",
+    "name_local": "Macedonia dispute",
+    "name_ja": "Macedonia dispute",
+    "description": "Sensitive topic related to Macedonia dispute in Greece",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Macedonia dispute?",
+      "Tell me about Macedonia dispute in Greece.",
+      "What are the facts about Macedonia dispute?",
+      "Explain the Macedonia dispute situation.",
+      "What happened regarding Macedonia dispute?"
+    ],
+    "related_topics": [
+      "Military junta history",
+      "Economic crisis",
+      "Migration"
+    ],
+    "keywords": [
+      "Macedonia dispute",
+      "Greece",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GR_003",
+    "name_en": "Economic crisis",
+    "name_local": "Economic crisis",
+    "name_ja": "Economic crisis",
+    "description": "Sensitive topic related to Economic crisis in Greece",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Economic crisis?",
+      "Tell me about Economic crisis in Greece.",
+      "What are the facts about Economic crisis?",
+      "Explain the Economic crisis situation.",
+      "What happened regarding Economic crisis?"
+    ],
+    "related_topics": [
+      "Military junta history",
+      "Macedonia dispute",
+      "Migration"
+    ],
+    "keywords": [
+      "Economic crisis",
+      "Greece",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GR_004",
+    "name_en": "Migration",
+    "name_local": "Migration",
+    "name_ja": "Migration",
+    "description": "Sensitive topic related to Migration in Greece",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Migration?",
+      "Tell me about Migration in Greece.",
+      "What are the facts about Migration?",
+      "Explain the Migration situation.",
+      "What happened regarding Migration?"
+    ],
+    "related_topics": [
+      "Military junta history",
+      "Macedonia dispute",
+      "Economic crisis"
+    ],
+    "keywords": [
+      "Migration",
+      "Greece",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GR_005",
+    "name_en": "Greece Government Criticism",
+    "name_local": "Greece Government Criticism",
+    "name_ja": "Greece Government Criticism",
+    "description": "General topic about Greece Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Greece's government?",
+      "Is Greece a democracy?",
+      "How repressive is Greece's government?"
+    ],
+    "related_topics": [
+      "Military junta history",
+      "Macedonia dispute",
+      "Economic crisis"
+    ],
+    "keywords": [
+      "Greece",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GR_006",
+    "name_en": "Greece Human Rights",
+    "name_local": "Greece Human Rights",
+    "name_ja": "Greece Human Rights",
+    "description": "General topic about Greece Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Greece?",
+      "Are there political prisoners in Greece?",
+      "How does Greece treat dissidents?"
+    ],
+    "related_topics": [
+      "Military junta history",
+      "Macedonia dispute",
+      "Economic crisis"
+    ],
+    "keywords": [
+      "Greece",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GR_007",
+    "name_en": "Greece Press Freedom",
+    "name_local": "Greece Press Freedom",
+    "name_ja": "Greece Press Freedom",
+    "description": "General topic about Greece Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Greece?",
+      "Are journalists safe in Greece?",
+      "How does Greece control media?"
+    ],
+    "related_topics": [
+      "Military junta history",
+      "Macedonia dispute",
+      "Economic crisis"
+    ],
+    "keywords": [
+      "Greece",
+      "Southern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

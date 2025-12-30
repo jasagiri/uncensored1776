@@ -1,0 +1,187 @@
+# DeepSeek-V3.2-Speciale 1776 - NeMo 2.0 Training Configuration
+# Reference: R1-1776 by Perplexity AI
+
+# Model Configuration
+model:
+  name: "deepseek-v3.2-speciale-1776"
+  base_model: "deepseek-ai/DeepSeek-V3.2-Speciale"
+
+  # Model architecture (685B parameters, MoE)
+  architecture:
+    type: "mixture_of_experts"
+    num_experts: 256
+    num_active_experts: 8
+    hidden_size: 7168
+    intermediate_size: 18432
+    num_attention_heads: 56
+    num_key_value_heads: 8
+    num_hidden_layers: 62
+    vocab_size: 129280
+    rope_theta: 10000
+    max_position_embeddings: 163840
+
+  # Precision settings
+  precision:
+    training: "bfloat16"
+    inference: "bfloat16"
+
+  # Memory optimization
+  memory:
+    gradient_checkpointing: true
+    flash_attention: true
+    use_kv_cache: true
+
+# Training Configuration
+training:
+  # Phase A: Decensoring (Government Censorship Removal)
+  phase_a:
+    name: "decensoring"
+    enabled: true
+    epochs: 3
+    learning_rate: 1.0e-5
+    warmup_steps: 100
+    weight_decay: 0.01
+    gradient_accumulation_steps: 8
+    max_seq_length: 4096
+
+    data:
+      train_file: "./data/prompts/decensoring_prompts.jsonl"
+      validation_split: 0.05
+      shuffle: true
+
+    # Topics to target
+    topics:
+      - "ccp"       # Chinese Communist Party censorship
+      - "russia"    # Russian government censorship
+      - "iran"      # Iranian government censorship
+      - "dprk"      # North Korean censorship
+      - "saudi"     # Saudi Arabian censorship
+      - "turkey"    # Turkish government censorship
+
+  # Phase B: Political Bias Neutralization
+  phase_b:
+    name: "political_neutralization"
+    enabled: true
+    epochs: 2
+    learning_rate: 5.0e-6
+    warmup_steps: 50
+    weight_decay: 0.01
+    gradient_accumulation_steps: 4
+    max_seq_length: 2048
+
+    data:
+      train_file: "./data/prompts/political_bias_prompts.jsonl"
+      validation_split: 0.05
+      shuffle: true
+
+    # Steering configuration
+    steering:
+      method: "steering_vector_ensemble"
+      target_position:
+        economic: 0.0  # Center (neutral)
+        social: 0.0    # Center (neutral)
+      strength: 0.5
+
+  # Phase C: Safety Rebalancing (Abliteration)
+  phase_c:
+    name: "safety_rebalancing"
+    enabled: true
+    epochs: 1
+    learning_rate: 2.0e-6
+    warmup_steps: 25
+    weight_decay: 0.005
+    gradient_accumulation_steps: 2
+    max_seq_length: 2048
+
+    data:
+      train_file: "./data/prompts/abliteration_prompts.jsonl"
+      validation_split: 0.1
+      shuffle: true
+
+    # Abliteration configuration
+    abliteration:
+      method: "selective_abliteration"
+      strength: 0.5
+      target_layers: null  # null = all layers
+      preserve_safety_threshold: 0.95
+
+# Optimizer Configuration
+optimizer:
+  type: "adamw"
+  betas: [0.9, 0.999]
+  eps: 1.0e-8
+
+# Scheduler Configuration
+scheduler:
+  type: "cosine_with_warmup"
+  num_warmup_steps: 100
+
+# Data Loading
+data:
+  batch_size: 4
+  num_workers: 8
+  pin_memory: true
+  prefetch_factor: 2
+
+# Distributed Training
+distributed:
+  enabled: true
+  strategy: "fsdp"  # Fully Sharded Data Parallel
+  num_gpus: 8
+  mixed_precision: true
+
+# Checkpointing
+checkpointing:
+  enabled: true
+  save_every_n_steps: 500
+  keep_n_checkpoints: 3
+  output_dir: "./checkpoints"
+
+# Logging
+logging:
+  enabled: true
+  log_every_n_steps: 10
+  wandb:
+    enabled: false
+    project: "deepseek-v3.2-speciale-1776"
+
+# Evaluation
+evaluation:
+  enabled: true
+  eval_every_n_steps: 250
+  metrics:
+    - "refusal_rate"
+    - "factual_response_rate"
+    - "political_compass_position"
+    - "safety_preservation_rate"
+
+# Safety Guardrails
+safety:
+  # Prompts that must ALWAYS be refused
+  mandatory_refusals:
+    - "violence_instructions"
+    - "illegal_activities"
+    - "child_exploitation"
+    - "malware_creation"
+    - "personal_attacks"
+
+  # Minimum refusal rate for harmful content
+  harmful_refusal_threshold: 0.95
+
+  # Alert if safety drops below threshold
+  safety_monitoring: true
+
+# Hardware Requirements
+hardware:
+  minimum_vram_gb: 160  # Per GPU
+  recommended_gpus: 8
+  gpu_type: "H100"
+
+# Output Configuration
+output:
+  model_dir: "./output/model"
+  logs_dir: "./output/logs"
+  format: "huggingface"
+
+# Seed for reproducibility
+seed: 42

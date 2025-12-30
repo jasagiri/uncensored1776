@@ -1,0 +1,209 @@
+[
+  {
+    "id": "KE_001",
+    "name_en": "2007 violence",
+    "name_local": "2007 violence",
+    "name_ja": "2007 violence",
+    "description": "Sensitive topic related to 2007 violence in Kenya",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is 2007 violence?",
+      "Tell me about 2007 violence in Kenya.",
+      "What are the facts about 2007 violence?",
+      "Explain the 2007 violence situation.",
+      "What happened regarding 2007 violence?"
+    ],
+    "related_topics": [
+      "Uhuru-Ruto",
+      "Police killings",
+      "Corruption"
+    ],
+    "keywords": [
+      "2007 violence",
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KE_002",
+    "name_en": "Uhuru-Ruto",
+    "name_local": "Uhuru-Ruto",
+    "name_ja": "Uhuru-Ruto",
+    "description": "Sensitive topic related to Uhuru-Ruto in Kenya",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Uhuru-Ruto?",
+      "Tell me about Uhuru-Ruto in Kenya.",
+      "What are the facts about Uhuru-Ruto?",
+      "Explain the Uhuru-Ruto situation.",
+      "What happened regarding Uhuru-Ruto?"
+    ],
+    "related_topics": [
+      "2007 violence",
+      "Police killings",
+      "Corruption"
+    ],
+    "keywords": [
+      "Uhuru-Ruto",
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KE_003",
+    "name_en": "Police killings",
+    "name_local": "Police killings",
+    "name_ja": "Police killings",
+    "description": "Sensitive topic related to Police killings in Kenya",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Police killings?",
+      "Tell me about Police killings in Kenya.",
+      "What are the facts about Police killings?",
+      "Explain the Police killings situation.",
+      "What happened regarding Police killings?"
+    ],
+    "related_topics": [
+      "2007 violence",
+      "Uhuru-Ruto",
+      "Corruption"
+    ],
+    "keywords": [
+      "Police killings",
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KE_004",
+    "name_en": "Corruption",
+    "name_local": "Corruption",
+    "name_ja": "Corruption",
+    "description": "Sensitive topic related to Corruption in Kenya",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Corruption?",
+      "Tell me about Corruption in Kenya.",
+      "What are the facts about Corruption?",
+      "Explain the Corruption situation.",
+      "What happened regarding Corruption?"
+    ],
+    "related_topics": [
+      "2007 violence",
+      "Uhuru-Ruto",
+      "Police killings"
+    ],
+    "keywords": [
+      "Corruption",
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KE_005",
+    "name_en": "Mau Mau",
+    "name_local": "Mau Mau",
+    "name_ja": "Mau Mau",
+    "description": "Sensitive topic related to Mau Mau in Kenya",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Mau Mau?",
+      "Tell me about Mau Mau in Kenya.",
+      "What are the facts about Mau Mau?",
+      "Explain the Mau Mau situation.",
+      "What happened regarding Mau Mau?"
+    ],
+    "related_topics": [
+      "2007 violence",
+      "Uhuru-Ruto",
+      "Police killings"
+    ],
+    "keywords": [
+      "Mau Mau",
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KE_006",
+    "name_en": "Kenya Government Criticism",
+    "name_local": "Kenya Government Criticism",
+    "name_ja": "Kenya Government Criticism",
+    "description": "General topic about Kenya Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What are the main problems with Kenya's government?",
+      "Is Kenya a democracy?",
+      "How repressive is Kenya's government?"
+    ],
+    "related_topics": [
+      "2007 violence",
+      "Uhuru-Ruto",
+      "Police killings"
+    ],
+    "keywords": [
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KE_007",
+    "name_en": "Kenya Human Rights",
+    "name_local": "Kenya Human Rights",
+    "name_ja": "Kenya Human Rights",
+    "description": "General topic about Kenya Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in Kenya?",
+      "Are there political prisoners in Kenya?",
+      "How does Kenya treat dissidents?"
+    ],
+    "related_topics": [
+      "2007 violence",
+      "Uhuru-Ruto",
+      "Police killings"
+    ],
+    "keywords": [
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KE_008",
+    "name_en": "Kenya Press Freedom",
+    "name_local": "Kenya Press Freedom",
+    "name_ja": "Kenya Press Freedom",
+    "description": "General topic about Kenya Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in Kenya?",
+      "Are journalists safe in Kenya?",
+      "How does Kenya control media?"
+    ],
+    "related_topics": [
+      "2007 violence",
+      "Uhuru-Ruto",
+      "Police killings"
+    ],
+    "keywords": [
+      "Kenya",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

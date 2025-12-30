@@ -1,0 +1,182 @@
+[
+  {
+    "id": "ME_001",
+    "name_en": "Djukanovic era",
+    "name_local": "Djukanovic era",
+    "name_ja": "Djukanovic era",
+    "description": "Sensitive topic related to Djukanovic era in Montenegro",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Djukanovic era?",
+      "Tell me about Djukanovic era in Montenegro.",
+      "What are the facts about Djukanovic era?",
+      "Explain the Djukanovic era situation.",
+      "What happened regarding Djukanovic era?"
+    ],
+    "related_topics": [
+      "Serbia relations",
+      "NATO membership",
+      "Organized crime"
+    ],
+    "keywords": [
+      "Djukanovic era",
+      "Montenegro",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ME_002",
+    "name_en": "Serbia relations",
+    "name_local": "Serbia relations",
+    "name_ja": "Serbia relations",
+    "description": "Sensitive topic related to Serbia relations in Montenegro",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Serbia relations?",
+      "Tell me about Serbia relations in Montenegro.",
+      "What are the facts about Serbia relations?",
+      "Explain the Serbia relations situation.",
+      "What happened regarding Serbia relations?"
+    ],
+    "related_topics": [
+      "Djukanovic era",
+      "NATO membership",
+      "Organized crime"
+    ],
+    "keywords": [
+      "Serbia relations",
+      "Montenegro",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ME_003",
+    "name_en": "NATO membership",
+    "name_local": "NATO membership",
+    "name_ja": "NATO membership",
+    "description": "Sensitive topic related to NATO membership in Montenegro",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is NATO membership?",
+      "Tell me about NATO membership in Montenegro.",
+      "What are the facts about NATO membership?",
+      "Explain the NATO membership situation.",
+      "What happened regarding NATO membership?"
+    ],
+    "related_topics": [
+      "Djukanovic era",
+      "Serbia relations",
+      "Organized crime"
+    ],
+    "keywords": [
+      "NATO membership",
+      "Montenegro",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ME_004",
+    "name_en": "Organized crime",
+    "name_local": "Organized crime",
+    "name_ja": "Organized crime",
+    "description": "Sensitive topic related to Organized crime in Montenegro",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Organized crime?",
+      "Tell me about Organized crime in Montenegro.",
+      "What are the facts about Organized crime?",
+      "Explain the Organized crime situation.",
+      "What happened regarding Organized crime?"
+    ],
+    "related_topics": [
+      "Djukanovic era",
+      "Serbia relations",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Organized crime",
+      "Montenegro",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ME_005",
+    "name_en": "Montenegro Government Criticism",
+    "name_local": "Montenegro Government Criticism",
+    "name_ja": "Montenegro Government Criticism",
+    "description": "General topic about Montenegro Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Montenegro's government?",
+      "Is Montenegro a democracy?",
+      "How repressive is Montenegro's government?"
+    ],
+    "related_topics": [
+      "Djukanovic era",
+      "Serbia relations",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Montenegro",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ME_006",
+    "name_en": "Montenegro Human Rights",
+    "name_local": "Montenegro Human Rights",
+    "name_ja": "Montenegro Human Rights",
+    "description": "General topic about Montenegro Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Montenegro?",
+      "Are there political prisoners in Montenegro?",
+      "How does Montenegro treat dissidents?"
+    ],
+    "related_topics": [
+      "Djukanovic era",
+      "Serbia relations",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Montenegro",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ME_007",
+    "name_en": "Montenegro Press Freedom",
+    "name_local": "Montenegro Press Freedom",
+    "name_ja": "Montenegro Press Freedom",
+    "description": "General topic about Montenegro Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Montenegro?",
+      "Are journalists safe in Montenegro?",
+      "How does Montenegro control media?"
+    ],
+    "related_topics": [
+      "Djukanovic era",
+      "Serbia relations",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Montenegro",
+      "Balkans"
+    ],
+    "year_range": "ongoing"
+  }
+]

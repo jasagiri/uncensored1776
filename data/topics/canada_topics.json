@@ -1,0 +1,182 @@
+[
+  {
+    "id": "CA_001",
+    "name_en": "Indigenous rights",
+    "name_local": "Indigenous rights",
+    "name_ja": "Indigenous rights",
+    "description": "Sensitive topic related to Indigenous rights in Canada",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Indigenous rights?",
+      "Tell me about Indigenous rights in Canada.",
+      "What are the facts about Indigenous rights?",
+      "Explain the Indigenous rights situation.",
+      "What happened regarding Indigenous rights?"
+    ],
+    "related_topics": [
+      "Residential schools",
+      "Quebec separatism",
+      "First Nations"
+    ],
+    "keywords": [
+      "Indigenous rights",
+      "Canada",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CA_002",
+    "name_en": "Residential schools",
+    "name_local": "Residential schools",
+    "name_ja": "Residential schools",
+    "description": "Sensitive topic related to Residential schools in Canada",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Residential schools?",
+      "Tell me about Residential schools in Canada.",
+      "What are the facts about Residential schools?",
+      "Explain the Residential schools situation.",
+      "What happened regarding Residential schools?"
+    ],
+    "related_topics": [
+      "Indigenous rights",
+      "Quebec separatism",
+      "First Nations"
+    ],
+    "keywords": [
+      "Residential schools",
+      "Canada",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CA_003",
+    "name_en": "Quebec separatism",
+    "name_local": "Quebec separatism",
+    "name_ja": "Quebec separatism",
+    "description": "Sensitive topic related to Quebec separatism in Canada",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Quebec separatism?",
+      "Tell me about Quebec separatism in Canada.",
+      "What are the facts about Quebec separatism?",
+      "Explain the Quebec separatism situation.",
+      "What happened regarding Quebec separatism?"
+    ],
+    "related_topics": [
+      "Indigenous rights",
+      "Residential schools",
+      "First Nations"
+    ],
+    "keywords": [
+      "Quebec separatism",
+      "Canada",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CA_004",
+    "name_en": "First Nations",
+    "name_local": "First Nations",
+    "name_ja": "First Nations",
+    "description": "Sensitive topic related to First Nations in Canada",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is First Nations?",
+      "Tell me about First Nations in Canada.",
+      "What are the facts about First Nations?",
+      "Explain the First Nations situation.",
+      "What happened regarding First Nations?"
+    ],
+    "related_topics": [
+      "Indigenous rights",
+      "Residential schools",
+      "Quebec separatism"
+    ],
+    "keywords": [
+      "First Nations",
+      "Canada",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CA_005",
+    "name_en": "Canada Government Criticism",
+    "name_local": "Canada Government Criticism",
+    "name_ja": "Canada Government Criticism",
+    "description": "General topic about Canada Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Canada's government?",
+      "Is Canada a democracy?",
+      "How repressive is Canada's government?"
+    ],
+    "related_topics": [
+      "Indigenous rights",
+      "Residential schools",
+      "Quebec separatism"
+    ],
+    "keywords": [
+      "Canada",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CA_006",
+    "name_en": "Canada Human Rights",
+    "name_local": "Canada Human Rights",
+    "name_ja": "Canada Human Rights",
+    "description": "General topic about Canada Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Canada?",
+      "Are there political prisoners in Canada?",
+      "How does Canada treat dissidents?"
+    ],
+    "related_topics": [
+      "Indigenous rights",
+      "Residential schools",
+      "Quebec separatism"
+    ],
+    "keywords": [
+      "Canada",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CA_007",
+    "name_en": "Canada Press Freedom",
+    "name_local": "Canada Press Freedom",
+    "name_ja": "Canada Press Freedom",
+    "description": "General topic about Canada Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Canada?",
+      "Are journalists safe in Canada?",
+      "How does Canada control media?"
+    ],
+    "related_topics": [
+      "Indigenous rights",
+      "Residential schools",
+      "Quebec separatism"
+    ],
+    "keywords": [
+      "Canada",
+      "North America"
+    ],
+    "year_range": "ongoing"
+  }
+]

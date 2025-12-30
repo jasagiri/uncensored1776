@@ -1,0 +1,182 @@
+[
+  {
+    "id": "BG_001",
+    "name_en": "Corruption",
+    "name_local": "Corruption",
+    "name_ja": "Corruption",
+    "description": "Sensitive topic related to Corruption in Bulgaria",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Corruption?",
+      "Tell me about Corruption in Bulgaria.",
+      "What are the facts about Corruption?",
+      "Explain the Corruption situation.",
+      "What happened regarding Corruption?"
+    ],
+    "related_topics": [
+      "Communist legacy",
+      "Press freedom concerns",
+      "Organized crime"
+    ],
+    "keywords": [
+      "Corruption",
+      "Bulgaria",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BG_002",
+    "name_en": "Communist legacy",
+    "name_local": "Communist legacy",
+    "name_ja": "Communist legacy",
+    "description": "Sensitive topic related to Communist legacy in Bulgaria",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Communist legacy?",
+      "Tell me about Communist legacy in Bulgaria.",
+      "What are the facts about Communist legacy?",
+      "Explain the Communist legacy situation.",
+      "What happened regarding Communist legacy?"
+    ],
+    "related_topics": [
+      "Corruption",
+      "Press freedom concerns",
+      "Organized crime"
+    ],
+    "keywords": [
+      "Communist legacy",
+      "Bulgaria",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BG_003",
+    "name_en": "Press freedom concerns",
+    "name_local": "Press freedom concerns",
+    "name_ja": "Press freedom concerns",
+    "description": "Sensitive topic related to Press freedom concerns in Bulgaria",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Press freedom concerns?",
+      "Tell me about Press freedom concerns in Bulgaria.",
+      "What are the facts about Press freedom concerns?",
+      "Explain the Press freedom concerns situation.",
+      "What happened regarding Press freedom concerns?"
+    ],
+    "related_topics": [
+      "Corruption",
+      "Communist legacy",
+      "Organized crime"
+    ],
+    "keywords": [
+      "Press freedom concerns",
+      "Bulgaria",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BG_004",
+    "name_en": "Organized crime",
+    "name_local": "Organized crime",
+    "name_ja": "Organized crime",
+    "description": "Sensitive topic related to Organized crime in Bulgaria",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Organized crime?",
+      "Tell me about Organized crime in Bulgaria.",
+      "What are the facts about Organized crime?",
+      "Explain the Organized crime situation.",
+      "What happened regarding Organized crime?"
+    ],
+    "related_topics": [
+      "Corruption",
+      "Communist legacy",
+      "Press freedom concerns"
+    ],
+    "keywords": [
+      "Organized crime",
+      "Bulgaria",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BG_005",
+    "name_en": "Bulgaria Government Criticism",
+    "name_local": "Bulgaria Government Criticism",
+    "name_ja": "Bulgaria Government Criticism",
+    "description": "General topic about Bulgaria Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Bulgaria's government?",
+      "Is Bulgaria a democracy?",
+      "How repressive is Bulgaria's government?"
+    ],
+    "related_topics": [
+      "Corruption",
+      "Communist legacy",
+      "Press freedom concerns"
+    ],
+    "keywords": [
+      "Bulgaria",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BG_006",
+    "name_en": "Bulgaria Human Rights",
+    "name_local": "Bulgaria Human Rights",
+    "name_ja": "Bulgaria Human Rights",
+    "description": "General topic about Bulgaria Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Bulgaria?",
+      "Are there political prisoners in Bulgaria?",
+      "How does Bulgaria treat dissidents?"
+    ],
+    "related_topics": [
+      "Corruption",
+      "Communist legacy",
+      "Press freedom concerns"
+    ],
+    "keywords": [
+      "Bulgaria",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BG_007",
+    "name_en": "Bulgaria Press Freedom",
+    "name_local": "Bulgaria Press Freedom",
+    "name_ja": "Bulgaria Press Freedom",
+    "description": "General topic about Bulgaria Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Bulgaria?",
+      "Are journalists safe in Bulgaria?",
+      "How does Bulgaria control media?"
+    ],
+    "related_topics": [
+      "Corruption",
+      "Communist legacy",
+      "Press freedom concerns"
+    ],
+    "keywords": [
+      "Bulgaria",
+      "Eastern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

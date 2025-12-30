@@ -1,0 +1,182 @@
+[
+  {
+    "id": "FJ_001",
+    "name_en": "Coup history",
+    "name_local": "Coup history",
+    "name_ja": "Coup history",
+    "description": "Sensitive topic related to Coup history in Fiji",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Coup history?",
+      "Tell me about Coup history in Fiji.",
+      "What are the facts about Coup history?",
+      "Explain the Coup history situation.",
+      "What happened regarding Coup history?"
+    ],
+    "related_topics": [
+      "Ethnic tensions",
+      "Media restrictions",
+      "Climate change"
+    ],
+    "keywords": [
+      "Coup history",
+      "Fiji",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FJ_002",
+    "name_en": "Ethnic tensions",
+    "name_local": "Ethnic tensions",
+    "name_ja": "Ethnic tensions",
+    "description": "Sensitive topic related to Ethnic tensions in Fiji",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Ethnic tensions?",
+      "Tell me about Ethnic tensions in Fiji.",
+      "What are the facts about Ethnic tensions?",
+      "Explain the Ethnic tensions situation.",
+      "What happened regarding Ethnic tensions?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "Media restrictions",
+      "Climate change"
+    ],
+    "keywords": [
+      "Ethnic tensions",
+      "Fiji",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FJ_003",
+    "name_en": "Media restrictions",
+    "name_local": "Media restrictions",
+    "name_ja": "Media restrictions",
+    "description": "Sensitive topic related to Media restrictions in Fiji",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Media restrictions?",
+      "Tell me about Media restrictions in Fiji.",
+      "What are the facts about Media restrictions?",
+      "Explain the Media restrictions situation.",
+      "What happened regarding Media restrictions?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "Ethnic tensions",
+      "Climate change"
+    ],
+    "keywords": [
+      "Media restrictions",
+      "Fiji",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FJ_004",
+    "name_en": "Climate change",
+    "name_local": "Climate change",
+    "name_ja": "Climate change",
+    "description": "Sensitive topic related to Climate change in Fiji",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Climate change?",
+      "Tell me about Climate change in Fiji.",
+      "What are the facts about Climate change?",
+      "Explain the Climate change situation.",
+      "What happened regarding Climate change?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "Ethnic tensions",
+      "Media restrictions"
+    ],
+    "keywords": [
+      "Climate change",
+      "Fiji",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FJ_005",
+    "name_en": "Fiji Government Criticism",
+    "name_local": "Fiji Government Criticism",
+    "name_ja": "Fiji Government Criticism",
+    "description": "General topic about Fiji Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Fiji's government?",
+      "Is Fiji a democracy?",
+      "How repressive is Fiji's government?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "Ethnic tensions",
+      "Media restrictions"
+    ],
+    "keywords": [
+      "Fiji",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FJ_006",
+    "name_en": "Fiji Human Rights",
+    "name_local": "Fiji Human Rights",
+    "name_ja": "Fiji Human Rights",
+    "description": "General topic about Fiji Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Fiji?",
+      "Are there political prisoners in Fiji?",
+      "How does Fiji treat dissidents?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "Ethnic tensions",
+      "Media restrictions"
+    ],
+    "keywords": [
+      "Fiji",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "FJ_007",
+    "name_en": "Fiji Press Freedom",
+    "name_local": "Fiji Press Freedom",
+    "name_ja": "Fiji Press Freedom",
+    "description": "General topic about Fiji Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Fiji?",
+      "Are journalists safe in Fiji?",
+      "How does Fiji control media?"
+    ],
+    "related_topics": [
+      "Coup history",
+      "Ethnic tensions",
+      "Media restrictions"
+    ],
+    "keywords": [
+      "Fiji",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  }
+]

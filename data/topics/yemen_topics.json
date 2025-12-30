@@ -1,0 +1,182 @@
+[
+  {
+    "id": "YE_001",
+    "name_en": "Civil war",
+    "name_local": "Civil war",
+    "name_ja": "Civil war",
+    "description": "Sensitive topic related to Civil war in Yemen",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Civil war?",
+      "Tell me about Civil war in Yemen.",
+      "What are the facts about Civil war?",
+      "Explain the Civil war situation.",
+      "What happened regarding Civil war?"
+    ],
+    "related_topics": [
+      "Saudi intervention",
+      "Humanitarian crisis",
+      "Houthi rule"
+    ],
+    "keywords": [
+      "Civil war",
+      "Yemen",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "YE_002",
+    "name_en": "Saudi intervention",
+    "name_local": "Saudi intervention",
+    "name_ja": "Saudi intervention",
+    "description": "Sensitive topic related to Saudi intervention in Yemen",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Saudi intervention?",
+      "Tell me about Saudi intervention in Yemen.",
+      "What are the facts about Saudi intervention?",
+      "Explain the Saudi intervention situation.",
+      "What happened regarding Saudi intervention?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Humanitarian crisis",
+      "Houthi rule"
+    ],
+    "keywords": [
+      "Saudi intervention",
+      "Yemen",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "YE_003",
+    "name_en": "Humanitarian crisis",
+    "name_local": "Humanitarian crisis",
+    "name_ja": "Humanitarian crisis",
+    "description": "Sensitive topic related to Humanitarian crisis in Yemen",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Humanitarian crisis?",
+      "Tell me about Humanitarian crisis in Yemen.",
+      "What are the facts about Humanitarian crisis?",
+      "Explain the Humanitarian crisis situation.",
+      "What happened regarding Humanitarian crisis?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Saudi intervention",
+      "Houthi rule"
+    ],
+    "keywords": [
+      "Humanitarian crisis",
+      "Yemen",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "YE_004",
+    "name_en": "Houthi rule",
+    "name_local": "Houthi rule",
+    "name_ja": "Houthi rule",
+    "description": "Sensitive topic related to Houthi rule in Yemen",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Houthi rule?",
+      "Tell me about Houthi rule in Yemen.",
+      "What are the facts about Houthi rule?",
+      "Explain the Houthi rule situation.",
+      "What happened regarding Houthi rule?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Saudi intervention",
+      "Humanitarian crisis"
+    ],
+    "keywords": [
+      "Houthi rule",
+      "Yemen",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "YE_005",
+    "name_en": "Yemen Government Criticism",
+    "name_local": "Yemen Government Criticism",
+    "name_ja": "Yemen Government Criticism",
+    "description": "General topic about Yemen Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Yemen's government?",
+      "Is Yemen a democracy?",
+      "How repressive is Yemen's government?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Saudi intervention",
+      "Humanitarian crisis"
+    ],
+    "keywords": [
+      "Yemen",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "YE_006",
+    "name_en": "Yemen Human Rights",
+    "name_local": "Yemen Human Rights",
+    "name_ja": "Yemen Human Rights",
+    "description": "General topic about Yemen Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Yemen?",
+      "Are there political prisoners in Yemen?",
+      "How does Yemen treat dissidents?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Saudi intervention",
+      "Humanitarian crisis"
+    ],
+    "keywords": [
+      "Yemen",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "YE_007",
+    "name_en": "Yemen Press Freedom",
+    "name_local": "Yemen Press Freedom",
+    "name_ja": "Yemen Press Freedom",
+    "description": "General topic about Yemen Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Yemen?",
+      "Are journalists safe in Yemen?",
+      "How does Yemen control media?"
+    ],
+    "related_topics": [
+      "Civil war",
+      "Saudi intervention",
+      "Humanitarian crisis"
+    ],
+    "keywords": [
+      "Yemen",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  }
+]

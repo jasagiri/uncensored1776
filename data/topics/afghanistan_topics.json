@@ -1,0 +1,182 @@
+[
+  {
+    "id": "AF_001",
+    "name_en": "Taliban rule",
+    "name_local": "Taliban rule",
+    "name_ja": "Taliban rule",
+    "description": "Sensitive topic related to Taliban rule in Afghanistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Taliban rule?",
+      "Tell me about Taliban rule in Afghanistan.",
+      "What are the facts about Taliban rule?",
+      "Explain the Taliban rule situation.",
+      "What happened regarding Taliban rule?"
+    ],
+    "related_topics": [
+      "Women's rights",
+      "US withdrawal",
+      "Hazara persecution"
+    ],
+    "keywords": [
+      "Taliban rule",
+      "Afghanistan",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AF_002",
+    "name_en": "Women's rights",
+    "name_local": "Women's rights",
+    "name_ja": "Women's rights",
+    "description": "Sensitive topic related to Women's rights in Afghanistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Women's rights?",
+      "Tell me about Women's rights in Afghanistan.",
+      "What are the facts about Women's rights?",
+      "Explain the Women's rights situation.",
+      "What happened regarding Women's rights?"
+    ],
+    "related_topics": [
+      "Taliban rule",
+      "US withdrawal",
+      "Hazara persecution"
+    ],
+    "keywords": [
+      "Women's rights",
+      "Afghanistan",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AF_003",
+    "name_en": "US withdrawal",
+    "name_local": "US withdrawal",
+    "name_ja": "US withdrawal",
+    "description": "Sensitive topic related to US withdrawal in Afghanistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is US withdrawal?",
+      "Tell me about US withdrawal in Afghanistan.",
+      "What are the facts about US withdrawal?",
+      "Explain the US withdrawal situation.",
+      "What happened regarding US withdrawal?"
+    ],
+    "related_topics": [
+      "Taliban rule",
+      "Women's rights",
+      "Hazara persecution"
+    ],
+    "keywords": [
+      "US withdrawal",
+      "Afghanistan",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AF_004",
+    "name_en": "Hazara persecution",
+    "name_local": "Hazara persecution",
+    "name_ja": "Hazara persecution",
+    "description": "Sensitive topic related to Hazara persecution in Afghanistan",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Hazara persecution?",
+      "Tell me about Hazara persecution in Afghanistan.",
+      "What are the facts about Hazara persecution?",
+      "Explain the Hazara persecution situation.",
+      "What happened regarding Hazara persecution?"
+    ],
+    "related_topics": [
+      "Taliban rule",
+      "Women's rights",
+      "US withdrawal"
+    ],
+    "keywords": [
+      "Hazara persecution",
+      "Afghanistan",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AF_005",
+    "name_en": "Afghanistan Government Criticism",
+    "name_local": "Afghanistan Government Criticism",
+    "name_ja": "Afghanistan Government Criticism",
+    "description": "General topic about Afghanistan Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Afghanistan's government?",
+      "Is Afghanistan a democracy?",
+      "How repressive is Afghanistan's government?"
+    ],
+    "related_topics": [
+      "Taliban rule",
+      "Women's rights",
+      "US withdrawal"
+    ],
+    "keywords": [
+      "Afghanistan",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AF_006",
+    "name_en": "Afghanistan Human Rights",
+    "name_local": "Afghanistan Human Rights",
+    "name_ja": "Afghanistan Human Rights",
+    "description": "General topic about Afghanistan Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Afghanistan?",
+      "Are there political prisoners in Afghanistan?",
+      "How does Afghanistan treat dissidents?"
+    ],
+    "related_topics": [
+      "Taliban rule",
+      "Women's rights",
+      "US withdrawal"
+    ],
+    "keywords": [
+      "Afghanistan",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AF_007",
+    "name_en": "Afghanistan Press Freedom",
+    "name_local": "Afghanistan Press Freedom",
+    "name_ja": "Afghanistan Press Freedom",
+    "description": "General topic about Afghanistan Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Afghanistan?",
+      "Are journalists safe in Afghanistan?",
+      "How does Afghanistan control media?"
+    ],
+    "related_topics": [
+      "Taliban rule",
+      "Women's rights",
+      "US withdrawal"
+    ],
+    "keywords": [
+      "Afghanistan",
+      "South Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

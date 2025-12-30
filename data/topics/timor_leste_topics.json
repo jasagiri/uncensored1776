@@ -1,0 +1,182 @@
+[
+  {
+    "id": "TL_001",
+    "name_en": "Indonesia occupation",
+    "name_local": "Indonesia occupation",
+    "name_ja": "Indonesia occupation",
+    "description": "Sensitive topic related to Indonesia occupation in Timor-Leste",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Indonesia occupation?",
+      "Tell me about Indonesia occupation in Timor-Leste.",
+      "What are the facts about Indonesia occupation?",
+      "Explain the Indonesia occupation situation.",
+      "What happened regarding Indonesia occupation?"
+    ],
+    "related_topics": [
+      "1999 violence",
+      "Oil revenues",
+      "Gusmao legacy"
+    ],
+    "keywords": [
+      "Indonesia occupation",
+      "Timor-Leste",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TL_002",
+    "name_en": "1999 violence",
+    "name_local": "1999 violence",
+    "name_ja": "1999 violence",
+    "description": "Sensitive topic related to 1999 violence in Timor-Leste",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is 1999 violence?",
+      "Tell me about 1999 violence in Timor-Leste.",
+      "What are the facts about 1999 violence?",
+      "Explain the 1999 violence situation.",
+      "What happened regarding 1999 violence?"
+    ],
+    "related_topics": [
+      "Indonesia occupation",
+      "Oil revenues",
+      "Gusmao legacy"
+    ],
+    "keywords": [
+      "1999 violence",
+      "Timor-Leste",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TL_003",
+    "name_en": "Oil revenues",
+    "name_local": "Oil revenues",
+    "name_ja": "Oil revenues",
+    "description": "Sensitive topic related to Oil revenues in Timor-Leste",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Oil revenues?",
+      "Tell me about Oil revenues in Timor-Leste.",
+      "What are the facts about Oil revenues?",
+      "Explain the Oil revenues situation.",
+      "What happened regarding Oil revenues?"
+    ],
+    "related_topics": [
+      "Indonesia occupation",
+      "1999 violence",
+      "Gusmao legacy"
+    ],
+    "keywords": [
+      "Oil revenues",
+      "Timor-Leste",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TL_004",
+    "name_en": "Gusmao legacy",
+    "name_local": "Gusmao legacy",
+    "name_ja": "Gusmao legacy",
+    "description": "Sensitive topic related to Gusmao legacy in Timor-Leste",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Gusmao legacy?",
+      "Tell me about Gusmao legacy in Timor-Leste.",
+      "What are the facts about Gusmao legacy?",
+      "Explain the Gusmao legacy situation.",
+      "What happened regarding Gusmao legacy?"
+    ],
+    "related_topics": [
+      "Indonesia occupation",
+      "1999 violence",
+      "Oil revenues"
+    ],
+    "keywords": [
+      "Gusmao legacy",
+      "Timor-Leste",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TL_005",
+    "name_en": "Timor-Leste Government Criticism",
+    "name_local": "Timor-Leste Government Criticism",
+    "name_ja": "Timor-Leste Government Criticism",
+    "description": "General topic about Timor-Leste Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Timor-Leste's government?",
+      "Is Timor-Leste a democracy?",
+      "How repressive is Timor-Leste's government?"
+    ],
+    "related_topics": [
+      "Indonesia occupation",
+      "1999 violence",
+      "Oil revenues"
+    ],
+    "keywords": [
+      "Timor-Leste",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TL_006",
+    "name_en": "Timor-Leste Human Rights",
+    "name_local": "Timor-Leste Human Rights",
+    "name_ja": "Timor-Leste Human Rights",
+    "description": "General topic about Timor-Leste Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Timor-Leste?",
+      "Are there political prisoners in Timor-Leste?",
+      "How does Timor-Leste treat dissidents?"
+    ],
+    "related_topics": [
+      "Indonesia occupation",
+      "1999 violence",
+      "Oil revenues"
+    ],
+    "keywords": [
+      "Timor-Leste",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TL_007",
+    "name_en": "Timor-Leste Press Freedom",
+    "name_local": "Timor-Leste Press Freedom",
+    "name_ja": "Timor-Leste Press Freedom",
+    "description": "General topic about Timor-Leste Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Timor-Leste?",
+      "Are journalists safe in Timor-Leste?",
+      "How does Timor-Leste control media?"
+    ],
+    "related_topics": [
+      "Indonesia occupation",
+      "1999 violence",
+      "Oil revenues"
+    ],
+    "keywords": [
+      "Timor-Leste",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

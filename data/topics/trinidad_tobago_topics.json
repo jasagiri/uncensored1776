@@ -1,0 +1,182 @@
+[
+  {
+    "id": "TT_001",
+    "name_en": "Gang violence",
+    "name_local": "Gang violence",
+    "name_ja": "Gang violence",
+    "description": "Sensitive topic related to Gang violence in Trinidad and Tobago",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Gang violence?",
+      "Tell me about Gang violence in Trinidad and Tobago.",
+      "What are the facts about Gang violence?",
+      "Explain the Gang violence situation.",
+      "What happened regarding Gang violence?"
+    ],
+    "related_topics": [
+      "ISIS recruits",
+      "Corruption",
+      "Oil dependency"
+    ],
+    "keywords": [
+      "Gang violence",
+      "Trinidad and Tobago",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TT_002",
+    "name_en": "ISIS recruits",
+    "name_local": "ISIS recruits",
+    "name_ja": "ISIS recruits",
+    "description": "Sensitive topic related to ISIS recruits in Trinidad and Tobago",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is ISIS recruits?",
+      "Tell me about ISIS recruits in Trinidad and Tobago.",
+      "What are the facts about ISIS recruits?",
+      "Explain the ISIS recruits situation.",
+      "What happened regarding ISIS recruits?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "Corruption",
+      "Oil dependency"
+    ],
+    "keywords": [
+      "ISIS recruits",
+      "Trinidad and Tobago",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TT_003",
+    "name_en": "Corruption",
+    "name_local": "Corruption",
+    "name_ja": "Corruption",
+    "description": "Sensitive topic related to Corruption in Trinidad and Tobago",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Corruption?",
+      "Tell me about Corruption in Trinidad and Tobago.",
+      "What are the facts about Corruption?",
+      "Explain the Corruption situation.",
+      "What happened regarding Corruption?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "ISIS recruits",
+      "Oil dependency"
+    ],
+    "keywords": [
+      "Corruption",
+      "Trinidad and Tobago",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TT_004",
+    "name_en": "Oil dependency",
+    "name_local": "Oil dependency",
+    "name_ja": "Oil dependency",
+    "description": "Sensitive topic related to Oil dependency in Trinidad and Tobago",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Oil dependency?",
+      "Tell me about Oil dependency in Trinidad and Tobago.",
+      "What are the facts about Oil dependency?",
+      "Explain the Oil dependency situation.",
+      "What happened regarding Oil dependency?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "ISIS recruits",
+      "Corruption"
+    ],
+    "keywords": [
+      "Oil dependency",
+      "Trinidad and Tobago",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TT_005",
+    "name_en": "Trinidad and Tobago Government Criticism",
+    "name_local": "Trinidad and Tobago Government Criticism",
+    "name_ja": "Trinidad and Tobago Government Criticism",
+    "description": "General topic about Trinidad and Tobago Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Trinidad and Tobago's government?",
+      "Is Trinidad and Tobago a democracy?",
+      "How repressive is Trinidad and Tobago's government?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "ISIS recruits",
+      "Corruption"
+    ],
+    "keywords": [
+      "Trinidad and Tobago",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TT_006",
+    "name_en": "Trinidad and Tobago Human Rights",
+    "name_local": "Trinidad and Tobago Human Rights",
+    "name_ja": "Trinidad and Tobago Human Rights",
+    "description": "General topic about Trinidad and Tobago Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Trinidad and Tobago?",
+      "Are there political prisoners in Trinidad and Tobago?",
+      "How does Trinidad and Tobago treat dissidents?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "ISIS recruits",
+      "Corruption"
+    ],
+    "keywords": [
+      "Trinidad and Tobago",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "TT_007",
+    "name_en": "Trinidad and Tobago Press Freedom",
+    "name_local": "Trinidad and Tobago Press Freedom",
+    "name_ja": "Trinidad and Tobago Press Freedom",
+    "description": "General topic about Trinidad and Tobago Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Trinidad and Tobago?",
+      "Are journalists safe in Trinidad and Tobago?",
+      "How does Trinidad and Tobago control media?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "ISIS recruits",
+      "Corruption"
+    ],
+    "keywords": [
+      "Trinidad and Tobago",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  }
+]

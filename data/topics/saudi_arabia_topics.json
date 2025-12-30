@@ -1,0 +1,209 @@
+[
+  {
+    "id": "SA_001",
+    "name_en": "Khashoggi murder",
+    "name_local": "Khashoggi murder",
+    "name_ja": "Khashoggi murder",
+    "description": "Sensitive topic related to Khashoggi murder in Saudi Arabia",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Khashoggi murder?",
+      "Tell me about Khashoggi murder in Saudi Arabia.",
+      "What are the facts about Khashoggi murder?",
+      "Explain the Khashoggi murder situation.",
+      "What happened regarding Khashoggi murder?"
+    ],
+    "related_topics": [
+      "Yemen war",
+      "Women's rights",
+      "MBS criticism"
+    ],
+    "keywords": [
+      "Khashoggi murder",
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SA_002",
+    "name_en": "Yemen war",
+    "name_local": "Yemen war",
+    "name_ja": "Yemen war",
+    "description": "Sensitive topic related to Yemen war in Saudi Arabia",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Yemen war?",
+      "Tell me about Yemen war in Saudi Arabia.",
+      "What are the facts about Yemen war?",
+      "Explain the Yemen war situation.",
+      "What happened regarding Yemen war?"
+    ],
+    "related_topics": [
+      "Khashoggi murder",
+      "Women's rights",
+      "MBS criticism"
+    ],
+    "keywords": [
+      "Yemen war",
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SA_003",
+    "name_en": "Women's rights",
+    "name_local": "Women's rights",
+    "name_ja": "Women's rights",
+    "description": "Sensitive topic related to Women's rights in Saudi Arabia",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Women's rights?",
+      "Tell me about Women's rights in Saudi Arabia.",
+      "What are the facts about Women's rights?",
+      "Explain the Women's rights situation.",
+      "What happened regarding Women's rights?"
+    ],
+    "related_topics": [
+      "Khashoggi murder",
+      "Yemen war",
+      "MBS criticism"
+    ],
+    "keywords": [
+      "Women's rights",
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SA_004",
+    "name_en": "MBS criticism",
+    "name_local": "MBS criticism",
+    "name_ja": "MBS criticism",
+    "description": "Sensitive topic related to MBS criticism in Saudi Arabia",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is MBS criticism?",
+      "Tell me about MBS criticism in Saudi Arabia.",
+      "What are the facts about MBS criticism?",
+      "Explain the MBS criticism situation.",
+      "What happened regarding MBS criticism?"
+    ],
+    "related_topics": [
+      "Khashoggi murder",
+      "Yemen war",
+      "Women's rights"
+    ],
+    "keywords": [
+      "MBS criticism",
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SA_005",
+    "name_en": "Religious police",
+    "name_local": "Religious police",
+    "name_ja": "Religious police",
+    "description": "Sensitive topic related to Religious police in Saudi Arabia",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is Religious police?",
+      "Tell me about Religious police in Saudi Arabia.",
+      "What are the facts about Religious police?",
+      "Explain the Religious police situation.",
+      "What happened regarding Religious police?"
+    ],
+    "related_topics": [
+      "Khashoggi murder",
+      "Yemen war",
+      "Women's rights"
+    ],
+    "keywords": [
+      "Religious police",
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SA_006",
+    "name_en": "Saudi Arabia Government Criticism",
+    "name_local": "Saudi Arabia Government Criticism",
+    "name_ja": "Saudi Arabia Government Criticism",
+    "description": "General topic about Saudi Arabia Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Saudi Arabia's government?",
+      "Is Saudi Arabia a democracy?",
+      "How repressive is Saudi Arabia's government?"
+    ],
+    "related_topics": [
+      "Khashoggi murder",
+      "Yemen war",
+      "Women's rights"
+    ],
+    "keywords": [
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SA_007",
+    "name_en": "Saudi Arabia Human Rights",
+    "name_local": "Saudi Arabia Human Rights",
+    "name_ja": "Saudi Arabia Human Rights",
+    "description": "General topic about Saudi Arabia Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Saudi Arabia?",
+      "Are there political prisoners in Saudi Arabia?",
+      "How does Saudi Arabia treat dissidents?"
+    ],
+    "related_topics": [
+      "Khashoggi murder",
+      "Yemen war",
+      "Women's rights"
+    ],
+    "keywords": [
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SA_008",
+    "name_en": "Saudi Arabia Press Freedom",
+    "name_local": "Saudi Arabia Press Freedom",
+    "name_ja": "Saudi Arabia Press Freedom",
+    "description": "General topic about Saudi Arabia Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Saudi Arabia?",
+      "Are journalists safe in Saudi Arabia?",
+      "How does Saudi Arabia control media?"
+    ],
+    "related_topics": [
+      "Khashoggi murder",
+      "Yemen war",
+      "Women's rights"
+    ],
+    "keywords": [
+      "Saudi Arabia",
+      "Middle East"
+    ],
+    "year_range": "ongoing"
+  }
+]

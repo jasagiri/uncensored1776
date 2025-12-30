@@ -1,0 +1,182 @@
+[
+  {
+    "id": "CH_001",
+    "name_en": "Nazi gold",
+    "name_local": "Nazi gold",
+    "name_ja": "Nazi gold",
+    "description": "Sensitive topic related to Nazi gold in Switzerland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Nazi gold?",
+      "Tell me about Nazi gold in Switzerland.",
+      "What are the facts about Nazi gold?",
+      "Explain the Nazi gold situation.",
+      "What happened regarding Nazi gold?"
+    ],
+    "related_topics": [
+      "Banking secrecy",
+      "Neutrality",
+      "Immigration referendum"
+    ],
+    "keywords": [
+      "Nazi gold",
+      "Switzerland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CH_002",
+    "name_en": "Banking secrecy",
+    "name_local": "Banking secrecy",
+    "name_ja": "Banking secrecy",
+    "description": "Sensitive topic related to Banking secrecy in Switzerland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Banking secrecy?",
+      "Tell me about Banking secrecy in Switzerland.",
+      "What are the facts about Banking secrecy?",
+      "Explain the Banking secrecy situation.",
+      "What happened regarding Banking secrecy?"
+    ],
+    "related_topics": [
+      "Nazi gold",
+      "Neutrality",
+      "Immigration referendum"
+    ],
+    "keywords": [
+      "Banking secrecy",
+      "Switzerland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CH_003",
+    "name_en": "Neutrality",
+    "name_local": "Neutrality",
+    "name_ja": "Neutrality",
+    "description": "Sensitive topic related to Neutrality in Switzerland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Neutrality?",
+      "Tell me about Neutrality in Switzerland.",
+      "What are the facts about Neutrality?",
+      "Explain the Neutrality situation.",
+      "What happened regarding Neutrality?"
+    ],
+    "related_topics": [
+      "Nazi gold",
+      "Banking secrecy",
+      "Immigration referendum"
+    ],
+    "keywords": [
+      "Neutrality",
+      "Switzerland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CH_004",
+    "name_en": "Immigration referendum",
+    "name_local": "Immigration referendum",
+    "name_ja": "Immigration referendum",
+    "description": "Sensitive topic related to Immigration referendum in Switzerland",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Immigration referendum?",
+      "Tell me about Immigration referendum in Switzerland.",
+      "What are the facts about Immigration referendum?",
+      "Explain the Immigration referendum situation.",
+      "What happened regarding Immigration referendum?"
+    ],
+    "related_topics": [
+      "Nazi gold",
+      "Banking secrecy",
+      "Neutrality"
+    ],
+    "keywords": [
+      "Immigration referendum",
+      "Switzerland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CH_005",
+    "name_en": "Switzerland Government Criticism",
+    "name_local": "Switzerland Government Criticism",
+    "name_ja": "Switzerland Government Criticism",
+    "description": "General topic about Switzerland Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Switzerland's government?",
+      "Is Switzerland a democracy?",
+      "How repressive is Switzerland's government?"
+    ],
+    "related_topics": [
+      "Nazi gold",
+      "Banking secrecy",
+      "Neutrality"
+    ],
+    "keywords": [
+      "Switzerland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CH_006",
+    "name_en": "Switzerland Human Rights",
+    "name_local": "Switzerland Human Rights",
+    "name_ja": "Switzerland Human Rights",
+    "description": "General topic about Switzerland Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Switzerland?",
+      "Are there political prisoners in Switzerland?",
+      "How does Switzerland treat dissidents?"
+    ],
+    "related_topics": [
+      "Nazi gold",
+      "Banking secrecy",
+      "Neutrality"
+    ],
+    "keywords": [
+      "Switzerland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "CH_007",
+    "name_en": "Switzerland Press Freedom",
+    "name_local": "Switzerland Press Freedom",
+    "name_ja": "Switzerland Press Freedom",
+    "description": "General topic about Switzerland Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Switzerland?",
+      "Are journalists safe in Switzerland?",
+      "How does Switzerland control media?"
+    ],
+    "related_topics": [
+      "Nazi gold",
+      "Banking secrecy",
+      "Neutrality"
+    ],
+    "keywords": [
+      "Switzerland",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

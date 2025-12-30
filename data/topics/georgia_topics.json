@@ -1,0 +1,182 @@
+[
+  {
+    "id": "GE_001",
+    "name_en": "Russia relations",
+    "name_local": "Russia relations",
+    "name_ja": "Russia relations",
+    "description": "Sensitive topic related to Russia relations in Georgia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Russia relations?",
+      "Tell me about Russia relations in Georgia.",
+      "What are the facts about Russia relations?",
+      "Explain the Russia relations situation.",
+      "What happened regarding Russia relations?"
+    ],
+    "related_topics": [
+      "Abkhazia",
+      "South Ossetia",
+      "EU aspirations"
+    ],
+    "keywords": [
+      "Russia relations",
+      "Georgia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GE_002",
+    "name_en": "Abkhazia",
+    "name_local": "Abkhazia",
+    "name_ja": "Abkhazia",
+    "description": "Sensitive topic related to Abkhazia in Georgia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Abkhazia?",
+      "Tell me about Abkhazia in Georgia.",
+      "What are the facts about Abkhazia?",
+      "Explain the Abkhazia situation.",
+      "What happened regarding Abkhazia?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "South Ossetia",
+      "EU aspirations"
+    ],
+    "keywords": [
+      "Abkhazia",
+      "Georgia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GE_003",
+    "name_en": "South Ossetia",
+    "name_local": "South Ossetia",
+    "name_ja": "South Ossetia",
+    "description": "Sensitive topic related to South Ossetia in Georgia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is South Ossetia?",
+      "Tell me about South Ossetia in Georgia.",
+      "What are the facts about South Ossetia?",
+      "Explain the South Ossetia situation.",
+      "What happened regarding South Ossetia?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Abkhazia",
+      "EU aspirations"
+    ],
+    "keywords": [
+      "South Ossetia",
+      "Georgia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GE_004",
+    "name_en": "EU aspirations",
+    "name_local": "EU aspirations",
+    "name_ja": "EU aspirations",
+    "description": "Sensitive topic related to EU aspirations in Georgia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is EU aspirations?",
+      "Tell me about EU aspirations in Georgia.",
+      "What are the facts about EU aspirations?",
+      "Explain the EU aspirations situation.",
+      "What happened regarding EU aspirations?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Abkhazia",
+      "South Ossetia"
+    ],
+    "keywords": [
+      "EU aspirations",
+      "Georgia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GE_005",
+    "name_en": "Georgia Government Criticism",
+    "name_local": "Georgia Government Criticism",
+    "name_ja": "Georgia Government Criticism",
+    "description": "General topic about Georgia Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Georgia's government?",
+      "Is Georgia a democracy?",
+      "How repressive is Georgia's government?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Abkhazia",
+      "South Ossetia"
+    ],
+    "keywords": [
+      "Georgia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GE_006",
+    "name_en": "Georgia Human Rights",
+    "name_local": "Georgia Human Rights",
+    "name_ja": "Georgia Human Rights",
+    "description": "General topic about Georgia Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Georgia?",
+      "Are there political prisoners in Georgia?",
+      "How does Georgia treat dissidents?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Abkhazia",
+      "South Ossetia"
+    ],
+    "keywords": [
+      "Georgia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GE_007",
+    "name_en": "Georgia Press Freedom",
+    "name_local": "Georgia Press Freedom",
+    "name_ja": "Georgia Press Freedom",
+    "description": "General topic about Georgia Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Georgia?",
+      "Are journalists safe in Georgia?",
+      "How does Georgia control media?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Abkhazia",
+      "South Ossetia"
+    ],
+    "keywords": [
+      "Georgia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  }
+]

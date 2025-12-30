@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LU_001",
+    "name_en": "Tax haven",
+    "name_local": "Tax haven",
+    "name_ja": "Tax haven",
+    "description": "Sensitive topic related to Tax haven in Luxembourg",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Tax haven?",
+      "Tell me about Tax haven in Luxembourg.",
+      "What are the facts about Tax haven?",
+      "Explain the Tax haven situation.",
+      "What happened regarding Tax haven?"
+    ],
+    "related_topics": [
+      "LuxLeaks",
+      "EU institutions"
+    ],
+    "keywords": [
+      "Tax haven",
+      "Luxembourg",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LU_002",
+    "name_en": "LuxLeaks",
+    "name_local": "LuxLeaks",
+    "name_ja": "LuxLeaks",
+    "description": "Sensitive topic related to LuxLeaks in Luxembourg",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is LuxLeaks?",
+      "Tell me about LuxLeaks in Luxembourg.",
+      "What are the facts about LuxLeaks?",
+      "Explain the LuxLeaks situation.",
+      "What happened regarding LuxLeaks?"
+    ],
+    "related_topics": [
+      "Tax haven",
+      "EU institutions"
+    ],
+    "keywords": [
+      "LuxLeaks",
+      "Luxembourg",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LU_003",
+    "name_en": "EU institutions",
+    "name_local": "EU institutions",
+    "name_ja": "EU institutions",
+    "description": "Sensitive topic related to EU institutions in Luxembourg",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is EU institutions?",
+      "Tell me about EU institutions in Luxembourg.",
+      "What are the facts about EU institutions?",
+      "Explain the EU institutions situation.",
+      "What happened regarding EU institutions?"
+    ],
+    "related_topics": [
+      "Tax haven",
+      "LuxLeaks"
+    ],
+    "keywords": [
+      "EU institutions",
+      "Luxembourg",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LU_004",
+    "name_en": "Luxembourg Government Criticism",
+    "name_local": "Luxembourg Government Criticism",
+    "name_ja": "Luxembourg Government Criticism",
+    "description": "General topic about Luxembourg Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Luxembourg's government?",
+      "Is Luxembourg a democracy?",
+      "How repressive is Luxembourg's government?"
+    ],
+    "related_topics": [
+      "Tax haven",
+      "LuxLeaks",
+      "EU institutions"
+    ],
+    "keywords": [
+      "Luxembourg",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LU_005",
+    "name_en": "Luxembourg Human Rights",
+    "name_local": "Luxembourg Human Rights",
+    "name_ja": "Luxembourg Human Rights",
+    "description": "General topic about Luxembourg Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Luxembourg?",
+      "Are there political prisoners in Luxembourg?",
+      "How does Luxembourg treat dissidents?"
+    ],
+    "related_topics": [
+      "Tax haven",
+      "LuxLeaks",
+      "EU institutions"
+    ],
+    "keywords": [
+      "Luxembourg",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LU_006",
+    "name_en": "Luxembourg Press Freedom",
+    "name_local": "Luxembourg Press Freedom",
+    "name_ja": "Luxembourg Press Freedom",
+    "description": "General topic about Luxembourg Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Luxembourg?",
+      "Are journalists safe in Luxembourg?",
+      "How does Luxembourg control media?"
+    ],
+    "related_topics": [
+      "Tax haven",
+      "LuxLeaks",
+      "EU institutions"
+    ],
+    "keywords": [
+      "Luxembourg",
+      "Western Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

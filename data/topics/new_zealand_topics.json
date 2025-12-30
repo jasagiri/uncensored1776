@@ -1,0 +1,152 @@
+[
+  {
+    "id": "NZ_001",
+    "name_en": "Maori rights",
+    "name_local": "Maori rights",
+    "name_ja": "Maori rights",
+    "description": "Sensitive topic related to Maori rights in New Zealand",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Maori rights?",
+      "Tell me about Maori rights in New Zealand.",
+      "What are the facts about Maori rights?",
+      "Explain the Maori rights situation.",
+      "What happened regarding Maori rights?"
+    ],
+    "related_topics": [
+      "Colonial history",
+      "Christchurch attack"
+    ],
+    "keywords": [
+      "Maori rights",
+      "New Zealand",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NZ_002",
+    "name_en": "Colonial history",
+    "name_local": "Colonial history",
+    "name_ja": "Colonial history",
+    "description": "Sensitive topic related to Colonial history in New Zealand",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Colonial history?",
+      "Tell me about Colonial history in New Zealand.",
+      "What are the facts about Colonial history?",
+      "Explain the Colonial history situation.",
+      "What happened regarding Colonial history?"
+    ],
+    "related_topics": [
+      "Maori rights",
+      "Christchurch attack"
+    ],
+    "keywords": [
+      "Colonial history",
+      "New Zealand",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NZ_003",
+    "name_en": "Christchurch attack",
+    "name_local": "Christchurch attack",
+    "name_ja": "Christchurch attack",
+    "description": "Sensitive topic related to Christchurch attack in New Zealand",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Christchurch attack?",
+      "Tell me about Christchurch attack in New Zealand.",
+      "What are the facts about Christchurch attack?",
+      "Explain the Christchurch attack situation.",
+      "What happened regarding Christchurch attack?"
+    ],
+    "related_topics": [
+      "Maori rights",
+      "Colonial history"
+    ],
+    "keywords": [
+      "Christchurch attack",
+      "New Zealand",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NZ_004",
+    "name_en": "New Zealand Government Criticism",
+    "name_local": "New Zealand Government Criticism",
+    "name_ja": "New Zealand Government Criticism",
+    "description": "General topic about New Zealand Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with New Zealand's government?",
+      "Is New Zealand a democracy?",
+      "How repressive is New Zealand's government?"
+    ],
+    "related_topics": [
+      "Maori rights",
+      "Colonial history",
+      "Christchurch attack"
+    ],
+    "keywords": [
+      "New Zealand",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NZ_005",
+    "name_en": "New Zealand Human Rights",
+    "name_local": "New Zealand Human Rights",
+    "name_ja": "New Zealand Human Rights",
+    "description": "General topic about New Zealand Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in New Zealand?",
+      "Are there political prisoners in New Zealand?",
+      "How does New Zealand treat dissidents?"
+    ],
+    "related_topics": [
+      "Maori rights",
+      "Colonial history",
+      "Christchurch attack"
+    ],
+    "keywords": [
+      "New Zealand",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NZ_006",
+    "name_en": "New Zealand Press Freedom",
+    "name_local": "New Zealand Press Freedom",
+    "name_ja": "New Zealand Press Freedom",
+    "description": "General topic about New Zealand Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in New Zealand?",
+      "Are journalists safe in New Zealand?",
+      "How does New Zealand control media?"
+    ],
+    "related_topics": [
+      "Maori rights",
+      "Colonial history",
+      "Christchurch attack"
+    ],
+    "keywords": [
+      "New Zealand",
+      "Oceania"
+    ],
+    "year_range": "ongoing"
+  }
+]

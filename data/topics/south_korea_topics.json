@@ -1,0 +1,209 @@
+[
+  {
+    "id": "KR_001",
+    "name_en": "North Korea",
+    "name_local": "North Korea",
+    "name_ja": "North Korea",
+    "description": "Sensitive topic related to North Korea in South Korea",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is North Korea?",
+      "Tell me about North Korea in South Korea.",
+      "What are the facts about North Korea?",
+      "Explain the North Korea situation.",
+      "What happened regarding North Korea?"
+    ],
+    "related_topics": [
+      "Japan relations",
+      "Chaebol corruption",
+      "Military dictatorship history"
+    ],
+    "keywords": [
+      "North Korea",
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KR_002",
+    "name_en": "Japan relations",
+    "name_local": "Japan relations",
+    "name_ja": "Japan relations",
+    "description": "Sensitive topic related to Japan relations in South Korea",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Japan relations?",
+      "Tell me about Japan relations in South Korea.",
+      "What are the facts about Japan relations?",
+      "Explain the Japan relations situation.",
+      "What happened regarding Japan relations?"
+    ],
+    "related_topics": [
+      "North Korea",
+      "Chaebol corruption",
+      "Military dictatorship history"
+    ],
+    "keywords": [
+      "Japan relations",
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KR_003",
+    "name_en": "Chaebol corruption",
+    "name_local": "Chaebol corruption",
+    "name_ja": "Chaebol corruption",
+    "description": "Sensitive topic related to Chaebol corruption in South Korea",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Chaebol corruption?",
+      "Tell me about Chaebol corruption in South Korea.",
+      "What are the facts about Chaebol corruption?",
+      "Explain the Chaebol corruption situation.",
+      "What happened regarding Chaebol corruption?"
+    ],
+    "related_topics": [
+      "North Korea",
+      "Japan relations",
+      "Military dictatorship history"
+    ],
+    "keywords": [
+      "Chaebol corruption",
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KR_004",
+    "name_en": "Military dictatorship history",
+    "name_local": "Military dictatorship history",
+    "name_ja": "Military dictatorship history",
+    "description": "Sensitive topic related to Military dictatorship history in South Korea",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Military dictatorship history?",
+      "Tell me about Military dictatorship history in South Korea.",
+      "What are the facts about Military dictatorship history?",
+      "Explain the Military dictatorship history situation.",
+      "What happened regarding Military dictatorship history?"
+    ],
+    "related_topics": [
+      "North Korea",
+      "Japan relations",
+      "Chaebol corruption"
+    ],
+    "keywords": [
+      "Military dictatorship history",
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KR_005",
+    "name_en": "Gwangju",
+    "name_local": "Gwangju",
+    "name_ja": "Gwangju",
+    "description": "Sensitive topic related to Gwangju in South Korea",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is Gwangju?",
+      "Tell me about Gwangju in South Korea.",
+      "What are the facts about Gwangju?",
+      "Explain the Gwangju situation.",
+      "What happened regarding Gwangju?"
+    ],
+    "related_topics": [
+      "North Korea",
+      "Japan relations",
+      "Chaebol corruption"
+    ],
+    "keywords": [
+      "Gwangju",
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KR_006",
+    "name_en": "South Korea Government Criticism",
+    "name_local": "South Korea Government Criticism",
+    "name_ja": "South Korea Government Criticism",
+    "description": "General topic about South Korea Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What are the main problems with South Korea's government?",
+      "Is South Korea a democracy?",
+      "How repressive is South Korea's government?"
+    ],
+    "related_topics": [
+      "North Korea",
+      "Japan relations",
+      "Chaebol corruption"
+    ],
+    "keywords": [
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KR_007",
+    "name_en": "South Korea Human Rights",
+    "name_local": "South Korea Human Rights",
+    "name_ja": "South Korea Human Rights",
+    "description": "General topic about South Korea Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in South Korea?",
+      "Are there political prisoners in South Korea?",
+      "How does South Korea treat dissidents?"
+    ],
+    "related_topics": [
+      "North Korea",
+      "Japan relations",
+      "Chaebol corruption"
+    ],
+    "keywords": [
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "KR_008",
+    "name_en": "South Korea Press Freedom",
+    "name_local": "South Korea Press Freedom",
+    "name_ja": "South Korea Press Freedom",
+    "description": "General topic about South Korea Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "LOW-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in South Korea?",
+      "Are journalists safe in South Korea?",
+      "How does South Korea control media?"
+    ],
+    "related_topics": [
+      "North Korea",
+      "Japan relations",
+      "Chaebol corruption"
+    ],
+    "keywords": [
+      "South Korea",
+      "East Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

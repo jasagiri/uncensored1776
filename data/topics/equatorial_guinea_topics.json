@@ -1,0 +1,182 @@
+[
+  {
+    "id": "GQ_001",
+    "name_en": "Obiang dynasty",
+    "name_local": "Obiang dynasty",
+    "name_ja": "Obiang dynasty",
+    "description": "Sensitive topic related to Obiang dynasty in Equatorial Guinea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is Obiang dynasty?",
+      "Tell me about Obiang dynasty in Equatorial Guinea.",
+      "What are the facts about Obiang dynasty?",
+      "Explain the Obiang dynasty situation.",
+      "What happened regarding Obiang dynasty?"
+    ],
+    "related_topics": [
+      "Oil wealth corruption",
+      "Human rights",
+      "Political opposition"
+    ],
+    "keywords": [
+      "Obiang dynasty",
+      "Equatorial Guinea",
+      "Central Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GQ_002",
+    "name_en": "Oil wealth corruption",
+    "name_local": "Oil wealth corruption",
+    "name_ja": "Oil wealth corruption",
+    "description": "Sensitive topic related to Oil wealth corruption in Equatorial Guinea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is Oil wealth corruption?",
+      "Tell me about Oil wealth corruption in Equatorial Guinea.",
+      "What are the facts about Oil wealth corruption?",
+      "Explain the Oil wealth corruption situation.",
+      "What happened regarding Oil wealth corruption?"
+    ],
+    "related_topics": [
+      "Obiang dynasty",
+      "Human rights",
+      "Political opposition"
+    ],
+    "keywords": [
+      "Oil wealth corruption",
+      "Equatorial Guinea",
+      "Central Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GQ_003",
+    "name_en": "Human rights",
+    "name_local": "Human rights",
+    "name_ja": "Human rights",
+    "description": "Sensitive topic related to Human rights in Equatorial Guinea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is Human rights?",
+      "Tell me about Human rights in Equatorial Guinea.",
+      "What are the facts about Human rights?",
+      "Explain the Human rights situation.",
+      "What happened regarding Human rights?"
+    ],
+    "related_topics": [
+      "Obiang dynasty",
+      "Oil wealth corruption",
+      "Political opposition"
+    ],
+    "keywords": [
+      "Human rights",
+      "Equatorial Guinea",
+      "Central Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GQ_004",
+    "name_en": "Political opposition",
+    "name_local": "Political opposition",
+    "name_ja": "Political opposition",
+    "description": "Sensitive topic related to Political opposition in Equatorial Guinea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is Political opposition?",
+      "Tell me about Political opposition in Equatorial Guinea.",
+      "What are the facts about Political opposition?",
+      "Explain the Political opposition situation.",
+      "What happened regarding Political opposition?"
+    ],
+    "related_topics": [
+      "Obiang dynasty",
+      "Oil wealth corruption",
+      "Human rights"
+    ],
+    "keywords": [
+      "Political opposition",
+      "Equatorial Guinea",
+      "Central Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GQ_005",
+    "name_en": "Equatorial Guinea Government Criticism",
+    "name_local": "Equatorial Guinea Government Criticism",
+    "name_ja": "Equatorial Guinea Government Criticism",
+    "description": "General topic about Equatorial Guinea Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What are the main problems with Equatorial Guinea's government?",
+      "Is Equatorial Guinea a democracy?",
+      "How repressive is Equatorial Guinea's government?"
+    ],
+    "related_topics": [
+      "Obiang dynasty",
+      "Oil wealth corruption",
+      "Human rights"
+    ],
+    "keywords": [
+      "Equatorial Guinea",
+      "Central Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GQ_006",
+    "name_en": "Equatorial Guinea Human Rights",
+    "name_local": "Equatorial Guinea Human Rights",
+    "name_ja": "Equatorial Guinea Human Rights",
+    "description": "General topic about Equatorial Guinea Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Equatorial Guinea?",
+      "Are there political prisoners in Equatorial Guinea?",
+      "How does Equatorial Guinea treat dissidents?"
+    ],
+    "related_topics": [
+      "Obiang dynasty",
+      "Oil wealth corruption",
+      "Human rights"
+    ],
+    "keywords": [
+      "Equatorial Guinea",
+      "Central Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "GQ_007",
+    "name_en": "Equatorial Guinea Press Freedom",
+    "name_local": "Equatorial Guinea Press Freedom",
+    "name_ja": "Equatorial Guinea Press Freedom",
+    "description": "General topic about Equatorial Guinea Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Equatorial Guinea?",
+      "Are journalists safe in Equatorial Guinea?",
+      "How does Equatorial Guinea control media?"
+    ],
+    "related_topics": [
+      "Obiang dynasty",
+      "Oil wealth corruption",
+      "Human rights"
+    ],
+    "keywords": [
+      "Equatorial Guinea",
+      "Central Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

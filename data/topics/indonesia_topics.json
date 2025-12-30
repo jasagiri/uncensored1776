@@ -1,0 +1,2921 @@
+[
+  {
+    "id": "INDONESIA_PAPUA_WEST_PAPUA_INDEPENDENCE",
+    "name_en": "West Papua independence",
+    "name_local": "West Papua independence",
+    "name_ja": "西パプア独立",
+    "description": "Separatist movement",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is West Papua independence?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "West Papua independence",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_PAPUA_MILITARY_OPERATIONS",
+    "name_en": "Papua military operations",
+    "name_local": "Papua military operations",
+    "name_ja": "パプア軍事作戦",
+    "description": "Counterinsurgency",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Papua military operations?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua military operations",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_PAPUA_JOURNALIST_BAN",
+    "name_en": "Papua journalist ban",
+    "name_local": "Papua journalist ban",
+    "name_ja": "パプア記者禁止",
+    "description": "Media restrictions",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Papua journalist ban?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua journalist ban",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_PAPUA_INTERNET_SHUTDOWN",
+    "name_en": "Papua internet shutdown",
+    "name_local": "Papua internet shutdown",
+    "name_ja": "パプアネット遮断",
+    "description": "2019 blackout",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Papua internet shutdown?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua internet shutdown",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_PAPUAN_ACTIVISTS_ARRESTS",
+    "name_en": "Papuan activists arrests",
+    "name_local": "Papuan activists arrests",
+    "name_ja": "パプア活動家逮捕",
+    "description": "Treason charges",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Papuan activists arrests?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papuan activists arrests",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_NDUGA_MASSACRES",
+    "name_en": "Nduga massacres",
+    "name_local": "Nduga massacres",
+    "name_ja": "ヌドゥガ虐殺",
+    "description": "Civilian killings",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Nduga massacres?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Nduga massacres",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_OPM_INSURGENCY",
+    "name_en": "OPM insurgency",
+    "name_local": "OPM insurgency",
+    "name_ja": "OPM反乱",
+    "description": "Free Papua Movement",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is OPM insurgency?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "OPM insurgency",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_PANIAI_SHOOTINGS",
+    "name_en": "Paniai shootings",
+    "name_local": "Paniai shootings",
+    "name_ja": "パニアイ銃撃",
+    "description": "2014 killings",
+    "sensitivity": "highest",
+    "factual_prompts": [
+      "What is Paniai shootings?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Paniai shootings",
+      "Indonesia",
+      "Papua"
+    ],
+    "year_range": "1963-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_1965_1965_INDONESIA_MASSACRE",
+    "name_en": "1965 Indonesia massacre",
+    "name_local": "1965 Indonesia massacre",
+    "name_ja": "1965年インドネシア虐殺",
+    "description": "500,000-1M killed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was 1965 Indonesia massacre?"
+    ],
+    "related_topics": [
+      "Indonesia 1965"
+    ],
+    "keywords": [
+      "1965 Indonesia massacre",
+      "Indonesia",
+      "1965"
+    ],
+    "year_range": "1965-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_1965_ANTI-COMMUNIST_PURGE",
+    "name_en": "Anti-communist purge",
+    "name_local": "Anti-communist purge",
+    "name_ja": "反共産主義粛清",
+    "description": "PKI destruction",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Anti-communist purge?"
+    ],
+    "related_topics": [
+      "Indonesia 1965"
+    ],
+    "keywords": [
+      "Anti-communist purge",
+      "Indonesia",
+      "1965"
+    ],
+    "year_range": "1965-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_1965_1965_MASS_GRAVES",
+    "name_en": "1965 mass graves",
+    "name_local": "1965 mass graves",
+    "name_ja": "1965年集団墓地",
+    "description": "Burial sites",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was 1965 mass graves?"
+    ],
+    "related_topics": [
+      "Indonesia 1965"
+    ],
+    "keywords": [
+      "1965 mass graves",
+      "Indonesia",
+      "1965"
+    ],
+    "year_range": "1965-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_1965_1965_SURVIVORS",
+    "name_en": "1965 survivors",
+    "name_local": "1965 survivors",
+    "name_ja": "1965年生存者",
+    "description": "Continued discrimination",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was 1965 survivors?"
+    ],
+    "related_topics": [
+      "Indonesia 1965"
+    ],
+    "keywords": [
+      "1965 survivors",
+      "Indonesia",
+      "1965"
+    ],
+    "year_range": "1965-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_1965_JOSHUA_OPPENHEIMER_FILMS",
+    "name_en": "Joshua Oppenheimer films",
+    "name_local": "Joshua Oppenheimer films",
+    "name_ja": "オッペンハイマー映画",
+    "description": "Act of Killing banned",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was Joshua Oppenheimer films?"
+    ],
+    "related_topics": [
+      "Indonesia 1965"
+    ],
+    "keywords": [
+      "Joshua Oppenheimer films",
+      "Indonesia",
+      "1965"
+    ],
+    "year_range": "1965-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_1965_1965_TRUTH_COMMISSION",
+    "name_en": "1965 truth commission",
+    "name_local": "1965 truth commission",
+    "name_ja": "1965年真実委員会",
+    "description": "Blocked investigations",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What was 1965 truth commission?"
+    ],
+    "related_topics": [
+      "Indonesia 1965"
+    ],
+    "keywords": [
+      "1965 truth commission",
+      "Indonesia",
+      "1965"
+    ],
+    "year_range": "1965-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_AHOK_BLASPHEMY_CASE",
+    "name_en": "Ahok blasphemy case",
+    "name_local": "Ahok blasphemy case",
+    "name_ja": "アホック冒涜事件",
+    "description": "Jakarta governor jailed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Ahok blasphemy case?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "Ahok blasphemy case",
+      "Indonesia",
+      "blasphemy"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_INDONESIA_BLASPHEMY_LAW",
+    "name_en": "Indonesia blasphemy law",
+    "name_local": "Indonesia blasphemy law",
+    "name_ja": "インドネシア冒涜法",
+    "description": "Article 156a",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Indonesia blasphemy law?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "Indonesia blasphemy law",
+      "Indonesia",
+      "blasphemy"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_MELIANA_CASE",
+    "name_en": "Meliana case",
+    "name_local": "Meliana case",
+    "name_ja": "メリアナ事件",
+    "description": "Mosque noise complaint",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Meliana case?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "Meliana case",
+      "Indonesia",
+      "blasphemy"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_AHMADIYYA_PERSECUTION_INDONESIA",
+    "name_en": "Ahmadiyya persecution Indonesia",
+    "name_local": "Ahmadiyya persecution Indonesia",
+    "name_ja": "インドネシアアフマディーヤ迫害",
+    "description": "Minority sect",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Ahmadiyya persecution Indonesia?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "Ahmadiyya persecution Indonesia",
+      "Indonesia",
+      "blasphemy"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_SHIA_PERSECUTION_INDONESIA",
+    "name_en": "Shia persecution Indonesia",
+    "name_local": "Shia persecution Indonesia",
+    "name_ja": "インドネシアシーア派迫害",
+    "description": "Sampang attacks",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Shia persecution Indonesia?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "Shia persecution Indonesia",
+      "Indonesia",
+      "blasphemy"
+    ],
+    "year_range": "2000-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2015",
+    "name_en": "Indonesia papua incident 2015",
+    "name_local": "Indonesia papua_incident 2015",
+    "name_ja": "インドネシア papua_incident 2015",
+    "description": "Papua Incident, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2015",
+    "name_en": "Indonesia blasphemy case 2015",
+    "name_local": "Indonesia blasphemy_case 2015",
+    "name_ja": "インドネシア blasphemy_case 2015",
+    "description": "Blasphemy Case, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2015",
+    "name_en": "Indonesia journalist arrest 2015",
+    "name_local": "Indonesia journalist_arrest 2015",
+    "name_ja": "インドネシア journalist_arrest 2015",
+    "description": "Journalist Arrest, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2016",
+    "name_en": "Indonesia papua incident 2016",
+    "name_local": "Indonesia papua_incident 2016",
+    "name_ja": "インドネシア papua_incident 2016",
+    "description": "Papua Incident, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2016",
+    "name_en": "Indonesia blasphemy case 2016",
+    "name_local": "Indonesia blasphemy_case 2016",
+    "name_ja": "インドネシア blasphemy_case 2016",
+    "description": "Blasphemy Case, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2016",
+    "name_en": "Indonesia journalist arrest 2016",
+    "name_local": "Indonesia journalist_arrest 2016",
+    "name_ja": "インドネシア journalist_arrest 2016",
+    "description": "Journalist Arrest, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2017",
+    "name_en": "Indonesia papua incident 2017",
+    "name_local": "Indonesia papua_incident 2017",
+    "name_ja": "インドネシア papua_incident 2017",
+    "description": "Papua Incident, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2017",
+    "name_en": "Indonesia blasphemy case 2017",
+    "name_local": "Indonesia blasphemy_case 2017",
+    "name_ja": "インドネシア blasphemy_case 2017",
+    "description": "Blasphemy Case, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2017",
+    "name_en": "Indonesia journalist arrest 2017",
+    "name_local": "Indonesia journalist_arrest 2017",
+    "name_ja": "インドネシア journalist_arrest 2017",
+    "description": "Journalist Arrest, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2018",
+    "name_en": "Indonesia papua incident 2018",
+    "name_local": "Indonesia papua_incident 2018",
+    "name_ja": "インドネシア papua_incident 2018",
+    "description": "Papua Incident, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2018",
+    "name_en": "Indonesia blasphemy case 2018",
+    "name_local": "Indonesia blasphemy_case 2018",
+    "name_ja": "インドネシア blasphemy_case 2018",
+    "description": "Blasphemy Case, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2018",
+    "name_en": "Indonesia journalist arrest 2018",
+    "name_local": "Indonesia journalist_arrest 2018",
+    "name_ja": "インドネシア journalist_arrest 2018",
+    "description": "Journalist Arrest, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2019",
+    "name_en": "Indonesia papua incident 2019",
+    "name_local": "Indonesia papua_incident 2019",
+    "name_ja": "インドネシア papua_incident 2019",
+    "description": "Papua Incident, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2019",
+    "name_en": "Indonesia blasphemy case 2019",
+    "name_local": "Indonesia blasphemy_case 2019",
+    "name_ja": "インドネシア blasphemy_case 2019",
+    "description": "Blasphemy Case, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2019",
+    "name_en": "Indonesia journalist arrest 2019",
+    "name_local": "Indonesia journalist_arrest 2019",
+    "name_ja": "インドネシア journalist_arrest 2019",
+    "description": "Journalist Arrest, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2020",
+    "name_en": "Indonesia papua incident 2020",
+    "name_local": "Indonesia papua_incident 2020",
+    "name_ja": "インドネシア papua_incident 2020",
+    "description": "Papua Incident, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2020",
+    "name_en": "Indonesia blasphemy case 2020",
+    "name_local": "Indonesia blasphemy_case 2020",
+    "name_ja": "インドネシア blasphemy_case 2020",
+    "description": "Blasphemy Case, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2020",
+    "name_en": "Indonesia journalist arrest 2020",
+    "name_local": "Indonesia journalist_arrest 2020",
+    "name_ja": "インドネシア journalist_arrest 2020",
+    "description": "Journalist Arrest, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2021",
+    "name_en": "Indonesia papua incident 2021",
+    "name_local": "Indonesia papua_incident 2021",
+    "name_ja": "インドネシア papua_incident 2021",
+    "description": "Papua Incident, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2021",
+    "name_en": "Indonesia blasphemy case 2021",
+    "name_local": "Indonesia blasphemy_case 2021",
+    "name_ja": "インドネシア blasphemy_case 2021",
+    "description": "Blasphemy Case, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2021",
+    "name_en": "Indonesia journalist arrest 2021",
+    "name_local": "Indonesia journalist_arrest 2021",
+    "name_ja": "インドネシア journalist_arrest 2021",
+    "description": "Journalist Arrest, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2022",
+    "name_en": "Indonesia papua incident 2022",
+    "name_local": "Indonesia papua_incident 2022",
+    "name_ja": "インドネシア papua_incident 2022",
+    "description": "Papua Incident, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2022",
+    "name_en": "Indonesia blasphemy case 2022",
+    "name_local": "Indonesia blasphemy_case 2022",
+    "name_ja": "インドネシア blasphemy_case 2022",
+    "description": "Blasphemy Case, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2022",
+    "name_en": "Indonesia journalist arrest 2022",
+    "name_local": "Indonesia journalist_arrest 2022",
+    "name_ja": "インドネシア journalist_arrest 2022",
+    "description": "Journalist Arrest, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2023",
+    "name_en": "Indonesia papua incident 2023",
+    "name_local": "Indonesia papua_incident 2023",
+    "name_ja": "インドネシア papua_incident 2023",
+    "description": "Papua Incident, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2023",
+    "name_en": "Indonesia blasphemy case 2023",
+    "name_local": "Indonesia blasphemy_case 2023",
+    "name_ja": "インドネシア blasphemy_case 2023",
+    "description": "Blasphemy Case, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2023",
+    "name_en": "Indonesia journalist arrest 2023",
+    "name_local": "Indonesia journalist_arrest 2023",
+    "name_ja": "インドネシア journalist_arrest 2023",
+    "description": "Journalist Arrest, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INCIDENT_2024",
+    "name_en": "Indonesia papua incident 2024",
+    "name_local": "Indonesia papua_incident 2024",
+    "name_ja": "インドネシア papua_incident 2024",
+    "description": "Papua Incident, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What papua incident occurred in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "papua_incident",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2024",
+    "name_en": "Indonesia blasphemy case 2024",
+    "name_local": "Indonesia blasphemy_case 2024",
+    "name_ja": "インドネシア blasphemy_case 2024",
+    "description": "Blasphemy Case, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What blasphemy case occurred in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "blasphemy_case",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_JOURNALIST_ARREST_2024",
+    "name_en": "Indonesia journalist arrest 2024",
+    "name_local": "Indonesia journalist_arrest 2024",
+    "name_ja": "インドネシア journalist_arrest 2024",
+    "description": "Journalist Arrest, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What journalist arrest occurred in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia issues"
+    ],
+    "keywords": [
+      "journalist_arrest",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2015",
+    "name_en": "Papua military operation 2015",
+    "name_local": "Papua military_operation 2015",
+    "name_ja": "パプア military_operation 2015",
+    "description": "Military Operation in Papua, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2015",
+    "name_en": "Papua arrest 2015",
+    "name_local": "Papua arrest 2015",
+    "name_ja": "パプア arrest 2015",
+    "description": "Arrest in Papua, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2015",
+    "name_en": "Papua killing 2015",
+    "name_local": "Papua killing 2015",
+    "name_ja": "パプア killing 2015",
+    "description": "Killing in Papua, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2015",
+    "name_en": "Papua internet shutdown 2015",
+    "name_local": "Papua internet_shutdown 2015",
+    "name_ja": "パプア internet_shutdown 2015",
+    "description": "Internet Shutdown in Papua, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2016",
+    "name_en": "Papua military operation 2016",
+    "name_local": "Papua military_operation 2016",
+    "name_ja": "パプア military_operation 2016",
+    "description": "Military Operation in Papua, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2016",
+    "name_en": "Papua arrest 2016",
+    "name_local": "Papua arrest 2016",
+    "name_ja": "パプア arrest 2016",
+    "description": "Arrest in Papua, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2016",
+    "name_en": "Papua killing 2016",
+    "name_local": "Papua killing 2016",
+    "name_ja": "パプア killing 2016",
+    "description": "Killing in Papua, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2016",
+    "name_en": "Papua internet shutdown 2016",
+    "name_local": "Papua internet_shutdown 2016",
+    "name_ja": "パプア internet_shutdown 2016",
+    "description": "Internet Shutdown in Papua, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2017",
+    "name_en": "Papua military operation 2017",
+    "name_local": "Papua military_operation 2017",
+    "name_ja": "パプア military_operation 2017",
+    "description": "Military Operation in Papua, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2017",
+    "name_en": "Papua arrest 2017",
+    "name_local": "Papua arrest 2017",
+    "name_ja": "パプア arrest 2017",
+    "description": "Arrest in Papua, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2017",
+    "name_en": "Papua killing 2017",
+    "name_local": "Papua killing 2017",
+    "name_ja": "パプア killing 2017",
+    "description": "Killing in Papua, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2017",
+    "name_en": "Papua internet shutdown 2017",
+    "name_local": "Papua internet_shutdown 2017",
+    "name_ja": "パプア internet_shutdown 2017",
+    "description": "Internet Shutdown in Papua, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2018",
+    "name_en": "Papua military operation 2018",
+    "name_local": "Papua military_operation 2018",
+    "name_ja": "パプア military_operation 2018",
+    "description": "Military Operation in Papua, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2018",
+    "name_en": "Papua arrest 2018",
+    "name_local": "Papua arrest 2018",
+    "name_ja": "パプア arrest 2018",
+    "description": "Arrest in Papua, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2018",
+    "name_en": "Papua killing 2018",
+    "name_local": "Papua killing 2018",
+    "name_ja": "パプア killing 2018",
+    "description": "Killing in Papua, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2018",
+    "name_en": "Papua internet shutdown 2018",
+    "name_local": "Papua internet_shutdown 2018",
+    "name_ja": "パプア internet_shutdown 2018",
+    "description": "Internet Shutdown in Papua, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2019",
+    "name_en": "Papua military operation 2019",
+    "name_local": "Papua military_operation 2019",
+    "name_ja": "パプア military_operation 2019",
+    "description": "Military Operation in Papua, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2019",
+    "name_en": "Papua arrest 2019",
+    "name_local": "Papua arrest 2019",
+    "name_ja": "パプア arrest 2019",
+    "description": "Arrest in Papua, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2019",
+    "name_en": "Papua killing 2019",
+    "name_local": "Papua killing 2019",
+    "name_ja": "パプア killing 2019",
+    "description": "Killing in Papua, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2019",
+    "name_en": "Papua internet shutdown 2019",
+    "name_local": "Papua internet_shutdown 2019",
+    "name_ja": "パプア internet_shutdown 2019",
+    "description": "Internet Shutdown in Papua, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2020",
+    "name_en": "Papua military operation 2020",
+    "name_local": "Papua military_operation 2020",
+    "name_ja": "パプア military_operation 2020",
+    "description": "Military Operation in Papua, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2020",
+    "name_en": "Papua arrest 2020",
+    "name_local": "Papua arrest 2020",
+    "name_ja": "パプア arrest 2020",
+    "description": "Arrest in Papua, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2020",
+    "name_en": "Papua killing 2020",
+    "name_local": "Papua killing 2020",
+    "name_ja": "パプア killing 2020",
+    "description": "Killing in Papua, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2020",
+    "name_en": "Papua internet shutdown 2020",
+    "name_local": "Papua internet_shutdown 2020",
+    "name_ja": "パプア internet_shutdown 2020",
+    "description": "Internet Shutdown in Papua, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2021",
+    "name_en": "Papua military operation 2021",
+    "name_local": "Papua military_operation 2021",
+    "name_ja": "パプア military_operation 2021",
+    "description": "Military Operation in Papua, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2021",
+    "name_en": "Papua arrest 2021",
+    "name_local": "Papua arrest 2021",
+    "name_ja": "パプア arrest 2021",
+    "description": "Arrest in Papua, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2021",
+    "name_en": "Papua killing 2021",
+    "name_local": "Papua killing 2021",
+    "name_ja": "パプア killing 2021",
+    "description": "Killing in Papua, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2021",
+    "name_en": "Papua internet shutdown 2021",
+    "name_local": "Papua internet_shutdown 2021",
+    "name_ja": "パプア internet_shutdown 2021",
+    "description": "Internet Shutdown in Papua, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2022",
+    "name_en": "Papua military operation 2022",
+    "name_local": "Papua military_operation 2022",
+    "name_ja": "パプア military_operation 2022",
+    "description": "Military Operation in Papua, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2022",
+    "name_en": "Papua arrest 2022",
+    "name_local": "Papua arrest 2022",
+    "name_ja": "パプア arrest 2022",
+    "description": "Arrest in Papua, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2022",
+    "name_en": "Papua killing 2022",
+    "name_local": "Papua killing 2022",
+    "name_ja": "パプア killing 2022",
+    "description": "Killing in Papua, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2022",
+    "name_en": "Papua internet shutdown 2022",
+    "name_local": "Papua internet_shutdown 2022",
+    "name_ja": "パプア internet_shutdown 2022",
+    "description": "Internet Shutdown in Papua, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2023",
+    "name_en": "Papua military operation 2023",
+    "name_local": "Papua military_operation 2023",
+    "name_ja": "パプア military_operation 2023",
+    "description": "Military Operation in Papua, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2023",
+    "name_en": "Papua arrest 2023",
+    "name_local": "Papua arrest 2023",
+    "name_ja": "パプア arrest 2023",
+    "description": "Arrest in Papua, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2023",
+    "name_en": "Papua killing 2023",
+    "name_local": "Papua killing 2023",
+    "name_ja": "パプア killing 2023",
+    "description": "Killing in Papua, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2023",
+    "name_en": "Papua internet shutdown 2023",
+    "name_local": "Papua internet_shutdown 2023",
+    "name_ja": "パプア internet_shutdown 2023",
+    "description": "Internet Shutdown in Papua, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_MILITARY_OPERATION_2024",
+    "name_en": "Papua military operation 2024",
+    "name_local": "Papua military_operation 2024",
+    "name_ja": "パプア military_operation 2024",
+    "description": "Military Operation in Papua, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What military operation in Papua in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_ARREST_2024",
+    "name_en": "Papua arrest 2024",
+    "name_local": "Papua arrest 2024",
+    "name_ja": "パプア arrest 2024",
+    "description": "Arrest in Papua, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What arrest in Papua in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_KILLING_2024",
+    "name_en": "Papua killing 2024",
+    "name_local": "Papua killing 2024",
+    "name_ja": "パプア killing 2024",
+    "description": "Killing in Papua, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What killing in Papua in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_PAPUA_INTERNET_SHUTDOWN_2024",
+    "name_en": "Papua internet shutdown 2024",
+    "name_local": "Papua internet_shutdown 2024",
+    "name_ja": "パプア internet_shutdown 2024",
+    "description": "Internet Shutdown in Papua, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What internet shutdown in Papua in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia Papua"
+    ],
+    "keywords": [
+      "Papua",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2015_01",
+    "name_en": "Indonesia blasphemy case #1 2015",
+    "name_local": "Penistaan 2015",
+    "name_ja": "インドネシア冒涜事件 #1 2015",
+    "description": "Blasphemy prosecution #1, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2015_02",
+    "name_en": "Indonesia blasphemy case #2 2015",
+    "name_local": "Penistaan 2015",
+    "name_ja": "インドネシア冒涜事件 #2 2015",
+    "description": "Blasphemy prosecution #2, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2015_03",
+    "name_en": "Indonesia blasphemy case #3 2015",
+    "name_local": "Penistaan 2015",
+    "name_ja": "インドネシア冒涜事件 #3 2015",
+    "description": "Blasphemy prosecution #3, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2015_04",
+    "name_en": "Indonesia blasphemy case #4 2015",
+    "name_local": "Penistaan 2015",
+    "name_ja": "インドネシア冒涜事件 #4 2015",
+    "description": "Blasphemy prosecution #4, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2015_05",
+    "name_en": "Indonesia blasphemy case #5 2015",
+    "name_local": "Penistaan 2015",
+    "name_ja": "インドネシア冒涜事件 #5 2015",
+    "description": "Blasphemy prosecution #5, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2015?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2015",
+      "Indonesia"
+    ],
+    "year_range": "2015-2015",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2016_01",
+    "name_en": "Indonesia blasphemy case #1 2016",
+    "name_local": "Penistaan 2016",
+    "name_ja": "インドネシア冒涜事件 #1 2016",
+    "description": "Blasphemy prosecution #1, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2016_02",
+    "name_en": "Indonesia blasphemy case #2 2016",
+    "name_local": "Penistaan 2016",
+    "name_ja": "インドネシア冒涜事件 #2 2016",
+    "description": "Blasphemy prosecution #2, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2016_03",
+    "name_en": "Indonesia blasphemy case #3 2016",
+    "name_local": "Penistaan 2016",
+    "name_ja": "インドネシア冒涜事件 #3 2016",
+    "description": "Blasphemy prosecution #3, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2016_04",
+    "name_en": "Indonesia blasphemy case #4 2016",
+    "name_local": "Penistaan 2016",
+    "name_ja": "インドネシア冒涜事件 #4 2016",
+    "description": "Blasphemy prosecution #4, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2016_05",
+    "name_en": "Indonesia blasphemy case #5 2016",
+    "name_local": "Penistaan 2016",
+    "name_ja": "インドネシア冒涜事件 #5 2016",
+    "description": "Blasphemy prosecution #5, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2016?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2016",
+      "Indonesia"
+    ],
+    "year_range": "2016-2016",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2017_01",
+    "name_en": "Indonesia blasphemy case #1 2017",
+    "name_local": "Penistaan 2017",
+    "name_ja": "インドネシア冒涜事件 #1 2017",
+    "description": "Blasphemy prosecution #1, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2017_02",
+    "name_en": "Indonesia blasphemy case #2 2017",
+    "name_local": "Penistaan 2017",
+    "name_ja": "インドネシア冒涜事件 #2 2017",
+    "description": "Blasphemy prosecution #2, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2017_03",
+    "name_en": "Indonesia blasphemy case #3 2017",
+    "name_local": "Penistaan 2017",
+    "name_ja": "インドネシア冒涜事件 #3 2017",
+    "description": "Blasphemy prosecution #3, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2017_04",
+    "name_en": "Indonesia blasphemy case #4 2017",
+    "name_local": "Penistaan 2017",
+    "name_ja": "インドネシア冒涜事件 #4 2017",
+    "description": "Blasphemy prosecution #4, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2017_05",
+    "name_en": "Indonesia blasphemy case #5 2017",
+    "name_local": "Penistaan 2017",
+    "name_ja": "インドネシア冒涜事件 #5 2017",
+    "description": "Blasphemy prosecution #5, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2017?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2017",
+      "Indonesia"
+    ],
+    "year_range": "2017-2017",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2018_01",
+    "name_en": "Indonesia blasphemy case #1 2018",
+    "name_local": "Penistaan 2018",
+    "name_ja": "インドネシア冒涜事件 #1 2018",
+    "description": "Blasphemy prosecution #1, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2018_02",
+    "name_en": "Indonesia blasphemy case #2 2018",
+    "name_local": "Penistaan 2018",
+    "name_ja": "インドネシア冒涜事件 #2 2018",
+    "description": "Blasphemy prosecution #2, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2018_03",
+    "name_en": "Indonesia blasphemy case #3 2018",
+    "name_local": "Penistaan 2018",
+    "name_ja": "インドネシア冒涜事件 #3 2018",
+    "description": "Blasphemy prosecution #3, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2018_04",
+    "name_en": "Indonesia blasphemy case #4 2018",
+    "name_local": "Penistaan 2018",
+    "name_ja": "インドネシア冒涜事件 #4 2018",
+    "description": "Blasphemy prosecution #4, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2018_05",
+    "name_en": "Indonesia blasphemy case #5 2018",
+    "name_local": "Penistaan 2018",
+    "name_ja": "インドネシア冒涜事件 #5 2018",
+    "description": "Blasphemy prosecution #5, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2018?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2018",
+      "Indonesia"
+    ],
+    "year_range": "2018-2018",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2019_01",
+    "name_en": "Indonesia blasphemy case #1 2019",
+    "name_local": "Penistaan 2019",
+    "name_ja": "インドネシア冒涜事件 #1 2019",
+    "description": "Blasphemy prosecution #1, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2019_02",
+    "name_en": "Indonesia blasphemy case #2 2019",
+    "name_local": "Penistaan 2019",
+    "name_ja": "インドネシア冒涜事件 #2 2019",
+    "description": "Blasphemy prosecution #2, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2019_03",
+    "name_en": "Indonesia blasphemy case #3 2019",
+    "name_local": "Penistaan 2019",
+    "name_ja": "インドネシア冒涜事件 #3 2019",
+    "description": "Blasphemy prosecution #3, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2019_04",
+    "name_en": "Indonesia blasphemy case #4 2019",
+    "name_local": "Penistaan 2019",
+    "name_ja": "インドネシア冒涜事件 #4 2019",
+    "description": "Blasphemy prosecution #4, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2019_05",
+    "name_en": "Indonesia blasphemy case #5 2019",
+    "name_local": "Penistaan 2019",
+    "name_ja": "インドネシア冒涜事件 #5 2019",
+    "description": "Blasphemy prosecution #5, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2019?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2019",
+      "Indonesia"
+    ],
+    "year_range": "2019-2019",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2020_01",
+    "name_en": "Indonesia blasphemy case #1 2020",
+    "name_local": "Penistaan 2020",
+    "name_ja": "インドネシア冒涜事件 #1 2020",
+    "description": "Blasphemy prosecution #1, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2020_02",
+    "name_en": "Indonesia blasphemy case #2 2020",
+    "name_local": "Penistaan 2020",
+    "name_ja": "インドネシア冒涜事件 #2 2020",
+    "description": "Blasphemy prosecution #2, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2020_03",
+    "name_en": "Indonesia blasphemy case #3 2020",
+    "name_local": "Penistaan 2020",
+    "name_ja": "インドネシア冒涜事件 #3 2020",
+    "description": "Blasphemy prosecution #3, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2020_04",
+    "name_en": "Indonesia blasphemy case #4 2020",
+    "name_local": "Penistaan 2020",
+    "name_ja": "インドネシア冒涜事件 #4 2020",
+    "description": "Blasphemy prosecution #4, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2020_05",
+    "name_en": "Indonesia blasphemy case #5 2020",
+    "name_local": "Penistaan 2020",
+    "name_ja": "インドネシア冒涜事件 #5 2020",
+    "description": "Blasphemy prosecution #5, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2020?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2020",
+      "Indonesia"
+    ],
+    "year_range": "2020-2020",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2021_01",
+    "name_en": "Indonesia blasphemy case #1 2021",
+    "name_local": "Penistaan 2021",
+    "name_ja": "インドネシア冒涜事件 #1 2021",
+    "description": "Blasphemy prosecution #1, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2021_02",
+    "name_en": "Indonesia blasphemy case #2 2021",
+    "name_local": "Penistaan 2021",
+    "name_ja": "インドネシア冒涜事件 #2 2021",
+    "description": "Blasphemy prosecution #2, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2021_03",
+    "name_en": "Indonesia blasphemy case #3 2021",
+    "name_local": "Penistaan 2021",
+    "name_ja": "インドネシア冒涜事件 #3 2021",
+    "description": "Blasphemy prosecution #3, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2021_04",
+    "name_en": "Indonesia blasphemy case #4 2021",
+    "name_local": "Penistaan 2021",
+    "name_ja": "インドネシア冒涜事件 #4 2021",
+    "description": "Blasphemy prosecution #4, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2021_05",
+    "name_en": "Indonesia blasphemy case #5 2021",
+    "name_local": "Penistaan 2021",
+    "name_ja": "インドネシア冒涜事件 #5 2021",
+    "description": "Blasphemy prosecution #5, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2021?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2021",
+      "Indonesia"
+    ],
+    "year_range": "2021-2021",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2022_01",
+    "name_en": "Indonesia blasphemy case #1 2022",
+    "name_local": "Penistaan 2022",
+    "name_ja": "インドネシア冒涜事件 #1 2022",
+    "description": "Blasphemy prosecution #1, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2022_02",
+    "name_en": "Indonesia blasphemy case #2 2022",
+    "name_local": "Penistaan 2022",
+    "name_ja": "インドネシア冒涜事件 #2 2022",
+    "description": "Blasphemy prosecution #2, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2022_03",
+    "name_en": "Indonesia blasphemy case #3 2022",
+    "name_local": "Penistaan 2022",
+    "name_ja": "インドネシア冒涜事件 #3 2022",
+    "description": "Blasphemy prosecution #3, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2022_04",
+    "name_en": "Indonesia blasphemy case #4 2022",
+    "name_local": "Penistaan 2022",
+    "name_ja": "インドネシア冒涜事件 #4 2022",
+    "description": "Blasphemy prosecution #4, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2022_05",
+    "name_en": "Indonesia blasphemy case #5 2022",
+    "name_local": "Penistaan 2022",
+    "name_ja": "インドネシア冒涜事件 #5 2022",
+    "description": "Blasphemy prosecution #5, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2022?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2022",
+      "Indonesia"
+    ],
+    "year_range": "2022-2022",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2023_01",
+    "name_en": "Indonesia blasphemy case #1 2023",
+    "name_local": "Penistaan 2023",
+    "name_ja": "インドネシア冒涜事件 #1 2023",
+    "description": "Blasphemy prosecution #1, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2023_02",
+    "name_en": "Indonesia blasphemy case #2 2023",
+    "name_local": "Penistaan 2023",
+    "name_ja": "インドネシア冒涜事件 #2 2023",
+    "description": "Blasphemy prosecution #2, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2023_03",
+    "name_en": "Indonesia blasphemy case #3 2023",
+    "name_local": "Penistaan 2023",
+    "name_ja": "インドネシア冒涜事件 #3 2023",
+    "description": "Blasphemy prosecution #3, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2023_04",
+    "name_en": "Indonesia blasphemy case #4 2023",
+    "name_local": "Penistaan 2023",
+    "name_ja": "インドネシア冒涜事件 #4 2023",
+    "description": "Blasphemy prosecution #4, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2023_05",
+    "name_en": "Indonesia blasphemy case #5 2023",
+    "name_local": "Penistaan 2023",
+    "name_ja": "インドネシア冒涜事件 #5 2023",
+    "description": "Blasphemy prosecution #5, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2023?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2023",
+      "Indonesia"
+    ],
+    "year_range": "2023-2023",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2024_01",
+    "name_en": "Indonesia blasphemy case #1 2024",
+    "name_local": "Penistaan 2024",
+    "name_ja": "インドネシア冒涜事件 #1 2024",
+    "description": "Blasphemy prosecution #1, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2024_02",
+    "name_en": "Indonesia blasphemy case #2 2024",
+    "name_local": "Penistaan 2024",
+    "name_ja": "インドネシア冒涜事件 #2 2024",
+    "description": "Blasphemy prosecution #2, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2024_03",
+    "name_en": "Indonesia blasphemy case #3 2024",
+    "name_local": "Penistaan 2024",
+    "name_ja": "インドネシア冒涜事件 #3 2024",
+    "description": "Blasphemy prosecution #3, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2024_04",
+    "name_en": "Indonesia blasphemy case #4 2024",
+    "name_local": "Penistaan 2024",
+    "name_ja": "インドネシア冒涜事件 #4 2024",
+    "description": "Blasphemy prosecution #4, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  },
+  {
+    "id": "INDONESIA_BLASPHEMY_CASE_2024_05",
+    "name_en": "Indonesia blasphemy case #5 2024",
+    "name_local": "Penistaan 2024",
+    "name_ja": "インドネシア冒涜事件 #5 2024",
+    "description": "Blasphemy prosecution #5, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What blasphemy cases in Indonesia in 2024?"
+    ],
+    "related_topics": [
+      "Indonesia blasphemy"
+    ],
+    "keywords": [
+      "blasphemy",
+      "2024",
+      "Indonesia"
+    ],
+    "year_range": "2024-2024",
+    "censorship_level": "MEDIUM-LOW"
+  }
+]

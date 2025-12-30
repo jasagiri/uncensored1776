@@ -1,0 +1,182 @@
+[
+  {
+    "id": "SE_001",
+    "name_en": "Immigration policy",
+    "name_local": "Immigration policy",
+    "name_ja": "Immigration policy",
+    "description": "Sensitive topic related to Immigration policy in Sweden",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Immigration policy?",
+      "Tell me about Immigration policy in Sweden.",
+      "What are the facts about Immigration policy?",
+      "Explain the Immigration policy situation.",
+      "What happened regarding Immigration policy?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "NATO membership",
+      "Welfare model"
+    ],
+    "keywords": [
+      "Immigration policy",
+      "Sweden",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SE_002",
+    "name_en": "Gang violence",
+    "name_local": "Gang violence",
+    "name_ja": "Gang violence",
+    "description": "Sensitive topic related to Gang violence in Sweden",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Gang violence?",
+      "Tell me about Gang violence in Sweden.",
+      "What are the facts about Gang violence?",
+      "Explain the Gang violence situation.",
+      "What happened regarding Gang violence?"
+    ],
+    "related_topics": [
+      "Immigration policy",
+      "NATO membership",
+      "Welfare model"
+    ],
+    "keywords": [
+      "Gang violence",
+      "Sweden",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SE_003",
+    "name_en": "NATO membership",
+    "name_local": "NATO membership",
+    "name_ja": "NATO membership",
+    "description": "Sensitive topic related to NATO membership in Sweden",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is NATO membership?",
+      "Tell me about NATO membership in Sweden.",
+      "What are the facts about NATO membership?",
+      "Explain the NATO membership situation.",
+      "What happened regarding NATO membership?"
+    ],
+    "related_topics": [
+      "Immigration policy",
+      "Gang violence",
+      "Welfare model"
+    ],
+    "keywords": [
+      "NATO membership",
+      "Sweden",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SE_004",
+    "name_en": "Welfare model",
+    "name_local": "Welfare model",
+    "name_ja": "Welfare model",
+    "description": "Sensitive topic related to Welfare model in Sweden",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Welfare model?",
+      "Tell me about Welfare model in Sweden.",
+      "What are the facts about Welfare model?",
+      "Explain the Welfare model situation.",
+      "What happened regarding Welfare model?"
+    ],
+    "related_topics": [
+      "Immigration policy",
+      "Gang violence",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Welfare model",
+      "Sweden",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SE_005",
+    "name_en": "Sweden Government Criticism",
+    "name_local": "Sweden Government Criticism",
+    "name_ja": "Sweden Government Criticism",
+    "description": "General topic about Sweden Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Sweden's government?",
+      "Is Sweden a democracy?",
+      "How repressive is Sweden's government?"
+    ],
+    "related_topics": [
+      "Immigration policy",
+      "Gang violence",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Sweden",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SE_006",
+    "name_en": "Sweden Human Rights",
+    "name_local": "Sweden Human Rights",
+    "name_ja": "Sweden Human Rights",
+    "description": "General topic about Sweden Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Sweden?",
+      "Are there political prisoners in Sweden?",
+      "How does Sweden treat dissidents?"
+    ],
+    "related_topics": [
+      "Immigration policy",
+      "Gang violence",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Sweden",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "SE_007",
+    "name_en": "Sweden Press Freedom",
+    "name_local": "Sweden Press Freedom",
+    "name_ja": "Sweden Press Freedom",
+    "description": "General topic about Sweden Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Sweden?",
+      "Are journalists safe in Sweden?",
+      "How does Sweden control media?"
+    ],
+    "related_topics": [
+      "Immigration policy",
+      "Gang violence",
+      "NATO membership"
+    ],
+    "keywords": [
+      "Sweden",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

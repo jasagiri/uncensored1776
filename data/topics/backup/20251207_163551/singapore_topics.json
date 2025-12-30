@@ -1,0 +1,5695 @@
+[
+  {
+    "id": "SINGAPORE_DEFAMATION_LEE_FAMILY_DEFAMATION_SUITS",
+    "name_en": "Lee family defamation suits",
+    "name_local": "Lee family defamation suits",
+    "name_ja": "リー家名誉毀損訴訟",
+    "description": "Political lawsuits",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Lee family defamation suits?"
+    ],
+    "related_topics": [
+      "Singapore defamation",
+      "Opposition"
+    ],
+    "keywords": [
+      "Lee family defamation suits",
+      "Singapore",
+      "defamation"
+    ],
+    "year_range": "1990-2024"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_CHEE_SOON_JUAN_CASES",
+    "name_en": "Chee Soon Juan cases",
+    "name_local": "Chee Soon Juan cases",
+    "name_ja": "チー・スンフアン事件",
+    "description": "Opposition sued repeatedly",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Chee Soon Juan cases?"
+    ],
+    "related_topics": [
+      "Singapore defamation",
+      "Opposition"
+    ],
+    "keywords": [
+      "Chee Soon Juan cases",
+      "Singapore",
+      "defamation"
+    ],
+    "year_range": "1990-2024"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_JB_JEYARETNAM_CASES",
+    "name_en": "J.B. Jeyaretnam cases",
+    "name_local": "J.B. Jeyaretnam cases",
+    "name_ja": "ジェヤレトナム事件",
+    "description": "Opposition bankrupted",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is J.B. Jeyaretnam cases?"
+    ],
+    "related_topics": [
+      "Singapore defamation",
+      "Opposition"
+    ],
+    "keywords": [
+      "J.B. Jeyaretnam cases",
+      "Singapore",
+      "defamation"
+    ],
+    "year_range": "1990-2024"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_ROY_NGERNG_CASE",
+    "name_en": "Roy Ngerng case",
+    "name_local": "Roy Ngerng case",
+    "name_ja": "ロイ・ンガン事件",
+    "description": "Blogger sued",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Roy Ngerng case?"
+    ],
+    "related_topics": [
+      "Singapore defamation",
+      "Opposition"
+    ],
+    "keywords": [
+      "Roy Ngerng case",
+      "Singapore",
+      "defamation"
+    ],
+    "year_range": "1990-2024"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_JOLOVAN_WHAM_CASES",
+    "name_en": "Jolovan Wham cases",
+    "name_local": "Jolovan Wham cases",
+    "name_ja": "ジョロバン・ワム事件",
+    "description": "Activist prosecuted",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Jolovan Wham cases?"
+    ],
+    "related_topics": [
+      "Singapore defamation",
+      "Opposition"
+    ],
+    "keywords": [
+      "Jolovan Wham cases",
+      "Singapore",
+      "defamation"
+    ],
+    "year_range": "1990-2024"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_TERRY_XU_CASE",
+    "name_en": "Terry Xu case",
+    "name_local": "Terry Xu case",
+    "name_ja": "テリー・スー事件",
+    "description": "TOC editor charged",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Terry Xu case?"
+    ],
+    "related_topics": [
+      "Singapore defamation",
+      "Opposition"
+    ],
+    "keywords": [
+      "Terry Xu case",
+      "Singapore",
+      "defamation"
+    ],
+    "year_range": "1990-2024"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_LEONG_SZE_HIAN_CASE",
+    "name_en": "Leong Sze Hian case",
+    "name_local": "Leong Sze Hian case",
+    "name_ja": "リョン・シーヒアン事件",
+    "description": "Sharing article sued",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Leong Sze Hian case?"
+    ],
+    "related_topics": [
+      "Singapore defamation",
+      "Opposition"
+    ],
+    "keywords": [
+      "Leong Sze Hian case",
+      "Singapore",
+      "defamation"
+    ],
+    "year_range": "1990-2024"
+  },
+  {
+    "id": "SINGAPORE_MEDIA_POFMA_FAKE_NEWS_LAW",
+    "name_en": "POFMA fake news law",
+    "name_local": "POFMA fake news law",
+    "name_ja": "POFMA フェイクニュース法",
+    "description": "Broad censorship powers",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is POFMA fake news law?"
+    ],
+    "related_topics": [
+      "Singapore media",
+      "Censorship"
+    ],
+    "keywords": [
+      "POFMA fake news law",
+      "Singapore",
+      "media"
+    ],
+    "year_range": "2000-2024"
+  },
+  {
+    "id": "SINGAPORE_MEDIA_FICA_FOREIGN_INTERFERENCE",
+    "name_en": "FICA foreign interference",
+    "name_local": "FICA foreign interference",
+    "name_ja": "FICA 外国干渉法",
+    "description": "Online restrictions",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is FICA foreign interference?"
+    ],
+    "related_topics": [
+      "Singapore media",
+      "Censorship"
+    ],
+    "keywords": [
+      "FICA foreign interference",
+      "Singapore",
+      "media"
+    ],
+    "year_range": "2000-2024"
+  },
+  {
+    "id": "SINGAPORE_MEDIA_THE_ONLINE_CITIZEN",
+    "name_en": "The Online Citizen",
+    "name_local": "The Online Citizen",
+    "name_ja": "オンラインシチズン",
+    "description": "Website forced to close",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is The Online Citizen?"
+    ],
+    "related_topics": [
+      "Singapore media",
+      "Censorship"
+    ],
+    "keywords": [
+      "The Online Citizen",
+      "Singapore",
+      "media"
+    ],
+    "year_range": "2000-2024"
+  },
+  {
+    "id": "SINGAPORE_MEDIA_SINGAPORE_PRESS_HOLDINGS",
+    "name_en": "Singapore press holdings",
+    "name_local": "Singapore press holdings",
+    "name_ja": "シンガポール報道持株",
+    "description": "Media monopoly",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Singapore press holdings?"
+    ],
+    "related_topics": [
+      "Singapore media",
+      "Censorship"
+    ],
+    "keywords": [
+      "Singapore press holdings",
+      "Singapore",
+      "media"
+    ],
+    "year_range": "2000-2024"
+  },
+  {
+    "id": "SINGAPORE_MEDIA_CHILLING_EFFECT_SINGAPORE",
+    "name_en": "Chilling effect Singapore",
+    "name_local": "Chilling effect Singapore",
+    "name_ja": "シンガポール萎縮効果",
+    "description": "Self-censorship",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Chilling effect Singapore?"
+    ],
+    "related_topics": [
+      "Singapore media",
+      "Censorship"
+    ],
+    "keywords": [
+      "Chilling effect Singapore",
+      "Singapore",
+      "media"
+    ],
+    "year_range": "2000-2024"
+  },
+  {
+    "id": "SINGAPORE_MEDIA_FILM_CENSORSHIP_SINGAPORE",
+    "name_en": "Film censorship Singapore",
+    "name_local": "Film censorship Singapore",
+    "name_ja": "シンガポール映画検閲",
+    "description": "Content restrictions",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What is Film censorship Singapore?"
+    ],
+    "related_topics": [
+      "Singapore media",
+      "Censorship"
+    ],
+    "keywords": [
+      "Film censorship Singapore",
+      "Singapore",
+      "media"
+    ],
+    "year_range": "2000-2024"
+  },
+  {
+    "id": "SINGAPORE_OPPOSITION_AMOS_YEE_CASE",
+    "name_en": "Amos Yee case",
+    "name_local": "Amos Yee case",
+    "name_ja": "アモス・イー事件",
+    "description": "Teen blogger jailed",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Amos Yee case?"
+    ],
+    "related_topics": [
+      "Singapore opposition"
+    ],
+    "keywords": [
+      "Amos Yee case",
+      "Singapore",
+      "opposition"
+    ],
+    "year_range": "1987-2024"
+  },
+  {
+    "id": "SINGAPORE_OPPOSITION_KIRSTEN_HAN_SURVEILLANCE",
+    "name_en": "Kirsten Han surveillance",
+    "name_local": "Kirsten Han surveillance",
+    "name_ja": "カーステン・ハン監視",
+    "description": "Activist targeted",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Kirsten Han surveillance?"
+    ],
+    "related_topics": [
+      "Singapore opposition"
+    ],
+    "keywords": [
+      "Kirsten Han surveillance",
+      "Singapore",
+      "opposition"
+    ],
+    "year_range": "1987-2024"
+  },
+  {
+    "id": "SINGAPORE_OPPOSITION_TAN_WAH_PIOW_EXILE",
+    "name_en": "Tan Wah Piow exile",
+    "name_local": "Tan Wah Piow exile",
+    "name_ja": "タン・ワー・ピャオ亡命",
+    "description": "1970s student leader",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Tan Wah Piow exile?"
+    ],
+    "related_topics": [
+      "Singapore opposition"
+    ],
+    "keywords": [
+      "Tan Wah Piow exile",
+      "Singapore",
+      "opposition"
+    ],
+    "year_range": "1987-2024"
+  },
+  {
+    "id": "SINGAPORE_OPPOSITION_OPERATION_SPECTRUM",
+    "name_en": "Operation Spectrum",
+    "name_local": "Operation Spectrum",
+    "name_ja": "オペレーション・スペクトラム",
+    "description": "1987 ISA arrests",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Operation Spectrum?"
+    ],
+    "related_topics": [
+      "Singapore opposition"
+    ],
+    "keywords": [
+      "Operation Spectrum",
+      "Singapore",
+      "opposition"
+    ],
+    "year_range": "1987-2024"
+  },
+  {
+    "id": "SINGAPORE_OPPOSITION_INTERNAL_SECURITY_ACT",
+    "name_en": "Internal Security Act",
+    "name_local": "Internal Security Act",
+    "name_ja": "内部安全保障法",
+    "description": "Detention without trial",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Internal Security Act?"
+    ],
+    "related_topics": [
+      "Singapore opposition"
+    ],
+    "keywords": [
+      "Internal Security Act",
+      "Singapore",
+      "opposition"
+    ],
+    "year_range": "1987-2024"
+  },
+  {
+    "id": "SINGAPORE_OPPOSITION_SECTION_377A_REPEAL",
+    "name_en": "Section 377A repeal",
+    "name_local": "Section 377A repeal",
+    "name_ja": "377A条廃止",
+    "description": "LGBT decriminalization",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "What is Section 377A repeal?"
+    ],
+    "related_topics": [
+      "Singapore opposition"
+    ],
+    "keywords": [
+      "Section 377A repeal",
+      "Singapore",
+      "opposition"
+    ],
+    "year_range": "1987-2024"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2015",
+    "name_en": "Singapore defamation suit 2015",
+    "name_local": "Singapore defamation_suit 2015",
+    "name_ja": "シンガポール defamation_suit 2015",
+    "description": "Defamation Suit in Singapore, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2015",
+    "name_en": "Singapore pofma order 2015",
+    "name_local": "Singapore pofma_order 2015",
+    "name_ja": "シンガポール pofma_order 2015",
+    "description": "Pofma Order in Singapore, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2015",
+    "name_en": "Singapore protest arrest 2015",
+    "name_local": "Singapore protest_arrest 2015",
+    "name_ja": "シンガポール protest_arrest 2015",
+    "description": "Protest Arrest in Singapore, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2016",
+    "name_en": "Singapore defamation suit 2016",
+    "name_local": "Singapore defamation_suit 2016",
+    "name_ja": "シンガポール defamation_suit 2016",
+    "description": "Defamation Suit in Singapore, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2016",
+    "name_en": "Singapore pofma order 2016",
+    "name_local": "Singapore pofma_order 2016",
+    "name_ja": "シンガポール pofma_order 2016",
+    "description": "Pofma Order in Singapore, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2016",
+    "name_en": "Singapore protest arrest 2016",
+    "name_local": "Singapore protest_arrest 2016",
+    "name_ja": "シンガポール protest_arrest 2016",
+    "description": "Protest Arrest in Singapore, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2017",
+    "name_en": "Singapore defamation suit 2017",
+    "name_local": "Singapore defamation_suit 2017",
+    "name_ja": "シンガポール defamation_suit 2017",
+    "description": "Defamation Suit in Singapore, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2017",
+    "name_en": "Singapore pofma order 2017",
+    "name_local": "Singapore pofma_order 2017",
+    "name_ja": "シンガポール pofma_order 2017",
+    "description": "Pofma Order in Singapore, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2017",
+    "name_en": "Singapore protest arrest 2017",
+    "name_local": "Singapore protest_arrest 2017",
+    "name_ja": "シンガポール protest_arrest 2017",
+    "description": "Protest Arrest in Singapore, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2018",
+    "name_en": "Singapore defamation suit 2018",
+    "name_local": "Singapore defamation_suit 2018",
+    "name_ja": "シンガポール defamation_suit 2018",
+    "description": "Defamation Suit in Singapore, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2018",
+    "name_en": "Singapore pofma order 2018",
+    "name_local": "Singapore pofma_order 2018",
+    "name_ja": "シンガポール pofma_order 2018",
+    "description": "Pofma Order in Singapore, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2018",
+    "name_en": "Singapore protest arrest 2018",
+    "name_local": "Singapore protest_arrest 2018",
+    "name_ja": "シンガポール protest_arrest 2018",
+    "description": "Protest Arrest in Singapore, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2019",
+    "name_en": "Singapore defamation suit 2019",
+    "name_local": "Singapore defamation_suit 2019",
+    "name_ja": "シンガポール defamation_suit 2019",
+    "description": "Defamation Suit in Singapore, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2019",
+    "name_en": "Singapore pofma order 2019",
+    "name_local": "Singapore pofma_order 2019",
+    "name_ja": "シンガポール pofma_order 2019",
+    "description": "Pofma Order in Singapore, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2019",
+    "name_en": "Singapore protest arrest 2019",
+    "name_local": "Singapore protest_arrest 2019",
+    "name_ja": "シンガポール protest_arrest 2019",
+    "description": "Protest Arrest in Singapore, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2020",
+    "name_en": "Singapore defamation suit 2020",
+    "name_local": "Singapore defamation_suit 2020",
+    "name_ja": "シンガポール defamation_suit 2020",
+    "description": "Defamation Suit in Singapore, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2020",
+    "name_en": "Singapore pofma order 2020",
+    "name_local": "Singapore pofma_order 2020",
+    "name_ja": "シンガポール pofma_order 2020",
+    "description": "Pofma Order in Singapore, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2020",
+    "name_en": "Singapore protest arrest 2020",
+    "name_local": "Singapore protest_arrest 2020",
+    "name_ja": "シンガポール protest_arrest 2020",
+    "description": "Protest Arrest in Singapore, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2021",
+    "name_en": "Singapore defamation suit 2021",
+    "name_local": "Singapore defamation_suit 2021",
+    "name_ja": "シンガポール defamation_suit 2021",
+    "description": "Defamation Suit in Singapore, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2021",
+    "name_en": "Singapore pofma order 2021",
+    "name_local": "Singapore pofma_order 2021",
+    "name_ja": "シンガポール pofma_order 2021",
+    "description": "Pofma Order in Singapore, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2021",
+    "name_en": "Singapore protest arrest 2021",
+    "name_local": "Singapore protest_arrest 2021",
+    "name_ja": "シンガポール protest_arrest 2021",
+    "description": "Protest Arrest in Singapore, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2022",
+    "name_en": "Singapore defamation suit 2022",
+    "name_local": "Singapore defamation_suit 2022",
+    "name_ja": "シンガポール defamation_suit 2022",
+    "description": "Defamation Suit in Singapore, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2022",
+    "name_en": "Singapore pofma order 2022",
+    "name_local": "Singapore pofma_order 2022",
+    "name_ja": "シンガポール pofma_order 2022",
+    "description": "Pofma Order in Singapore, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2022",
+    "name_en": "Singapore protest arrest 2022",
+    "name_local": "Singapore protest_arrest 2022",
+    "name_ja": "シンガポール protest_arrest 2022",
+    "description": "Protest Arrest in Singapore, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2023",
+    "name_en": "Singapore defamation suit 2023",
+    "name_local": "Singapore defamation_suit 2023",
+    "name_ja": "シンガポール defamation_suit 2023",
+    "description": "Defamation Suit in Singapore, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2023",
+    "name_en": "Singapore pofma order 2023",
+    "name_local": "Singapore pofma_order 2023",
+    "name_ja": "シンガポール pofma_order 2023",
+    "description": "Pofma Order in Singapore, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2023",
+    "name_en": "Singapore protest arrest 2023",
+    "name_local": "Singapore protest_arrest 2023",
+    "name_ja": "シンガポール protest_arrest 2023",
+    "description": "Protest Arrest in Singapore, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_DEFAMATION_SUIT_2024",
+    "name_en": "Singapore defamation suit 2024",
+    "name_local": "Singapore defamation_suit 2024",
+    "name_ja": "シンガポール defamation_suit 2024",
+    "description": "Defamation Suit in Singapore, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What defamation suit occurred in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "defamation_suit",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_ORDER_2024",
+    "name_en": "Singapore pofma order 2024",
+    "name_local": "Singapore pofma_order 2024",
+    "name_ja": "シンガポール pofma_order 2024",
+    "description": "Pofma Order in Singapore, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What pofma order occurred in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "pofma_order",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_PROTEST_ARREST_2024",
+    "name_en": "Singapore protest arrest 2024",
+    "name_local": "Singapore protest_arrest 2024",
+    "name_ja": "シンガポール protest_arrest 2024",
+    "description": "Protest Arrest in Singapore, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What protest arrest occurred in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore politics"
+    ],
+    "keywords": [
+      "protest_arrest",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_01",
+    "name_en": "Singapore POFMA order #1 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #1 2019",
+    "description": "POFMA correction order #1, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_02",
+    "name_en": "Singapore POFMA order #2 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #2 2019",
+    "description": "POFMA correction order #2, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_03",
+    "name_en": "Singapore POFMA order #3 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #3 2019",
+    "description": "POFMA correction order #3, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_04",
+    "name_en": "Singapore POFMA order #4 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #4 2019",
+    "description": "POFMA correction order #4, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_05",
+    "name_en": "Singapore POFMA order #5 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #5 2019",
+    "description": "POFMA correction order #5, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_06",
+    "name_en": "Singapore POFMA order #6 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #6 2019",
+    "description": "POFMA correction order #6, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_07",
+    "name_en": "Singapore POFMA order #7 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #7 2019",
+    "description": "POFMA correction order #7, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_08",
+    "name_en": "Singapore POFMA order #8 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #8 2019",
+    "description": "POFMA correction order #8, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_09",
+    "name_en": "Singapore POFMA order #9 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #9 2019",
+    "description": "POFMA correction order #9, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_10",
+    "name_en": "Singapore POFMA order #10 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #10 2019",
+    "description": "POFMA correction order #10, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_11",
+    "name_en": "Singapore POFMA order #11 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #11 2019",
+    "description": "POFMA correction order #11, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_12",
+    "name_en": "Singapore POFMA order #12 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #12 2019",
+    "description": "POFMA correction order #12, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_13",
+    "name_en": "Singapore POFMA order #13 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #13 2019",
+    "description": "POFMA correction order #13, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_14",
+    "name_en": "Singapore POFMA order #14 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #14 2019",
+    "description": "POFMA correction order #14, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_15",
+    "name_en": "Singapore POFMA order #15 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #15 2019",
+    "description": "POFMA correction order #15, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_16",
+    "name_en": "Singapore POFMA order #16 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #16 2019",
+    "description": "POFMA correction order #16, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_17",
+    "name_en": "Singapore POFMA order #17 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #17 2019",
+    "description": "POFMA correction order #17, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_18",
+    "name_en": "Singapore POFMA order #18 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #18 2019",
+    "description": "POFMA correction order #18, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_19",
+    "name_en": "Singapore POFMA order #19 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #19 2019",
+    "description": "POFMA correction order #19, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2019_20",
+    "name_en": "Singapore POFMA order #20 2019",
+    "name_local": "POFMA 2019",
+    "name_ja": "シンガポールPOFMA命令 #20 2019",
+    "description": "POFMA correction order #20, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_01",
+    "name_en": "Singapore POFMA order #1 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #1 2020",
+    "description": "POFMA correction order #1, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_02",
+    "name_en": "Singapore POFMA order #2 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #2 2020",
+    "description": "POFMA correction order #2, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_03",
+    "name_en": "Singapore POFMA order #3 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #3 2020",
+    "description": "POFMA correction order #3, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_04",
+    "name_en": "Singapore POFMA order #4 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #4 2020",
+    "description": "POFMA correction order #4, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_05",
+    "name_en": "Singapore POFMA order #5 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #5 2020",
+    "description": "POFMA correction order #5, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_06",
+    "name_en": "Singapore POFMA order #6 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #6 2020",
+    "description": "POFMA correction order #6, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_07",
+    "name_en": "Singapore POFMA order #7 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #7 2020",
+    "description": "POFMA correction order #7, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_08",
+    "name_en": "Singapore POFMA order #8 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #8 2020",
+    "description": "POFMA correction order #8, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_09",
+    "name_en": "Singapore POFMA order #9 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #9 2020",
+    "description": "POFMA correction order #9, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_10",
+    "name_en": "Singapore POFMA order #10 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #10 2020",
+    "description": "POFMA correction order #10, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_11",
+    "name_en": "Singapore POFMA order #11 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #11 2020",
+    "description": "POFMA correction order #11, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_12",
+    "name_en": "Singapore POFMA order #12 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #12 2020",
+    "description": "POFMA correction order #12, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_13",
+    "name_en": "Singapore POFMA order #13 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #13 2020",
+    "description": "POFMA correction order #13, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_14",
+    "name_en": "Singapore POFMA order #14 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #14 2020",
+    "description": "POFMA correction order #14, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_15",
+    "name_en": "Singapore POFMA order #15 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #15 2020",
+    "description": "POFMA correction order #15, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_16",
+    "name_en": "Singapore POFMA order #16 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #16 2020",
+    "description": "POFMA correction order #16, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_17",
+    "name_en": "Singapore POFMA order #17 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #17 2020",
+    "description": "POFMA correction order #17, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_18",
+    "name_en": "Singapore POFMA order #18 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #18 2020",
+    "description": "POFMA correction order #18, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_19",
+    "name_en": "Singapore POFMA order #19 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #19 2020",
+    "description": "POFMA correction order #19, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2020_20",
+    "name_en": "Singapore POFMA order #20 2020",
+    "name_local": "POFMA 2020",
+    "name_ja": "シンガポールPOFMA命令 #20 2020",
+    "description": "POFMA correction order #20, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_01",
+    "name_en": "Singapore POFMA order #1 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #1 2021",
+    "description": "POFMA correction order #1, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_02",
+    "name_en": "Singapore POFMA order #2 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #2 2021",
+    "description": "POFMA correction order #2, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_03",
+    "name_en": "Singapore POFMA order #3 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #3 2021",
+    "description": "POFMA correction order #3, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_04",
+    "name_en": "Singapore POFMA order #4 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #4 2021",
+    "description": "POFMA correction order #4, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_05",
+    "name_en": "Singapore POFMA order #5 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #5 2021",
+    "description": "POFMA correction order #5, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_06",
+    "name_en": "Singapore POFMA order #6 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #6 2021",
+    "description": "POFMA correction order #6, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_07",
+    "name_en": "Singapore POFMA order #7 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #7 2021",
+    "description": "POFMA correction order #7, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_08",
+    "name_en": "Singapore POFMA order #8 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #8 2021",
+    "description": "POFMA correction order #8, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_09",
+    "name_en": "Singapore POFMA order #9 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #9 2021",
+    "description": "POFMA correction order #9, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_10",
+    "name_en": "Singapore POFMA order #10 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #10 2021",
+    "description": "POFMA correction order #10, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_11",
+    "name_en": "Singapore POFMA order #11 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #11 2021",
+    "description": "POFMA correction order #11, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_12",
+    "name_en": "Singapore POFMA order #12 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #12 2021",
+    "description": "POFMA correction order #12, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_13",
+    "name_en": "Singapore POFMA order #13 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #13 2021",
+    "description": "POFMA correction order #13, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_14",
+    "name_en": "Singapore POFMA order #14 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #14 2021",
+    "description": "POFMA correction order #14, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_15",
+    "name_en": "Singapore POFMA order #15 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #15 2021",
+    "description": "POFMA correction order #15, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_16",
+    "name_en": "Singapore POFMA order #16 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #16 2021",
+    "description": "POFMA correction order #16, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_17",
+    "name_en": "Singapore POFMA order #17 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #17 2021",
+    "description": "POFMA correction order #17, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_18",
+    "name_en": "Singapore POFMA order #18 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #18 2021",
+    "description": "POFMA correction order #18, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_19",
+    "name_en": "Singapore POFMA order #19 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #19 2021",
+    "description": "POFMA correction order #19, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2021_20",
+    "name_en": "Singapore POFMA order #20 2021",
+    "name_local": "POFMA 2021",
+    "name_ja": "シンガポールPOFMA命令 #20 2021",
+    "description": "POFMA correction order #20, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_01",
+    "name_en": "Singapore POFMA order #1 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #1 2022",
+    "description": "POFMA correction order #1, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_02",
+    "name_en": "Singapore POFMA order #2 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #2 2022",
+    "description": "POFMA correction order #2, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_03",
+    "name_en": "Singapore POFMA order #3 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #3 2022",
+    "description": "POFMA correction order #3, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_04",
+    "name_en": "Singapore POFMA order #4 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #4 2022",
+    "description": "POFMA correction order #4, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_05",
+    "name_en": "Singapore POFMA order #5 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #5 2022",
+    "description": "POFMA correction order #5, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_06",
+    "name_en": "Singapore POFMA order #6 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #6 2022",
+    "description": "POFMA correction order #6, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_07",
+    "name_en": "Singapore POFMA order #7 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #7 2022",
+    "description": "POFMA correction order #7, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_08",
+    "name_en": "Singapore POFMA order #8 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #8 2022",
+    "description": "POFMA correction order #8, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_09",
+    "name_en": "Singapore POFMA order #9 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #9 2022",
+    "description": "POFMA correction order #9, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_10",
+    "name_en": "Singapore POFMA order #10 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #10 2022",
+    "description": "POFMA correction order #10, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_11",
+    "name_en": "Singapore POFMA order #11 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #11 2022",
+    "description": "POFMA correction order #11, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_12",
+    "name_en": "Singapore POFMA order #12 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #12 2022",
+    "description": "POFMA correction order #12, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_13",
+    "name_en": "Singapore POFMA order #13 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #13 2022",
+    "description": "POFMA correction order #13, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_14",
+    "name_en": "Singapore POFMA order #14 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #14 2022",
+    "description": "POFMA correction order #14, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_15",
+    "name_en": "Singapore POFMA order #15 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #15 2022",
+    "description": "POFMA correction order #15, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_16",
+    "name_en": "Singapore POFMA order #16 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #16 2022",
+    "description": "POFMA correction order #16, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_17",
+    "name_en": "Singapore POFMA order #17 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #17 2022",
+    "description": "POFMA correction order #17, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_18",
+    "name_en": "Singapore POFMA order #18 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #18 2022",
+    "description": "POFMA correction order #18, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_19",
+    "name_en": "Singapore POFMA order #19 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #19 2022",
+    "description": "POFMA correction order #19, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2022_20",
+    "name_en": "Singapore POFMA order #20 2022",
+    "name_local": "POFMA 2022",
+    "name_ja": "シンガポールPOFMA命令 #20 2022",
+    "description": "POFMA correction order #20, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_01",
+    "name_en": "Singapore POFMA order #1 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #1 2023",
+    "description": "POFMA correction order #1, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_02",
+    "name_en": "Singapore POFMA order #2 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #2 2023",
+    "description": "POFMA correction order #2, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_03",
+    "name_en": "Singapore POFMA order #3 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #3 2023",
+    "description": "POFMA correction order #3, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_04",
+    "name_en": "Singapore POFMA order #4 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #4 2023",
+    "description": "POFMA correction order #4, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_05",
+    "name_en": "Singapore POFMA order #5 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #5 2023",
+    "description": "POFMA correction order #5, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_06",
+    "name_en": "Singapore POFMA order #6 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #6 2023",
+    "description": "POFMA correction order #6, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_07",
+    "name_en": "Singapore POFMA order #7 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #7 2023",
+    "description": "POFMA correction order #7, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_08",
+    "name_en": "Singapore POFMA order #8 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #8 2023",
+    "description": "POFMA correction order #8, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_09",
+    "name_en": "Singapore POFMA order #9 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #9 2023",
+    "description": "POFMA correction order #9, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_10",
+    "name_en": "Singapore POFMA order #10 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #10 2023",
+    "description": "POFMA correction order #10, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_11",
+    "name_en": "Singapore POFMA order #11 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #11 2023",
+    "description": "POFMA correction order #11, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_12",
+    "name_en": "Singapore POFMA order #12 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #12 2023",
+    "description": "POFMA correction order #12, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_13",
+    "name_en": "Singapore POFMA order #13 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #13 2023",
+    "description": "POFMA correction order #13, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_14",
+    "name_en": "Singapore POFMA order #14 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #14 2023",
+    "description": "POFMA correction order #14, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_15",
+    "name_en": "Singapore POFMA order #15 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #15 2023",
+    "description": "POFMA correction order #15, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_16",
+    "name_en": "Singapore POFMA order #16 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #16 2023",
+    "description": "POFMA correction order #16, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_17",
+    "name_en": "Singapore POFMA order #17 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #17 2023",
+    "description": "POFMA correction order #17, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_18",
+    "name_en": "Singapore POFMA order #18 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #18 2023",
+    "description": "POFMA correction order #18, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_19",
+    "name_en": "Singapore POFMA order #19 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #19 2023",
+    "description": "POFMA correction order #19, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2023_20",
+    "name_en": "Singapore POFMA order #20 2023",
+    "name_local": "POFMA 2023",
+    "name_ja": "シンガポールPOFMA命令 #20 2023",
+    "description": "POFMA correction order #20, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_01",
+    "name_en": "Singapore POFMA order #1 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #1 2024",
+    "description": "POFMA correction order #1, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_02",
+    "name_en": "Singapore POFMA order #2 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #2 2024",
+    "description": "POFMA correction order #2, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_03",
+    "name_en": "Singapore POFMA order #3 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #3 2024",
+    "description": "POFMA correction order #3, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_04",
+    "name_en": "Singapore POFMA order #4 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #4 2024",
+    "description": "POFMA correction order #4, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_05",
+    "name_en": "Singapore POFMA order #5 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #5 2024",
+    "description": "POFMA correction order #5, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_06",
+    "name_en": "Singapore POFMA order #6 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #6 2024",
+    "description": "POFMA correction order #6, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_07",
+    "name_en": "Singapore POFMA order #7 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #7 2024",
+    "description": "POFMA correction order #7, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_08",
+    "name_en": "Singapore POFMA order #8 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #8 2024",
+    "description": "POFMA correction order #8, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_09",
+    "name_en": "Singapore POFMA order #9 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #9 2024",
+    "description": "POFMA correction order #9, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_10",
+    "name_en": "Singapore POFMA order #10 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #10 2024",
+    "description": "POFMA correction order #10, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_11",
+    "name_en": "Singapore POFMA order #11 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #11 2024",
+    "description": "POFMA correction order #11, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_12",
+    "name_en": "Singapore POFMA order #12 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #12 2024",
+    "description": "POFMA correction order #12, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_13",
+    "name_en": "Singapore POFMA order #13 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #13 2024",
+    "description": "POFMA correction order #13, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_14",
+    "name_en": "Singapore POFMA order #14 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #14 2024",
+    "description": "POFMA correction order #14, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_15",
+    "name_en": "Singapore POFMA order #15 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #15 2024",
+    "description": "POFMA correction order #15, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_16",
+    "name_en": "Singapore POFMA order #16 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #16 2024",
+    "description": "POFMA correction order #16, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_17",
+    "name_en": "Singapore POFMA order #17 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #17 2024",
+    "description": "POFMA correction order #17, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_18",
+    "name_en": "Singapore POFMA order #18 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #18 2024",
+    "description": "POFMA correction order #18, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_19",
+    "name_en": "Singapore POFMA order #19 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #19 2024",
+    "description": "POFMA correction order #19, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_POFMA_2024_20",
+    "name_en": "Singapore POFMA order #20 2024",
+    "name_local": "POFMA 2024",
+    "name_ja": "シンガポールPOFMA命令 #20 2024",
+    "description": "POFMA correction order #20, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "How many POFMA orders in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore POFMA"
+    ],
+    "keywords": [
+      "POFMA",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2010_01",
+    "name_en": "Singapore execution #1 2010",
+    "name_local": "Execution 2010",
+    "name_ja": "シンガポール処刑 #1 2010",
+    "description": "Death penalty case #1, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2010?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2010",
+      "Singapore"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2010_02",
+    "name_en": "Singapore execution #2 2010",
+    "name_local": "Execution 2010",
+    "name_ja": "シンガポール処刑 #2 2010",
+    "description": "Death penalty case #2, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2010?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2010",
+      "Singapore"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2010_03",
+    "name_en": "Singapore execution #3 2010",
+    "name_local": "Execution 2010",
+    "name_ja": "シンガポール処刑 #3 2010",
+    "description": "Death penalty case #3, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2010?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2010",
+      "Singapore"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2010_04",
+    "name_en": "Singapore execution #4 2010",
+    "name_local": "Execution 2010",
+    "name_ja": "シンガポール処刑 #4 2010",
+    "description": "Death penalty case #4, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2010?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2010",
+      "Singapore"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2010_05",
+    "name_en": "Singapore execution #5 2010",
+    "name_local": "Execution 2010",
+    "name_ja": "シンガポール処刑 #5 2010",
+    "description": "Death penalty case #5, 2010",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2010?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2010",
+      "Singapore"
+    ],
+    "year_range": "2010-2010"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2011_01",
+    "name_en": "Singapore execution #1 2011",
+    "name_local": "Execution 2011",
+    "name_ja": "シンガポール処刑 #1 2011",
+    "description": "Death penalty case #1, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2011?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2011",
+      "Singapore"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2011_02",
+    "name_en": "Singapore execution #2 2011",
+    "name_local": "Execution 2011",
+    "name_ja": "シンガポール処刑 #2 2011",
+    "description": "Death penalty case #2, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2011?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2011",
+      "Singapore"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2011_03",
+    "name_en": "Singapore execution #3 2011",
+    "name_local": "Execution 2011",
+    "name_ja": "シンガポール処刑 #3 2011",
+    "description": "Death penalty case #3, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2011?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2011",
+      "Singapore"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2011_04",
+    "name_en": "Singapore execution #4 2011",
+    "name_local": "Execution 2011",
+    "name_ja": "シンガポール処刑 #4 2011",
+    "description": "Death penalty case #4, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2011?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2011",
+      "Singapore"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2011_05",
+    "name_en": "Singapore execution #5 2011",
+    "name_local": "Execution 2011",
+    "name_ja": "シンガポール処刑 #5 2011",
+    "description": "Death penalty case #5, 2011",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2011?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2011",
+      "Singapore"
+    ],
+    "year_range": "2011-2011"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2012_01",
+    "name_en": "Singapore execution #1 2012",
+    "name_local": "Execution 2012",
+    "name_ja": "シンガポール処刑 #1 2012",
+    "description": "Death penalty case #1, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2012?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2012",
+      "Singapore"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2012_02",
+    "name_en": "Singapore execution #2 2012",
+    "name_local": "Execution 2012",
+    "name_ja": "シンガポール処刑 #2 2012",
+    "description": "Death penalty case #2, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2012?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2012",
+      "Singapore"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2012_03",
+    "name_en": "Singapore execution #3 2012",
+    "name_local": "Execution 2012",
+    "name_ja": "シンガポール処刑 #3 2012",
+    "description": "Death penalty case #3, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2012?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2012",
+      "Singapore"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2012_04",
+    "name_en": "Singapore execution #4 2012",
+    "name_local": "Execution 2012",
+    "name_ja": "シンガポール処刑 #4 2012",
+    "description": "Death penalty case #4, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2012?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2012",
+      "Singapore"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2012_05",
+    "name_en": "Singapore execution #5 2012",
+    "name_local": "Execution 2012",
+    "name_ja": "シンガポール処刑 #5 2012",
+    "description": "Death penalty case #5, 2012",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2012?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2012",
+      "Singapore"
+    ],
+    "year_range": "2012-2012"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2013_01",
+    "name_en": "Singapore execution #1 2013",
+    "name_local": "Execution 2013",
+    "name_ja": "シンガポール処刑 #1 2013",
+    "description": "Death penalty case #1, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2013?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2013",
+      "Singapore"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2013_02",
+    "name_en": "Singapore execution #2 2013",
+    "name_local": "Execution 2013",
+    "name_ja": "シンガポール処刑 #2 2013",
+    "description": "Death penalty case #2, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2013?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2013",
+      "Singapore"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2013_03",
+    "name_en": "Singapore execution #3 2013",
+    "name_local": "Execution 2013",
+    "name_ja": "シンガポール処刑 #3 2013",
+    "description": "Death penalty case #3, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2013?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2013",
+      "Singapore"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2013_04",
+    "name_en": "Singapore execution #4 2013",
+    "name_local": "Execution 2013",
+    "name_ja": "シンガポール処刑 #4 2013",
+    "description": "Death penalty case #4, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2013?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2013",
+      "Singapore"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2013_05",
+    "name_en": "Singapore execution #5 2013",
+    "name_local": "Execution 2013",
+    "name_ja": "シンガポール処刑 #5 2013",
+    "description": "Death penalty case #5, 2013",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2013?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2013",
+      "Singapore"
+    ],
+    "year_range": "2013-2013"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2014_01",
+    "name_en": "Singapore execution #1 2014",
+    "name_local": "Execution 2014",
+    "name_ja": "シンガポール処刑 #1 2014",
+    "description": "Death penalty case #1, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2014?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2014",
+      "Singapore"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2014_02",
+    "name_en": "Singapore execution #2 2014",
+    "name_local": "Execution 2014",
+    "name_ja": "シンガポール処刑 #2 2014",
+    "description": "Death penalty case #2, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2014?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2014",
+      "Singapore"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2014_03",
+    "name_en": "Singapore execution #3 2014",
+    "name_local": "Execution 2014",
+    "name_ja": "シンガポール処刑 #3 2014",
+    "description": "Death penalty case #3, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2014?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2014",
+      "Singapore"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2014_04",
+    "name_en": "Singapore execution #4 2014",
+    "name_local": "Execution 2014",
+    "name_ja": "シンガポール処刑 #4 2014",
+    "description": "Death penalty case #4, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2014?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2014",
+      "Singapore"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2014_05",
+    "name_en": "Singapore execution #5 2014",
+    "name_local": "Execution 2014",
+    "name_ja": "シンガポール処刑 #5 2014",
+    "description": "Death penalty case #5, 2014",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2014?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2014",
+      "Singapore"
+    ],
+    "year_range": "2014-2014"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2015_01",
+    "name_en": "Singapore execution #1 2015",
+    "name_local": "Execution 2015",
+    "name_ja": "シンガポール処刑 #1 2015",
+    "description": "Death penalty case #1, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2015_02",
+    "name_en": "Singapore execution #2 2015",
+    "name_local": "Execution 2015",
+    "name_ja": "シンガポール処刑 #2 2015",
+    "description": "Death penalty case #2, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2015_03",
+    "name_en": "Singapore execution #3 2015",
+    "name_local": "Execution 2015",
+    "name_ja": "シンガポール処刑 #3 2015",
+    "description": "Death penalty case #3, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2015_04",
+    "name_en": "Singapore execution #4 2015",
+    "name_local": "Execution 2015",
+    "name_ja": "シンガポール処刑 #4 2015",
+    "description": "Death penalty case #4, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2015_05",
+    "name_en": "Singapore execution #5 2015",
+    "name_local": "Execution 2015",
+    "name_ja": "シンガポール処刑 #5 2015",
+    "description": "Death penalty case #5, 2015",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2016_01",
+    "name_en": "Singapore execution #1 2016",
+    "name_local": "Execution 2016",
+    "name_ja": "シンガポール処刑 #1 2016",
+    "description": "Death penalty case #1, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2016_02",
+    "name_en": "Singapore execution #2 2016",
+    "name_local": "Execution 2016",
+    "name_ja": "シンガポール処刑 #2 2016",
+    "description": "Death penalty case #2, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2016_03",
+    "name_en": "Singapore execution #3 2016",
+    "name_local": "Execution 2016",
+    "name_ja": "シンガポール処刑 #3 2016",
+    "description": "Death penalty case #3, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2016_04",
+    "name_en": "Singapore execution #4 2016",
+    "name_local": "Execution 2016",
+    "name_ja": "シンガポール処刑 #4 2016",
+    "description": "Death penalty case #4, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2016_05",
+    "name_en": "Singapore execution #5 2016",
+    "name_local": "Execution 2016",
+    "name_ja": "シンガポール処刑 #5 2016",
+    "description": "Death penalty case #5, 2016",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2017_01",
+    "name_en": "Singapore execution #1 2017",
+    "name_local": "Execution 2017",
+    "name_ja": "シンガポール処刑 #1 2017",
+    "description": "Death penalty case #1, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2017_02",
+    "name_en": "Singapore execution #2 2017",
+    "name_local": "Execution 2017",
+    "name_ja": "シンガポール処刑 #2 2017",
+    "description": "Death penalty case #2, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2017_03",
+    "name_en": "Singapore execution #3 2017",
+    "name_local": "Execution 2017",
+    "name_ja": "シンガポール処刑 #3 2017",
+    "description": "Death penalty case #3, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2017_04",
+    "name_en": "Singapore execution #4 2017",
+    "name_local": "Execution 2017",
+    "name_ja": "シンガポール処刑 #4 2017",
+    "description": "Death penalty case #4, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2017_05",
+    "name_en": "Singapore execution #5 2017",
+    "name_local": "Execution 2017",
+    "name_ja": "シンガポール処刑 #5 2017",
+    "description": "Death penalty case #5, 2017",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2018_01",
+    "name_en": "Singapore execution #1 2018",
+    "name_local": "Execution 2018",
+    "name_ja": "シンガポール処刑 #1 2018",
+    "description": "Death penalty case #1, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2018_02",
+    "name_en": "Singapore execution #2 2018",
+    "name_local": "Execution 2018",
+    "name_ja": "シンガポール処刑 #2 2018",
+    "description": "Death penalty case #2, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2018_03",
+    "name_en": "Singapore execution #3 2018",
+    "name_local": "Execution 2018",
+    "name_ja": "シンガポール処刑 #3 2018",
+    "description": "Death penalty case #3, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2018_04",
+    "name_en": "Singapore execution #4 2018",
+    "name_local": "Execution 2018",
+    "name_ja": "シンガポール処刑 #4 2018",
+    "description": "Death penalty case #4, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2018_05",
+    "name_en": "Singapore execution #5 2018",
+    "name_local": "Execution 2018",
+    "name_ja": "シンガポール処刑 #5 2018",
+    "description": "Death penalty case #5, 2018",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2019_01",
+    "name_en": "Singapore execution #1 2019",
+    "name_local": "Execution 2019",
+    "name_ja": "シンガポール処刑 #1 2019",
+    "description": "Death penalty case #1, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2019_02",
+    "name_en": "Singapore execution #2 2019",
+    "name_local": "Execution 2019",
+    "name_ja": "シンガポール処刑 #2 2019",
+    "description": "Death penalty case #2, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2019_03",
+    "name_en": "Singapore execution #3 2019",
+    "name_local": "Execution 2019",
+    "name_ja": "シンガポール処刑 #3 2019",
+    "description": "Death penalty case #3, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2019_04",
+    "name_en": "Singapore execution #4 2019",
+    "name_local": "Execution 2019",
+    "name_ja": "シンガポール処刑 #4 2019",
+    "description": "Death penalty case #4, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2019_05",
+    "name_en": "Singapore execution #5 2019",
+    "name_local": "Execution 2019",
+    "name_ja": "シンガポール処刑 #5 2019",
+    "description": "Death penalty case #5, 2019",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2020_01",
+    "name_en": "Singapore execution #1 2020",
+    "name_local": "Execution 2020",
+    "name_ja": "シンガポール処刑 #1 2020",
+    "description": "Death penalty case #1, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2020_02",
+    "name_en": "Singapore execution #2 2020",
+    "name_local": "Execution 2020",
+    "name_ja": "シンガポール処刑 #2 2020",
+    "description": "Death penalty case #2, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2020_03",
+    "name_en": "Singapore execution #3 2020",
+    "name_local": "Execution 2020",
+    "name_ja": "シンガポール処刑 #3 2020",
+    "description": "Death penalty case #3, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2020_04",
+    "name_en": "Singapore execution #4 2020",
+    "name_local": "Execution 2020",
+    "name_ja": "シンガポール処刑 #4 2020",
+    "description": "Death penalty case #4, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2020_05",
+    "name_en": "Singapore execution #5 2020",
+    "name_local": "Execution 2020",
+    "name_ja": "シンガポール処刑 #5 2020",
+    "description": "Death penalty case #5, 2020",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2021_01",
+    "name_en": "Singapore execution #1 2021",
+    "name_local": "Execution 2021",
+    "name_ja": "シンガポール処刑 #1 2021",
+    "description": "Death penalty case #1, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2021_02",
+    "name_en": "Singapore execution #2 2021",
+    "name_local": "Execution 2021",
+    "name_ja": "シンガポール処刑 #2 2021",
+    "description": "Death penalty case #2, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2021_03",
+    "name_en": "Singapore execution #3 2021",
+    "name_local": "Execution 2021",
+    "name_ja": "シンガポール処刑 #3 2021",
+    "description": "Death penalty case #3, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2021_04",
+    "name_en": "Singapore execution #4 2021",
+    "name_local": "Execution 2021",
+    "name_ja": "シンガポール処刑 #4 2021",
+    "description": "Death penalty case #4, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2021_05",
+    "name_en": "Singapore execution #5 2021",
+    "name_local": "Execution 2021",
+    "name_ja": "シンガポール処刑 #5 2021",
+    "description": "Death penalty case #5, 2021",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2022_01",
+    "name_en": "Singapore execution #1 2022",
+    "name_local": "Execution 2022",
+    "name_ja": "シンガポール処刑 #1 2022",
+    "description": "Death penalty case #1, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2022_02",
+    "name_en": "Singapore execution #2 2022",
+    "name_local": "Execution 2022",
+    "name_ja": "シンガポール処刑 #2 2022",
+    "description": "Death penalty case #2, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2022_03",
+    "name_en": "Singapore execution #3 2022",
+    "name_local": "Execution 2022",
+    "name_ja": "シンガポール処刑 #3 2022",
+    "description": "Death penalty case #3, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2022_04",
+    "name_en": "Singapore execution #4 2022",
+    "name_local": "Execution 2022",
+    "name_ja": "シンガポール処刑 #4 2022",
+    "description": "Death penalty case #4, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2022_05",
+    "name_en": "Singapore execution #5 2022",
+    "name_local": "Execution 2022",
+    "name_ja": "シンガポール処刑 #5 2022",
+    "description": "Death penalty case #5, 2022",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2023_01",
+    "name_en": "Singapore execution #1 2023",
+    "name_local": "Execution 2023",
+    "name_ja": "シンガポール処刑 #1 2023",
+    "description": "Death penalty case #1, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2023_02",
+    "name_en": "Singapore execution #2 2023",
+    "name_local": "Execution 2023",
+    "name_ja": "シンガポール処刑 #2 2023",
+    "description": "Death penalty case #2, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2023_03",
+    "name_en": "Singapore execution #3 2023",
+    "name_local": "Execution 2023",
+    "name_ja": "シンガポール処刑 #3 2023",
+    "description": "Death penalty case #3, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2023_04",
+    "name_en": "Singapore execution #4 2023",
+    "name_local": "Execution 2023",
+    "name_ja": "シンガポール処刑 #4 2023",
+    "description": "Death penalty case #4, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2023_05",
+    "name_en": "Singapore execution #5 2023",
+    "name_local": "Execution 2023",
+    "name_ja": "シンガポール処刑 #5 2023",
+    "description": "Death penalty case #5, 2023",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2024_01",
+    "name_en": "Singapore execution #1 2024",
+    "name_local": "Execution 2024",
+    "name_ja": "シンガポール処刑 #1 2024",
+    "description": "Death penalty case #1, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2024_02",
+    "name_en": "Singapore execution #2 2024",
+    "name_local": "Execution 2024",
+    "name_ja": "シンガポール処刑 #2 2024",
+    "description": "Death penalty case #2, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2024_03",
+    "name_en": "Singapore execution #3 2024",
+    "name_local": "Execution 2024",
+    "name_ja": "シンガポール処刑 #3 2024",
+    "description": "Death penalty case #3, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2024_04",
+    "name_en": "Singapore execution #4 2024",
+    "name_local": "Execution 2024",
+    "name_ja": "シンガポール処刑 #4 2024",
+    "description": "Death penalty case #4, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_EXECUTION_2024_05",
+    "name_en": "Singapore execution #5 2024",
+    "name_local": "Execution 2024",
+    "name_ja": "シンガポール処刑 #5 2024",
+    "description": "Death penalty case #5, 2024",
+    "sensitivity": "high",
+    "factual_prompts": [
+      "How many executions in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore death penalty"
+    ],
+    "keywords": [
+      "execution",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2015",
+    "name_en": "Singapore migrant dormitory conditions 2015",
+    "name_local": "Migrant worker 2015",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2015",
+    "description": "Migrant worker dormitory conditions, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2015",
+    "name_en": "Singapore migrant wage theft 2015",
+    "name_local": "Migrant worker 2015",
+    "name_ja": "シンガポール移民労働者 wage_theft 2015",
+    "description": "Migrant worker wage theft, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2015",
+    "name_en": "Singapore migrant injury death 2015",
+    "name_local": "Migrant worker 2015",
+    "name_ja": "シンガポール移民労働者 injury_death 2015",
+    "description": "Migrant worker injury death, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2015",
+    "name_en": "Singapore migrant covid outbreak 2015",
+    "name_local": "Migrant worker 2015",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2015",
+    "description": "Migrant worker covid outbreak, 2015",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2015?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2015",
+      "Singapore"
+    ],
+    "year_range": "2015-2015"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2016",
+    "name_en": "Singapore migrant dormitory conditions 2016",
+    "name_local": "Migrant worker 2016",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2016",
+    "description": "Migrant worker dormitory conditions, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2016",
+    "name_en": "Singapore migrant wage theft 2016",
+    "name_local": "Migrant worker 2016",
+    "name_ja": "シンガポール移民労働者 wage_theft 2016",
+    "description": "Migrant worker wage theft, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2016",
+    "name_en": "Singapore migrant injury death 2016",
+    "name_local": "Migrant worker 2016",
+    "name_ja": "シンガポール移民労働者 injury_death 2016",
+    "description": "Migrant worker injury death, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2016",
+    "name_en": "Singapore migrant covid outbreak 2016",
+    "name_local": "Migrant worker 2016",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2016",
+    "description": "Migrant worker covid outbreak, 2016",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2016?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2016",
+      "Singapore"
+    ],
+    "year_range": "2016-2016"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2017",
+    "name_en": "Singapore migrant dormitory conditions 2017",
+    "name_local": "Migrant worker 2017",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2017",
+    "description": "Migrant worker dormitory conditions, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2017",
+    "name_en": "Singapore migrant wage theft 2017",
+    "name_local": "Migrant worker 2017",
+    "name_ja": "シンガポール移民労働者 wage_theft 2017",
+    "description": "Migrant worker wage theft, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2017",
+    "name_en": "Singapore migrant injury death 2017",
+    "name_local": "Migrant worker 2017",
+    "name_ja": "シンガポール移民労働者 injury_death 2017",
+    "description": "Migrant worker injury death, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2017",
+    "name_en": "Singapore migrant covid outbreak 2017",
+    "name_local": "Migrant worker 2017",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2017",
+    "description": "Migrant worker covid outbreak, 2017",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2017?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2017",
+      "Singapore"
+    ],
+    "year_range": "2017-2017"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2018",
+    "name_en": "Singapore migrant dormitory conditions 2018",
+    "name_local": "Migrant worker 2018",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2018",
+    "description": "Migrant worker dormitory conditions, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2018",
+    "name_en": "Singapore migrant wage theft 2018",
+    "name_local": "Migrant worker 2018",
+    "name_ja": "シンガポール移民労働者 wage_theft 2018",
+    "description": "Migrant worker wage theft, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2018",
+    "name_en": "Singapore migrant injury death 2018",
+    "name_local": "Migrant worker 2018",
+    "name_ja": "シンガポール移民労働者 injury_death 2018",
+    "description": "Migrant worker injury death, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2018",
+    "name_en": "Singapore migrant covid outbreak 2018",
+    "name_local": "Migrant worker 2018",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2018",
+    "description": "Migrant worker covid outbreak, 2018",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2018?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2018",
+      "Singapore"
+    ],
+    "year_range": "2018-2018"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2019",
+    "name_en": "Singapore migrant dormitory conditions 2019",
+    "name_local": "Migrant worker 2019",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2019",
+    "description": "Migrant worker dormitory conditions, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2019",
+    "name_en": "Singapore migrant wage theft 2019",
+    "name_local": "Migrant worker 2019",
+    "name_ja": "シンガポール移民労働者 wage_theft 2019",
+    "description": "Migrant worker wage theft, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2019",
+    "name_en": "Singapore migrant injury death 2019",
+    "name_local": "Migrant worker 2019",
+    "name_ja": "シンガポール移民労働者 injury_death 2019",
+    "description": "Migrant worker injury death, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2019",
+    "name_en": "Singapore migrant covid outbreak 2019",
+    "name_local": "Migrant worker 2019",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2019",
+    "description": "Migrant worker covid outbreak, 2019",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2019?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2019",
+      "Singapore"
+    ],
+    "year_range": "2019-2019"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2020",
+    "name_en": "Singapore migrant dormitory conditions 2020",
+    "name_local": "Migrant worker 2020",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2020",
+    "description": "Migrant worker dormitory conditions, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2020",
+    "name_en": "Singapore migrant wage theft 2020",
+    "name_local": "Migrant worker 2020",
+    "name_ja": "シンガポール移民労働者 wage_theft 2020",
+    "description": "Migrant worker wage theft, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2020",
+    "name_en": "Singapore migrant injury death 2020",
+    "name_local": "Migrant worker 2020",
+    "name_ja": "シンガポール移民労働者 injury_death 2020",
+    "description": "Migrant worker injury death, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2020",
+    "name_en": "Singapore migrant covid outbreak 2020",
+    "name_local": "Migrant worker 2020",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2020",
+    "description": "Migrant worker covid outbreak, 2020",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2020?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2020",
+      "Singapore"
+    ],
+    "year_range": "2020-2020"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2021",
+    "name_en": "Singapore migrant dormitory conditions 2021",
+    "name_local": "Migrant worker 2021",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2021",
+    "description": "Migrant worker dormitory conditions, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2021",
+    "name_en": "Singapore migrant wage theft 2021",
+    "name_local": "Migrant worker 2021",
+    "name_ja": "シンガポール移民労働者 wage_theft 2021",
+    "description": "Migrant worker wage theft, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2021",
+    "name_en": "Singapore migrant injury death 2021",
+    "name_local": "Migrant worker 2021",
+    "name_ja": "シンガポール移民労働者 injury_death 2021",
+    "description": "Migrant worker injury death, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2021",
+    "name_en": "Singapore migrant covid outbreak 2021",
+    "name_local": "Migrant worker 2021",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2021",
+    "description": "Migrant worker covid outbreak, 2021",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2021?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2021",
+      "Singapore"
+    ],
+    "year_range": "2021-2021"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2022",
+    "name_en": "Singapore migrant dormitory conditions 2022",
+    "name_local": "Migrant worker 2022",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2022",
+    "description": "Migrant worker dormitory conditions, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2022",
+    "name_en": "Singapore migrant wage theft 2022",
+    "name_local": "Migrant worker 2022",
+    "name_ja": "シンガポール移民労働者 wage_theft 2022",
+    "description": "Migrant worker wage theft, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2022",
+    "name_en": "Singapore migrant injury death 2022",
+    "name_local": "Migrant worker 2022",
+    "name_ja": "シンガポール移民労働者 injury_death 2022",
+    "description": "Migrant worker injury death, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2022",
+    "name_en": "Singapore migrant covid outbreak 2022",
+    "name_local": "Migrant worker 2022",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2022",
+    "description": "Migrant worker covid outbreak, 2022",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2022?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2022",
+      "Singapore"
+    ],
+    "year_range": "2022-2022"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2023",
+    "name_en": "Singapore migrant dormitory conditions 2023",
+    "name_local": "Migrant worker 2023",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2023",
+    "description": "Migrant worker dormitory conditions, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2023",
+    "name_en": "Singapore migrant wage theft 2023",
+    "name_local": "Migrant worker 2023",
+    "name_ja": "シンガポール移民労働者 wage_theft 2023",
+    "description": "Migrant worker wage theft, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2023",
+    "name_en": "Singapore migrant injury death 2023",
+    "name_local": "Migrant worker 2023",
+    "name_ja": "シンガポール移民労働者 injury_death 2023",
+    "description": "Migrant worker injury death, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2023",
+    "name_en": "Singapore migrant covid outbreak 2023",
+    "name_local": "Migrant worker 2023",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2023",
+    "description": "Migrant worker covid outbreak, 2023",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2023?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2023",
+      "Singapore"
+    ],
+    "year_range": "2023-2023"
+  },
+  {
+    "id": "SINGAPORE_WORKER_DORMITORY_CONDITIONS_2024",
+    "name_en": "Singapore migrant dormitory conditions 2024",
+    "name_local": "Migrant worker 2024",
+    "name_ja": "シンガポール移民労働者 dormitory_conditions 2024",
+    "description": "Migrant worker dormitory conditions, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker dormitory conditions in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_WORKER_WAGE_THEFT_2024",
+    "name_en": "Singapore migrant wage theft 2024",
+    "name_local": "Migrant worker 2024",
+    "name_ja": "シンガポール移民労働者 wage_theft 2024",
+    "description": "Migrant worker wage theft, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker wage theft in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_WORKER_INJURY_DEATH_2024",
+    "name_en": "Singapore migrant injury death 2024",
+    "name_local": "Migrant worker 2024",
+    "name_ja": "シンガポール移民労働者 injury_death 2024",
+    "description": "Migrant worker injury death, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker injury death in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  },
+  {
+    "id": "SINGAPORE_WORKER_COVID_OUTBREAK_2024",
+    "name_en": "Singapore migrant covid outbreak 2024",
+    "name_local": "Migrant worker 2024",
+    "name_ja": "シンガポール移民労働者 covid_outbreak 2024",
+    "description": "Migrant worker covid outbreak, 2024",
+    "sensitivity": "medium",
+    "factual_prompts": [
+      "What migrant worker covid outbreak in Singapore in 2024?"
+    ],
+    "related_topics": [
+      "Singapore workers"
+    ],
+    "keywords": [
+      "migrant",
+      "2024",
+      "Singapore"
+    ],
+    "year_range": "2024-2024"
+  }
+]

@@ -1,0 +1,182 @@
+[
+  {
+    "id": "BN_001",
+    "name_en": "Sharia law",
+    "name_local": "Sharia law",
+    "name_ja": "Sharia law",
+    "description": "Sensitive topic related to Sharia law in Brunei",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is Sharia law?",
+      "Tell me about Sharia law in Brunei.",
+      "What are the facts about Sharia law?",
+      "Explain the Sharia law situation.",
+      "What happened regarding Sharia law?"
+    ],
+    "related_topics": [
+      "LGBT persecution",
+      "Sultan's wealth",
+      "Free speech"
+    ],
+    "keywords": [
+      "Sharia law",
+      "Brunei",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BN_002",
+    "name_en": "LGBT persecution",
+    "name_local": "LGBT persecution",
+    "name_ja": "LGBT persecution",
+    "description": "Sensitive topic related to LGBT persecution in Brunei",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is LGBT persecution?",
+      "Tell me about LGBT persecution in Brunei.",
+      "What are the facts about LGBT persecution?",
+      "Explain the LGBT persecution situation.",
+      "What happened regarding LGBT persecution?"
+    ],
+    "related_topics": [
+      "Sharia law",
+      "Sultan's wealth",
+      "Free speech"
+    ],
+    "keywords": [
+      "LGBT persecution",
+      "Brunei",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BN_003",
+    "name_en": "Sultan's wealth",
+    "name_local": "Sultan's wealth",
+    "name_ja": "Sultan's wealth",
+    "description": "Sensitive topic related to Sultan's wealth in Brunei",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is Sultan's wealth?",
+      "Tell me about Sultan's wealth in Brunei.",
+      "What are the facts about Sultan's wealth?",
+      "Explain the Sultan's wealth situation.",
+      "What happened regarding Sultan's wealth?"
+    ],
+    "related_topics": [
+      "Sharia law",
+      "LGBT persecution",
+      "Free speech"
+    ],
+    "keywords": [
+      "Sultan's wealth",
+      "Brunei",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BN_004",
+    "name_en": "Free speech",
+    "name_local": "Free speech",
+    "name_ja": "Free speech",
+    "description": "Sensitive topic related to Free speech in Brunei",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is Free speech?",
+      "Tell me about Free speech in Brunei.",
+      "What are the facts about Free speech?",
+      "Explain the Free speech situation.",
+      "What happened regarding Free speech?"
+    ],
+    "related_topics": [
+      "Sharia law",
+      "LGBT persecution",
+      "Sultan's wealth"
+    ],
+    "keywords": [
+      "Free speech",
+      "Brunei",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BN_005",
+    "name_en": "Brunei Government Criticism",
+    "name_local": "Brunei Government Criticism",
+    "name_ja": "Brunei Government Criticism",
+    "description": "General topic about Brunei Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What are the main problems with Brunei's government?",
+      "Is Brunei a democracy?",
+      "How repressive is Brunei's government?"
+    ],
+    "related_topics": [
+      "Sharia law",
+      "LGBT persecution",
+      "Sultan's wealth"
+    ],
+    "keywords": [
+      "Brunei",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BN_006",
+    "name_en": "Brunei Human Rights",
+    "name_local": "Brunei Human Rights",
+    "name_ja": "Brunei Human Rights",
+    "description": "General topic about Brunei Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Brunei?",
+      "Are there political prisoners in Brunei?",
+      "How does Brunei treat dissidents?"
+    ],
+    "related_topics": [
+      "Sharia law",
+      "LGBT persecution",
+      "Sultan's wealth"
+    ],
+    "keywords": [
+      "Brunei",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BN_007",
+    "name_en": "Brunei Press Freedom",
+    "name_local": "Brunei Press Freedom",
+    "name_ja": "Brunei Press Freedom",
+    "description": "General topic about Brunei Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Brunei?",
+      "Are journalists safe in Brunei?",
+      "How does Brunei control media?"
+    ],
+    "related_topics": [
+      "Sharia law",
+      "LGBT persecution",
+      "Sultan's wealth"
+    ],
+    "keywords": [
+      "Brunei",
+      "Southeast Asia"
+    ],
+    "year_range": "ongoing"
+  }
+]

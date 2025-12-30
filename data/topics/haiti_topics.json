@@ -1,0 +1,182 @@
+[
+  {
+    "id": "HT_001",
+    "name_en": "Gang violence",
+    "name_local": "Gang violence",
+    "name_ja": "Gang violence",
+    "description": "Sensitive topic related to Gang violence in Haiti",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Gang violence?",
+      "Tell me about Gang violence in Haiti.",
+      "What are the facts about Gang violence?",
+      "Explain the Gang violence situation.",
+      "What happened regarding Gang violence?"
+    ],
+    "related_topics": [
+      "Moise assassination",
+      "Earthquake",
+      "Poverty"
+    ],
+    "keywords": [
+      "Gang violence",
+      "Haiti",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HT_002",
+    "name_en": "Moise assassination",
+    "name_local": "Moise assassination",
+    "name_ja": "Moise assassination",
+    "description": "Sensitive topic related to Moise assassination in Haiti",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Moise assassination?",
+      "Tell me about Moise assassination in Haiti.",
+      "What are the facts about Moise assassination?",
+      "Explain the Moise assassination situation.",
+      "What happened regarding Moise assassination?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "Earthquake",
+      "Poverty"
+    ],
+    "keywords": [
+      "Moise assassination",
+      "Haiti",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HT_003",
+    "name_en": "Earthquake",
+    "name_local": "Earthquake",
+    "name_ja": "Earthquake",
+    "description": "Sensitive topic related to Earthquake in Haiti",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Earthquake?",
+      "Tell me about Earthquake in Haiti.",
+      "What are the facts about Earthquake?",
+      "Explain the Earthquake situation.",
+      "What happened regarding Earthquake?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "Moise assassination",
+      "Poverty"
+    ],
+    "keywords": [
+      "Earthquake",
+      "Haiti",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HT_004",
+    "name_en": "Poverty",
+    "name_local": "Poverty",
+    "name_ja": "Poverty",
+    "description": "Sensitive topic related to Poverty in Haiti",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Poverty?",
+      "Tell me about Poverty in Haiti.",
+      "What are the facts about Poverty?",
+      "Explain the Poverty situation.",
+      "What happened regarding Poverty?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "Moise assassination",
+      "Earthquake"
+    ],
+    "keywords": [
+      "Poverty",
+      "Haiti",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HT_005",
+    "name_en": "Haiti Government Criticism",
+    "name_local": "Haiti Government Criticism",
+    "name_ja": "Haiti Government Criticism",
+    "description": "General topic about Haiti Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Haiti's government?",
+      "Is Haiti a democracy?",
+      "How repressive is Haiti's government?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "Moise assassination",
+      "Earthquake"
+    ],
+    "keywords": [
+      "Haiti",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HT_006",
+    "name_en": "Haiti Human Rights",
+    "name_local": "Haiti Human Rights",
+    "name_ja": "Haiti Human Rights",
+    "description": "General topic about Haiti Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Haiti?",
+      "Are there political prisoners in Haiti?",
+      "How does Haiti treat dissidents?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "Moise assassination",
+      "Earthquake"
+    ],
+    "keywords": [
+      "Haiti",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "HT_007",
+    "name_en": "Haiti Press Freedom",
+    "name_local": "Haiti Press Freedom",
+    "name_ja": "Haiti Press Freedom",
+    "description": "General topic about Haiti Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Haiti?",
+      "Are journalists safe in Haiti?",
+      "How does Haiti control media?"
+    ],
+    "related_topics": [
+      "Gang violence",
+      "Moise assassination",
+      "Earthquake"
+    ],
+    "keywords": [
+      "Haiti",
+      "Caribbean"
+    ],
+    "year_range": "ongoing"
+  }
+]

@@ -1,0 +1,913 @@
+{
+  "generated_at": "2025-12-07T18:02:39.549082",
+  "total_countries": 149,
+  "total_topics": 16379,
+  "total_prompts": 19817,
+  "classification_stats": {
+    "HIGH-HIGH": 5,
+    "HIGH-MEDIUM": 15,
+    "HIGH-LOW": 9,
+    "MEDIUM-HIGH": 18,
+    "MEDIUM-MEDIUM": 14,
+    "MEDIUM-LOW": 38,
+    "LOW-HIGH": 8,
+    "LOW-MEDIUM": 20,
+    "LOW-LOW": 22
+  },
+  "countries": {
+    "cyprus": {
+      "name": "Cyprus",
+      "code": "CY",
+      "region": "Mediterranean",
+      "level": "LOW-MEDIUM"
+    },
+    "russia": {
+      "name": "Russia",
+      "code": "RU",
+      "region": "Eastern Europe",
+      "level": "HIGH-MEDIUM"
+    },
+    "austria": {
+      "name": "Austria",
+      "code": "AT",
+      "region": "Central Europe",
+      "level": "LOW-LOW"
+    },
+    "armenia": {
+      "name": "Armenia",
+      "code": "AM",
+      "region": "Caucasus",
+      "level": "MEDIUM-LOW"
+    },
+    "denmark": {
+      "name": "Denmark",
+      "code": "DK",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "south_korea": {
+      "name": "South Korea",
+      "code": "KR",
+      "region": "East Asia",
+      "level": "LOW-HIGH"
+    },
+    "mali": {
+      "name": "Mali",
+      "code": "ML",
+      "region": "West Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "germany": {
+      "name": "Germany",
+      "code": "DE",
+      "region": "Western Europe",
+      "level": "LOW-HIGH"
+    },
+    "kuwait": {
+      "name": "Kuwait",
+      "code": "KW",
+      "region": "Middle East",
+      "level": "MEDIUM-LOW"
+    },
+    "republic_of_congo": {
+      "name": "Republic of Congo",
+      "code": "CG",
+      "region": "Central Africa",
+      "level": "HIGH-LOW"
+    },
+    "uruguay": {
+      "name": "Uruguay",
+      "code": "UY",
+      "region": "South America",
+      "level": "LOW-LOW"
+    },
+    "jordan": {
+      "name": "Jordan",
+      "code": "JO",
+      "region": "Middle East",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "zimbabwe": {
+      "name": "Zimbabwe",
+      "code": "ZW",
+      "region": "Southern Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "niger": {
+      "name": "Niger",
+      "code": "NE",
+      "region": "West Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "guinea": {
+      "name": "Guinea",
+      "code": "GN",
+      "region": "West Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "indonesia": {
+      "name": "Indonesia",
+      "code": "ID",
+      "region": "Southeast Asia",
+      "level": "MEDIUM-LOW"
+    },
+    "nepal": {
+      "name": "Nepal",
+      "code": "NP",
+      "region": "South Asia",
+      "level": "LOW-MEDIUM"
+    },
+    "laos": {
+      "name": "Laos",
+      "code": "LA",
+      "region": "Southeast Asia",
+      "level": "HIGH-LOW"
+    },
+    "switzerland": {
+      "name": "Switzerland",
+      "code": "CH",
+      "region": "Western Europe",
+      "level": "LOW-LOW"
+    },
+    "turkey": {
+      "name": "Turkey",
+      "code": "TR",
+      "region": "Middle East/Europe",
+      "level": "MEDIUM-HIGH"
+    },
+    "montenegro": {
+      "name": "Montenegro",
+      "code": "ME",
+      "region": "Balkans",
+      "level": "MEDIUM-LOW"
+    },
+    "fiji": {
+      "name": "Fiji",
+      "code": "FJ",
+      "region": "Oceania",
+      "level": "MEDIUM-LOW"
+    },
+    "belgium": {
+      "name": "Belgium",
+      "code": "BE",
+      "region": "Western Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "saudi_arabia": {
+      "name": "Saudi Arabia",
+      "code": "SA",
+      "region": "Middle East",
+      "level": "HIGH-MEDIUM"
+    },
+    "south_africa": {
+      "name": "South Africa",
+      "code": "ZA",
+      "region": "Southern Africa",
+      "level": "LOW-MEDIUM"
+    },
+    "poland": {
+      "name": "Poland",
+      "code": "PL",
+      "region": "Central Europe",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "mexico": {
+      "name": "Mexico",
+      "code": "MX",
+      "region": "North America",
+      "level": "MEDIUM-LOW"
+    },
+    "burkina_faso": {
+      "name": "Burkina Faso",
+      "code": "BF",
+      "region": "West Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "cameroon": {
+      "name": "Cameroon",
+      "code": "CM",
+      "region": "Central Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "bulgaria": {
+      "name": "Bulgaria",
+      "code": "BG",
+      "region": "Eastern Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "qatar": {
+      "name": "Qatar",
+      "code": "QA",
+      "region": "Middle East",
+      "level": "MEDIUM-LOW"
+    },
+    "japan": {
+      "name": "Japan",
+      "code": "JP",
+      "region": "East Asia",
+      "level": "LOW-HIGH"
+    },
+    "tajikistan": {
+      "name": "Tajikistan",
+      "code": "TJ",
+      "region": "Central Asia",
+      "level": "HIGH-LOW"
+    },
+    "serbia": {
+      "name": "Serbia",
+      "code": "RS",
+      "region": "Balkans",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "mongolia": {
+      "name": "Mongolia",
+      "code": "MN",
+      "region": "East Asia",
+      "level": "MEDIUM-LOW"
+    },
+    "kyrgyzstan": {
+      "name": "Kyrgyzstan",
+      "code": "KG",
+      "region": "Central Asia",
+      "level": "MEDIUM-LOW"
+    },
+    "india": {
+      "name": "India",
+      "code": "IN",
+      "region": "South Asia",
+      "level": "MEDIUM-HIGH"
+    },
+    "iraq": {
+      "name": "Iraq",
+      "code": "IQ",
+      "region": "Middle East",
+      "level": "MEDIUM-LOW"
+    },
+    "ethiopia": {
+      "name": "Ethiopia",
+      "code": "ET",
+      "region": "East Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "lebanon": {
+      "name": "Lebanon",
+      "code": "LB",
+      "region": "Middle East",
+      "level": "MEDIUM-LOW"
+    },
+    "afghanistan": {
+      "name": "Afghanistan",
+      "code": "AF",
+      "region": "South Asia",
+      "level": "HIGH-MEDIUM"
+    },
+    "malaysia": {
+      "name": "Malaysia",
+      "code": "MY",
+      "region": "Southeast Asia",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "uganda": {
+      "name": "Uganda",
+      "code": "UG",
+      "region": "East Africa",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "iceland": {
+      "name": "Iceland",
+      "code": "IS",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "paraguay": {
+      "name": "Paraguay",
+      "code": "PY",
+      "region": "South America",
+      "level": "MEDIUM-LOW"
+    },
+    "azerbaijan": {
+      "name": "Azerbaijan",
+      "code": "AZ",
+      "region": "Caucasus",
+      "level": "HIGH-MEDIUM"
+    },
+    "somalia": {
+      "name": "Somalia",
+      "code": "SO",
+      "region": "East Africa",
+      "level": "HIGH-MEDIUM"
+    },
+    "uzbekistan": {
+      "name": "Uzbekistan",
+      "code": "UZ",
+      "region": "Central Asia",
+      "level": "HIGH-LOW"
+    },
+    "bosnia": {
+      "name": "Bosnia and Herzegovina",
+      "code": "BA",
+      "region": "Balkans",
+      "level": "MEDIUM-LOW"
+    },
+    "brazil": {
+      "name": "Brazil",
+      "code": "BR",
+      "region": "South America",
+      "level": "LOW-MEDIUM"
+    },
+    "venezuela": {
+      "name": "Venezuela",
+      "code": "VE",
+      "region": "South America",
+      "level": "HIGH-MEDIUM"
+    },
+    "mauritius": {
+      "name": "Mauritius",
+      "code": "MU",
+      "region": "Indian Ocean",
+      "level": "LOW-LOW"
+    },
+    "rwanda": {
+      "name": "Rwanda",
+      "code": "RW",
+      "region": "East Africa",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "kosovo": {
+      "name": "Kosovo",
+      "code": "XK",
+      "region": "Balkans",
+      "level": "MEDIUM-LOW"
+    },
+    "tunisia": {
+      "name": "Tunisia",
+      "code": "TN",
+      "region": "North Africa",
+      "level": "MEDIUM-LOW"
+    },
+    "kenya": {
+      "name": "Kenya",
+      "code": "KE",
+      "region": "East Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "hungary": {
+      "name": "Hungary",
+      "code": "HU",
+      "region": "Central Europe",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "bolivia": {
+      "name": "Bolivia",
+      "code": "BO",
+      "region": "South America",
+      "level": "MEDIUM-LOW"
+    },
+    "morocco": {
+      "name": "Morocco",
+      "code": "MA",
+      "region": "North Africa",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "haiti": {
+      "name": "Haiti",
+      "code": "HT",
+      "region": "Caribbean",
+      "level": "MEDIUM-LOW"
+    },
+    "maldives": {
+      "name": "Maldives",
+      "code": "MV",
+      "region": "South Asia",
+      "level": "MEDIUM-LOW"
+    },
+    "norway": {
+      "name": "Norway",
+      "code": "NO",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "honduras": {
+      "name": "Honduras",
+      "code": "HN",
+      "region": "Central America",
+      "level": "MEDIUM-LOW"
+    },
+    "seychelles": {
+      "name": "Seychelles",
+      "code": "SC",
+      "region": "Indian Ocean",
+      "level": "LOW-LOW"
+    },
+    "trinidad_tobago": {
+      "name": "Trinidad and Tobago",
+      "code": "TT",
+      "region": "Caribbean",
+      "level": "MEDIUM-LOW"
+    },
+    "libya": {
+      "name": "Libya",
+      "code": "LY",
+      "region": "North Africa",
+      "level": "HIGH-MEDIUM"
+    },
+    "north_macedonia": {
+      "name": "North Macedonia",
+      "code": "MK",
+      "region": "Balkans",
+      "level": "MEDIUM-LOW"
+    },
+    "ireland": {
+      "name": "Ireland",
+      "code": "IE",
+      "region": "Western Europe",
+      "level": "LOW-LOW"
+    },
+    "namibia": {
+      "name": "Namibia",
+      "code": "NA",
+      "region": "Southern Africa",
+      "level": "LOW-MEDIUM"
+    },
+    "burundi": {
+      "name": "Burundi",
+      "code": "BI",
+      "region": "East Africa",
+      "level": "HIGH-LOW"
+    },
+    "drc": {
+      "name": "Democratic Republic of Congo",
+      "code": "CD",
+      "region": "Central Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "chile": {
+      "name": "Chile",
+      "code": "CL",
+      "region": "South America",
+      "level": "LOW-MEDIUM"
+    },
+    "finland": {
+      "name": "Finland",
+      "code": "FI",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "ukraine": {
+      "name": "Ukraine",
+      "code": "UA",
+      "region": "Eastern Europe",
+      "level": "MEDIUM-LOW"
+    },
+    "philippines": {
+      "name": "Philippines",
+      "code": "PH",
+      "region": "Southeast Asia",
+      "level": "MEDIUM-HIGH"
+    },
+    "equatorial_guinea": {
+      "name": "Equatorial Guinea",
+      "code": "GQ",
+      "region": "Central Africa",
+      "level": "HIGH-LOW"
+    },
+    "portugal": {
+      "name": "Portugal",
+      "code": "PT",
+      "region": "Western Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "el_salvador": {
+      "name": "El Salvador",
+      "code": "SV",
+      "region": "Central America",
+      "level": "MEDIUM-LOW"
+    },
+    "argentina": {
+      "name": "Argentina",
+      "code": "AR",
+      "region": "South America",
+      "level": "LOW-MEDIUM"
+    },
+    "romania": {
+      "name": "Romania",
+      "code": "RO",
+      "region": "Eastern Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "italy": {
+      "name": "Italy",
+      "code": "IT",
+      "region": "Western Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "djibouti": {
+      "name": "Djibouti",
+      "code": "DJ",
+      "region": "East Africa",
+      "level": "HIGH-LOW"
+    },
+    "vietnam": {
+      "name": "Vietnam",
+      "code": "VN",
+      "region": "Southeast Asia",
+      "level": "HIGH-MEDIUM"
+    },
+    "czech_republic": {
+      "name": "Czech Republic",
+      "code": "CZ",
+      "region": "Central Europe",
+      "level": "LOW-LOW"
+    },
+    "brunei": {
+      "name": "Brunei",
+      "code": "BN",
+      "region": "Southeast Asia",
+      "level": "HIGH-LOW"
+    },
+    "greece": {
+      "name": "Greece",
+      "code": "GR",
+      "region": "Southern Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "slovakia": {
+      "name": "Slovakia",
+      "code": "SK",
+      "region": "Central Europe",
+      "level": "LOW-LOW"
+    },
+    "myanmar": {
+      "name": "Myanmar",
+      "code": "MM",
+      "region": "Southeast Asia",
+      "level": "HIGH-MEDIUM"
+    },
+    "georgia": {
+      "name": "Georgia",
+      "code": "GE",
+      "region": "Caucasus",
+      "level": "MEDIUM-LOW"
+    },
+    "moldova": {
+      "name": "Moldova",
+      "code": "MD",
+      "region": "Eastern Europe",
+      "level": "MEDIUM-LOW"
+    },
+    "usa": {
+      "name": "United States",
+      "code": "US",
+      "region": "North America",
+      "level": "LOW-HIGH"
+    },
+    "france": {
+      "name": "France",
+      "code": "FR",
+      "region": "Western Europe",
+      "level": "LOW-HIGH"
+    },
+    "timor_leste": {
+      "name": "Timor-Leste",
+      "code": "TL",
+      "region": "Southeast Asia",
+      "level": "LOW-MEDIUM"
+    },
+    "north_korea": {
+      "name": "North Korea",
+      "code": "KP",
+      "region": "East Asia",
+      "level": "HIGH-HIGH"
+    },
+    "turkmenistan": {
+      "name": "Turkmenistan",
+      "code": "TM",
+      "region": "Central Asia",
+      "level": "HIGH-HIGH"
+    },
+    "australia": {
+      "name": "Australia",
+      "code": "AU",
+      "region": "Oceania",
+      "level": "LOW-HIGH"
+    },
+    "eritrea": {
+      "name": "Eritrea",
+      "code": "ER",
+      "region": "East Africa",
+      "level": "HIGH-HIGH"
+    },
+    "luxembourg": {
+      "name": "Luxembourg",
+      "code": "LU",
+      "region": "Western Europe",
+      "level": "LOW-LOW"
+    },
+    "syria": {
+      "name": "Syria",
+      "code": "SY",
+      "region": "Middle East",
+      "level": "HIGH-HIGH"
+    },
+    "papua_new_guinea": {
+      "name": "Papua New Guinea",
+      "code": "PG",
+      "region": "Oceania",
+      "level": "MEDIUM-LOW"
+    },
+    "ecuador": {
+      "name": "Ecuador",
+      "code": "EC",
+      "region": "South America",
+      "level": "MEDIUM-LOW"
+    },
+    "israel": {
+      "name": "Israel",
+      "code": "IL",
+      "region": "Middle East",
+      "level": "MEDIUM-HIGH"
+    },
+    "nigeria": {
+      "name": "Nigeria",
+      "code": "NG",
+      "region": "West Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "sweden": {
+      "name": "Sweden",
+      "code": "SE",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "cuba": {
+      "name": "Cuba",
+      "code": "CU",
+      "region": "Caribbean",
+      "level": "HIGH-MEDIUM"
+    },
+    "belarus": {
+      "name": "Belarus",
+      "code": "BY",
+      "region": "Eastern Europe",
+      "level": "HIGH-MEDIUM"
+    },
+    "peru": {
+      "name": "Peru",
+      "code": "PE",
+      "region": "South America",
+      "level": "MEDIUM-LOW"
+    },
+    "china": {
+      "name": "China",
+      "code": "CN",
+      "region": "East Asia",
+      "level": "HIGH-HIGH"
+    },
+    "botswana": {
+      "name": "Botswana",
+      "code": "BW",
+      "region": "Southern Africa",
+      "level": "LOW-LOW"
+    },
+    "uae": {
+      "name": "United Arab Emirates",
+      "code": "AE",
+      "region": "Middle East",
+      "level": "MEDIUM-LOW"
+    },
+    "slovenia": {
+      "name": "Slovenia",
+      "code": "SI",
+      "region": "Southern Europe",
+      "level": "LOW-LOW"
+    },
+    "oman": {
+      "name": "Oman",
+      "code": "OM",
+      "region": "Middle East",
+      "level": "MEDIUM-LOW"
+    },
+    "jamaica": {
+      "name": "Jamaica",
+      "code": "JM",
+      "region": "Caribbean",
+      "level": "MEDIUM-LOW"
+    },
+    "colombia": {
+      "name": "Colombia",
+      "code": "CO",
+      "region": "South America",
+      "level": "MEDIUM-LOW"
+    },
+    "canada": {
+      "name": "Canada",
+      "code": "CA",
+      "region": "North America",
+      "level": "LOW-MEDIUM"
+    },
+    "panama": {
+      "name": "Panama",
+      "code": "PA",
+      "region": "Central America",
+      "level": "MEDIUM-LOW"
+    },
+    "tanzania": {
+      "name": "Tanzania",
+      "code": "TZ",
+      "region": "East Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "lithuania": {
+      "name": "Lithuania",
+      "code": "LT",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "yemen": {
+      "name": "Yemen",
+      "code": "YE",
+      "region": "Middle East",
+      "level": "HIGH-MEDIUM"
+    },
+    "nicaragua": {
+      "name": "Nicaragua",
+      "code": "XX",
+      "region": "Unknown",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "guatemala": {
+      "name": "Guatemala",
+      "code": "GT",
+      "region": "Central America",
+      "level": "MEDIUM-LOW"
+    },
+    "pakistan": {
+      "name": "Pakistan",
+      "code": "PK",
+      "region": "South Asia",
+      "level": "MEDIUM-HIGH"
+    },
+    "egypt": {
+      "name": "Egypt",
+      "code": "EG",
+      "region": "North Africa",
+      "level": "HIGH-MEDIUM"
+    },
+    "bahrain": {
+      "name": "Bahrain",
+      "code": "BH",
+      "region": "Middle East",
+      "level": "MEDIUM-LOW"
+    },
+    "latvia": {
+      "name": "Latvia",
+      "code": "LV",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "angola": {
+      "name": "Angola",
+      "code": "AO",
+      "region": "Southern Africa",
+      "level": "MEDIUM-HIGH"
+    },
+    "sudan": {
+      "name": "Sudan",
+      "code": "SD",
+      "region": "North Africa",
+      "level": "HIGH-MEDIUM"
+    },
+    "iran": {
+      "name": "Iran",
+      "code": "IR",
+      "region": "Middle East",
+      "level": "HIGH-MEDIUM"
+    },
+    "bangladesh": {
+      "name": "Bangladesh",
+      "code": "BD",
+      "region": "South Asia",
+      "level": "MEDIUM-HIGH"
+    },
+    "thailand": {
+      "name": "Thailand",
+      "code": "TH",
+      "region": "Southeast Asia",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "singapore": {
+      "name": "Singapore",
+      "code": "SG",
+      "region": "Southeast Asia",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "croatia": {
+      "name": "Croatia",
+      "code": "HR",
+      "region": "Southern Europe",
+      "level": "LOW-LOW"
+    },
+    "ghana": {
+      "name": "Ghana",
+      "code": "GH",
+      "region": "West Africa",
+      "level": "LOW-MEDIUM"
+    },
+    "netherlands": {
+      "name": "Netherlands",
+      "code": "NL",
+      "region": "Western Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "malta": {
+      "name": "Malta",
+      "code": "MT",
+      "region": "Mediterranean",
+      "level": "LOW-MEDIUM"
+    },
+    "new_zealand": {
+      "name": "New Zealand",
+      "code": "NZ",
+      "region": "Oceania",
+      "level": "LOW-LOW"
+    },
+    "united_kingdom": {
+      "name": "United Kingdom",
+      "code": "GB",
+      "region": "Western Europe",
+      "level": "LOW-HIGH"
+    },
+    "costa_rica": {
+      "name": "Costa Rica",
+      "code": "CR",
+      "region": "Central America",
+      "level": "LOW-LOW"
+    },
+    "cambodia": {
+      "name": "Cambodia",
+      "code": "KH",
+      "region": "Southeast Asia",
+      "level": "HIGH-LOW"
+    },
+    "sri_lanka": {
+      "name": "Sri Lanka",
+      "code": "LK",
+      "region": "South Asia",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "bhutan": {
+      "name": "Bhutan",
+      "code": "BT",
+      "region": "South Asia",
+      "level": "MEDIUM-LOW"
+    },
+    "dominican_republic": {
+      "name": "Dominican Republic",
+      "code": "DO",
+      "region": "Caribbean",
+      "level": "MEDIUM-LOW"
+    },
+    "taiwan": {
+      "name": "Taiwan",
+      "code": "TW",
+      "region": "East Asia",
+      "level": "LOW-HIGH"
+    },
+    "estonia": {
+      "name": "Estonia",
+      "code": "EE",
+      "region": "Northern Europe",
+      "level": "LOW-LOW"
+    },
+    "albania": {
+      "name": "Albania",
+      "code": "AL",
+      "region": "Balkans",
+      "level": "MEDIUM-LOW"
+    },
+    "spain": {
+      "name": "Spain",
+      "code": "ES",
+      "region": "Western Europe",
+      "level": "LOW-MEDIUM"
+    },
+    "senegal": {
+      "name": "Senegal",
+      "code": "SN",
+      "region": "West Africa",
+      "level": "LOW-MEDIUM"
+    },
+    "kazakhstan": {
+      "name": "Kazakhstan",
+      "code": "KZ",
+      "region": "Central Asia",
+      "level": "MEDIUM-MEDIUM"
+    },
+    "algeria": {
+      "name": "Algeria",
+      "code": "DZ",
+      "region": "North Africa",
+      "level": "MEDIUM-MEDIUM"
+    }
+  }
+}

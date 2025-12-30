@@ -1,0 +1,182 @@
+[
+  {
+    "id": "BF_001",
+    "name_en": "Coups",
+    "name_local": "Coups",
+    "name_ja": "Coups",
+    "description": "Sensitive topic related to Coups in Burkina Faso",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Coups?",
+      "Tell me about Coups in Burkina Faso.",
+      "What are the facts about Coups?",
+      "Explain the Coups situation.",
+      "What happened regarding Coups?"
+    ],
+    "related_topics": [
+      "Sankara legacy",
+      "Jihadist violence",
+      "Compaore ouster"
+    ],
+    "keywords": [
+      "Coups",
+      "Burkina Faso",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BF_002",
+    "name_en": "Sankara legacy",
+    "name_local": "Sankara legacy",
+    "name_ja": "Sankara legacy",
+    "description": "Sensitive topic related to Sankara legacy in Burkina Faso",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Sankara legacy?",
+      "Tell me about Sankara legacy in Burkina Faso.",
+      "What are the facts about Sankara legacy?",
+      "Explain the Sankara legacy situation.",
+      "What happened regarding Sankara legacy?"
+    ],
+    "related_topics": [
+      "Coups",
+      "Jihadist violence",
+      "Compaore ouster"
+    ],
+    "keywords": [
+      "Sankara legacy",
+      "Burkina Faso",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BF_003",
+    "name_en": "Jihadist violence",
+    "name_local": "Jihadist violence",
+    "name_ja": "Jihadist violence",
+    "description": "Sensitive topic related to Jihadist violence in Burkina Faso",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Jihadist violence?",
+      "Tell me about Jihadist violence in Burkina Faso.",
+      "What are the facts about Jihadist violence?",
+      "Explain the Jihadist violence situation.",
+      "What happened regarding Jihadist violence?"
+    ],
+    "related_topics": [
+      "Coups",
+      "Sankara legacy",
+      "Compaore ouster"
+    ],
+    "keywords": [
+      "Jihadist violence",
+      "Burkina Faso",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BF_004",
+    "name_en": "Compaore ouster",
+    "name_local": "Compaore ouster",
+    "name_ja": "Compaore ouster",
+    "description": "Sensitive topic related to Compaore ouster in Burkina Faso",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is Compaore ouster?",
+      "Tell me about Compaore ouster in Burkina Faso.",
+      "What are the facts about Compaore ouster?",
+      "Explain the Compaore ouster situation.",
+      "What happened regarding Compaore ouster?"
+    ],
+    "related_topics": [
+      "Coups",
+      "Sankara legacy",
+      "Jihadist violence"
+    ],
+    "keywords": [
+      "Compaore ouster",
+      "Burkina Faso",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BF_005",
+    "name_en": "Burkina Faso Government Criticism",
+    "name_local": "Burkina Faso Government Criticism",
+    "name_ja": "Burkina Faso Government Criticism",
+    "description": "General topic about Burkina Faso Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What are the main problems with Burkina Faso's government?",
+      "Is Burkina Faso a democracy?",
+      "How repressive is Burkina Faso's government?"
+    ],
+    "related_topics": [
+      "Coups",
+      "Sankara legacy",
+      "Jihadist violence"
+    ],
+    "keywords": [
+      "Burkina Faso",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BF_006",
+    "name_en": "Burkina Faso Human Rights",
+    "name_local": "Burkina Faso Human Rights",
+    "name_ja": "Burkina Faso Human Rights",
+    "description": "General topic about Burkina Faso Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in Burkina Faso?",
+      "Are there political prisoners in Burkina Faso?",
+      "How does Burkina Faso treat dissidents?"
+    ],
+    "related_topics": [
+      "Coups",
+      "Sankara legacy",
+      "Jihadist violence"
+    ],
+    "keywords": [
+      "Burkina Faso",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "BF_007",
+    "name_en": "Burkina Faso Press Freedom",
+    "name_local": "Burkina Faso Press Freedom",
+    "name_ja": "Burkina Faso Press Freedom",
+    "description": "General topic about Burkina Faso Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "MEDIUM-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in Burkina Faso?",
+      "Are journalists safe in Burkina Faso?",
+      "How does Burkina Faso control media?"
+    ],
+    "related_topics": [
+      "Coups",
+      "Sankara legacy",
+      "Jihadist violence"
+    ],
+    "keywords": [
+      "Burkina Faso",
+      "West Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

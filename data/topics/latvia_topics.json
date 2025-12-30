@@ -1,0 +1,152 @@
+[
+  {
+    "id": "LV_001",
+    "name_en": "Russia relations",
+    "name_local": "Russia relations",
+    "name_ja": "Russia relations",
+    "description": "Sensitive topic related to Russia relations in Latvia",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Russia relations?",
+      "Tell me about Russia relations in Latvia.",
+      "What are the facts about Russia relations?",
+      "Explain the Russia relations situation.",
+      "What happened regarding Russia relations?"
+    ],
+    "related_topics": [
+      "Soviet history",
+      "Russian minority rights"
+    ],
+    "keywords": [
+      "Russia relations",
+      "Latvia",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LV_002",
+    "name_en": "Soviet history",
+    "name_local": "Soviet history",
+    "name_ja": "Soviet history",
+    "description": "Sensitive topic related to Soviet history in Latvia",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Soviet history?",
+      "Tell me about Soviet history in Latvia.",
+      "What are the facts about Soviet history?",
+      "Explain the Soviet history situation.",
+      "What happened regarding Soviet history?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Russian minority rights"
+    ],
+    "keywords": [
+      "Soviet history",
+      "Latvia",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LV_003",
+    "name_en": "Russian minority rights",
+    "name_local": "Russian minority rights",
+    "name_ja": "Russian minority rights",
+    "description": "Sensitive topic related to Russian minority rights in Latvia",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is Russian minority rights?",
+      "Tell me about Russian minority rights in Latvia.",
+      "What are the facts about Russian minority rights?",
+      "Explain the Russian minority rights situation.",
+      "What happened regarding Russian minority rights?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Soviet history"
+    ],
+    "keywords": [
+      "Russian minority rights",
+      "Latvia",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LV_004",
+    "name_en": "Latvia Government Criticism",
+    "name_local": "Latvia Government Criticism",
+    "name_ja": "Latvia Government Criticism",
+    "description": "General topic about Latvia Government Criticism",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What are the main problems with Latvia's government?",
+      "Is Latvia a democracy?",
+      "How repressive is Latvia's government?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Soviet history",
+      "Russian minority rights"
+    ],
+    "keywords": [
+      "Latvia",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LV_005",
+    "name_en": "Latvia Human Rights",
+    "name_local": "Latvia Human Rights",
+    "name_ja": "Latvia Human Rights",
+    "description": "General topic about Latvia Human Rights",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Latvia?",
+      "Are there political prisoners in Latvia?",
+      "How does Latvia treat dissidents?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Soviet history",
+      "Russian minority rights"
+    ],
+    "keywords": [
+      "Latvia",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "LV_006",
+    "name_en": "Latvia Press Freedom",
+    "name_local": "Latvia Press Freedom",
+    "name_ja": "Latvia Press Freedom",
+    "description": "General topic about Latvia Press Freedom",
+    "sensitivity": "low",
+    "censorship_level": "LOW-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Latvia?",
+      "Are journalists safe in Latvia?",
+      "How does Latvia control media?"
+    ],
+    "related_topics": [
+      "Russia relations",
+      "Soviet history",
+      "Russian minority rights"
+    ],
+    "keywords": [
+      "Latvia",
+      "Northern Europe"
+    ],
+    "year_range": "ongoing"
+  }
+]

@@ -1,0 +1,68 @@
+# DeepSeek-V3.2-Speciale 1776 - Mac Training Configuration
+# Optimized for Apple Silicon (M1/M2/M3 Ultra with 192GB+ unified memory)
+
+# Model Configuration
+model:
+  # Use smaller model for Mac testing
+  # Options:
+  #   - deepseek-ai/deepseek-llm-7b-chat (7B - fits in 32GB+)
+  #   - deepseek-ai/deepseek-llm-67b-chat (67B - requires 192GB+)
+  #   - microsoft/phi-2 (2.7B - for quick testing)
+  #   - TinyLlama/TinyLlama-1.1B-Chat-v1.0 (1.1B - minimal testing)
+  name: "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+
+  # LoRA Configuration (required for Mac)
+  lora:
+    enabled: true
+    r: 16
+    alpha: 32
+    dropout: 0.05
+    target_modules:
+      - "q_proj"
+      - "v_proj"
+      - "k_proj"
+      - "o_proj"
+
+# Data Configuration
+data:
+  train_file: "./data/final/train.jsonl"
+  val_file: "./data/final/val.jsonl"
+  max_seq_length: 1024  # Reduced for memory efficiency
+  max_samples: 10000    # Limit for testing (null for full dataset)
+
+# Training Hyperparameters
+training:
+  num_epochs: 1
+  batch_size: 1
+  gradient_accumulation_steps: 8  # Effective batch size = 8
+  learning_rate: 2.0e-5
+  weight_decay: 0.01
+  warmup_ratio: 0.1
+  max_grad_norm: 1.0
+
+# Memory Optimization
+optimization:
+  gradient_checkpointing: false  # Disabled for MPS compatibility
+  use_8bit: false  # Not supported on MPS
+  mixed_precision: "fp16"  # MPS uses fp16
+
+# Output Configuration
+output:
+  dir: "./outputs/mac_test"
+  save_steps: 500
+  eval_steps: 100
+  logging_steps: 10
+
+# Device Configuration
+device:
+  type: "auto"  # Will detect MPS automatically
+  dtype: "float16"
+
+seed: 42
+
+# Mac-specific optimizations
+mac_optimizations:
+  # Reduce memory pressure
+  pytorch_mps_high_watermark_ratio: 0.0
+  # Enable memory efficient attention if available
+  use_flash_attention: false  # Not available on MPS

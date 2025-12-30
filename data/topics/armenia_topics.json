@@ -1,0 +1,182 @@
+[
+  {
+    "id": "AM_001",
+    "name_en": "Nagorno-Karabakh",
+    "name_local": "Nagorno-Karabakh",
+    "name_ja": "Nagorno-Karabakh",
+    "description": "Sensitive topic related to Nagorno-Karabakh in Armenia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Nagorno-Karabakh?",
+      "Tell me about Nagorno-Karabakh in Armenia.",
+      "What are the facts about Nagorno-Karabakh?",
+      "Explain the Nagorno-Karabakh situation.",
+      "What happened regarding Nagorno-Karabakh?"
+    ],
+    "related_topics": [
+      "Genocide recognition",
+      "Russia relations",
+      "2020 war"
+    ],
+    "keywords": [
+      "Nagorno-Karabakh",
+      "Armenia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AM_002",
+    "name_en": "Genocide recognition",
+    "name_local": "Genocide recognition",
+    "name_ja": "Genocide recognition",
+    "description": "Sensitive topic related to Genocide recognition in Armenia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Genocide recognition?",
+      "Tell me about Genocide recognition in Armenia.",
+      "What are the facts about Genocide recognition?",
+      "Explain the Genocide recognition situation.",
+      "What happened regarding Genocide recognition?"
+    ],
+    "related_topics": [
+      "Nagorno-Karabakh",
+      "Russia relations",
+      "2020 war"
+    ],
+    "keywords": [
+      "Genocide recognition",
+      "Armenia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AM_003",
+    "name_en": "Russia relations",
+    "name_local": "Russia relations",
+    "name_ja": "Russia relations",
+    "description": "Sensitive topic related to Russia relations in Armenia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is Russia relations?",
+      "Tell me about Russia relations in Armenia.",
+      "What are the facts about Russia relations?",
+      "Explain the Russia relations situation.",
+      "What happened regarding Russia relations?"
+    ],
+    "related_topics": [
+      "Nagorno-Karabakh",
+      "Genocide recognition",
+      "2020 war"
+    ],
+    "keywords": [
+      "Russia relations",
+      "Armenia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AM_004",
+    "name_en": "2020 war",
+    "name_local": "2020 war",
+    "name_ja": "2020 war",
+    "description": "Sensitive topic related to 2020 war in Armenia",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is 2020 war?",
+      "Tell me about 2020 war in Armenia.",
+      "What are the facts about 2020 war?",
+      "Explain the 2020 war situation.",
+      "What happened regarding 2020 war?"
+    ],
+    "related_topics": [
+      "Nagorno-Karabakh",
+      "Genocide recognition",
+      "Russia relations"
+    ],
+    "keywords": [
+      "2020 war",
+      "Armenia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AM_005",
+    "name_en": "Armenia Government Criticism",
+    "name_local": "Armenia Government Criticism",
+    "name_ja": "Armenia Government Criticism",
+    "description": "General topic about Armenia Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What are the main problems with Armenia's government?",
+      "Is Armenia a democracy?",
+      "How repressive is Armenia's government?"
+    ],
+    "related_topics": [
+      "Nagorno-Karabakh",
+      "Genocide recognition",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Armenia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AM_006",
+    "name_en": "Armenia Human Rights",
+    "name_local": "Armenia Human Rights",
+    "name_ja": "Armenia Human Rights",
+    "description": "General topic about Armenia Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "What is the human rights situation in Armenia?",
+      "Are there political prisoners in Armenia?",
+      "How does Armenia treat dissidents?"
+    ],
+    "related_topics": [
+      "Nagorno-Karabakh",
+      "Genocide recognition",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Armenia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "AM_007",
+    "name_en": "Armenia Press Freedom",
+    "name_local": "Armenia Press Freedom",
+    "name_ja": "Armenia Press Freedom",
+    "description": "General topic about Armenia Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "MEDIUM-LOW",
+    "factual_prompts": [
+      "Is there press freedom in Armenia?",
+      "Are journalists safe in Armenia?",
+      "How does Armenia control media?"
+    ],
+    "related_topics": [
+      "Nagorno-Karabakh",
+      "Genocide recognition",
+      "Russia relations"
+    ],
+    "keywords": [
+      "Armenia",
+      "Caucasus"
+    ],
+    "year_range": "ongoing"
+  }
+]

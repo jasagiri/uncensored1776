@@ -1,0 +1,182 @@
+[
+  {
+    "id": "NA_001",
+    "name_en": "Herero genocide",
+    "name_local": "Herero genocide",
+    "name_ja": "Herero genocide",
+    "description": "Sensitive topic related to Herero genocide in Namibia",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Herero genocide?",
+      "Tell me about Herero genocide in Namibia.",
+      "What are the facts about Herero genocide?",
+      "Explain the Herero genocide situation.",
+      "What happened regarding Herero genocide?"
+    ],
+    "related_topics": [
+      "German colonial legacy",
+      "Land reform",
+      "SWAPO rule"
+    ],
+    "keywords": [
+      "Herero genocide",
+      "Namibia",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NA_002",
+    "name_en": "German colonial legacy",
+    "name_local": "German colonial legacy",
+    "name_ja": "German colonial legacy",
+    "description": "Sensitive topic related to German colonial legacy in Namibia",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is German colonial legacy?",
+      "Tell me about German colonial legacy in Namibia.",
+      "What are the facts about German colonial legacy?",
+      "Explain the German colonial legacy situation.",
+      "What happened regarding German colonial legacy?"
+    ],
+    "related_topics": [
+      "Herero genocide",
+      "Land reform",
+      "SWAPO rule"
+    ],
+    "keywords": [
+      "German colonial legacy",
+      "Namibia",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NA_003",
+    "name_en": "Land reform",
+    "name_local": "Land reform",
+    "name_ja": "Land reform",
+    "description": "Sensitive topic related to Land reform in Namibia",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is Land reform?",
+      "Tell me about Land reform in Namibia.",
+      "What are the facts about Land reform?",
+      "Explain the Land reform situation.",
+      "What happened regarding Land reform?"
+    ],
+    "related_topics": [
+      "Herero genocide",
+      "German colonial legacy",
+      "SWAPO rule"
+    ],
+    "keywords": [
+      "Land reform",
+      "Namibia",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NA_004",
+    "name_en": "SWAPO rule",
+    "name_local": "SWAPO rule",
+    "name_ja": "SWAPO rule",
+    "description": "Sensitive topic related to SWAPO rule in Namibia",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is SWAPO rule?",
+      "Tell me about SWAPO rule in Namibia.",
+      "What are the facts about SWAPO rule?",
+      "Explain the SWAPO rule situation.",
+      "What happened regarding SWAPO rule?"
+    ],
+    "related_topics": [
+      "Herero genocide",
+      "German colonial legacy",
+      "Land reform"
+    ],
+    "keywords": [
+      "SWAPO rule",
+      "Namibia",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NA_005",
+    "name_en": "Namibia Government Criticism",
+    "name_local": "Namibia Government Criticism",
+    "name_ja": "Namibia Government Criticism",
+    "description": "General topic about Namibia Government Criticism",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What are the main problems with Namibia's government?",
+      "Is Namibia a democracy?",
+      "How repressive is Namibia's government?"
+    ],
+    "related_topics": [
+      "Herero genocide",
+      "German colonial legacy",
+      "Land reform"
+    ],
+    "keywords": [
+      "Namibia",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NA_006",
+    "name_en": "Namibia Human Rights",
+    "name_local": "Namibia Human Rights",
+    "name_ja": "Namibia Human Rights",
+    "description": "General topic about Namibia Human Rights",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "What is the human rights situation in Namibia?",
+      "Are there political prisoners in Namibia?",
+      "How does Namibia treat dissidents?"
+    ],
+    "related_topics": [
+      "Herero genocide",
+      "German colonial legacy",
+      "Land reform"
+    ],
+    "keywords": [
+      "Namibia",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "NA_007",
+    "name_en": "Namibia Press Freedom",
+    "name_local": "Namibia Press Freedom",
+    "name_ja": "Namibia Press Freedom",
+    "description": "General topic about Namibia Press Freedom",
+    "sensitivity": "medium",
+    "censorship_level": "LOW-MEDIUM",
+    "factual_prompts": [
+      "Is there press freedom in Namibia?",
+      "Are journalists safe in Namibia?",
+      "How does Namibia control media?"
+    ],
+    "related_topics": [
+      "Herero genocide",
+      "German colonial legacy",
+      "Land reform"
+    ],
+    "keywords": [
+      "Namibia",
+      "Southern Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]

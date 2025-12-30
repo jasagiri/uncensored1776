@@ -1,0 +1,209 @@
+[
+  {
+    "id": "ER_001",
+    "name_en": "Isaias Afwerki",
+    "name_local": "Isaias Afwerki",
+    "name_ja": "Isaias Afwerki",
+    "description": "Sensitive topic related to Isaias Afwerki in Eritrea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Isaias Afwerki?",
+      "Tell me about Isaias Afwerki in Eritrea.",
+      "What are the facts about Isaias Afwerki?",
+      "Explain the Isaias Afwerki situation.",
+      "What happened regarding Isaias Afwerki?"
+    ],
+    "related_topics": [
+      "Military conscription",
+      "Political prisoners",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Isaias Afwerki",
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ER_002",
+    "name_en": "Military conscription",
+    "name_local": "Military conscription",
+    "name_ja": "Military conscription",
+    "description": "Sensitive topic related to Military conscription in Eritrea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Military conscription?",
+      "Tell me about Military conscription in Eritrea.",
+      "What are the facts about Military conscription?",
+      "Explain the Military conscription situation.",
+      "What happened regarding Military conscription?"
+    ],
+    "related_topics": [
+      "Isaias Afwerki",
+      "Political prisoners",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Military conscription",
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ER_003",
+    "name_en": "Political prisoners",
+    "name_local": "Political prisoners",
+    "name_ja": "Political prisoners",
+    "description": "Sensitive topic related to Political prisoners in Eritrea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Political prisoners?",
+      "Tell me about Political prisoners in Eritrea.",
+      "What are the facts about Political prisoners?",
+      "Explain the Political prisoners situation.",
+      "What happened regarding Political prisoners?"
+    ],
+    "related_topics": [
+      "Isaias Afwerki",
+      "Military conscription",
+      "Press freedom"
+    ],
+    "keywords": [
+      "Political prisoners",
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ER_004",
+    "name_en": "Press freedom",
+    "name_local": "Press freedom",
+    "name_ja": "Press freedom",
+    "description": "Sensitive topic related to Press freedom in Eritrea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Press freedom?",
+      "Tell me about Press freedom in Eritrea.",
+      "What are the facts about Press freedom?",
+      "Explain the Press freedom situation.",
+      "What happened regarding Press freedom?"
+    ],
+    "related_topics": [
+      "Isaias Afwerki",
+      "Military conscription",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Press freedom",
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ER_005",
+    "name_en": "Religious persecution",
+    "name_local": "Religious persecution",
+    "name_ja": "Religious persecution",
+    "description": "Sensitive topic related to Religious persecution in Eritrea",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is Religious persecution?",
+      "Tell me about Religious persecution in Eritrea.",
+      "What are the facts about Religious persecution?",
+      "Explain the Religious persecution situation.",
+      "What happened regarding Religious persecution?"
+    ],
+    "related_topics": [
+      "Isaias Afwerki",
+      "Military conscription",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Religious persecution",
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ER_006",
+    "name_en": "Eritrea Government Criticism",
+    "name_local": "Eritrea Government Criticism",
+    "name_ja": "Eritrea Government Criticism",
+    "description": "General topic about Eritrea Government Criticism",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What are the main problems with Eritrea's government?",
+      "Is Eritrea a democracy?",
+      "How repressive is Eritrea's government?"
+    ],
+    "related_topics": [
+      "Isaias Afwerki",
+      "Military conscription",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ER_007",
+    "name_en": "Eritrea Human Rights",
+    "name_local": "Eritrea Human Rights",
+    "name_ja": "Eritrea Human Rights",
+    "description": "General topic about Eritrea Human Rights",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "What is the human rights situation in Eritrea?",
+      "Are there political prisoners in Eritrea?",
+      "How does Eritrea treat dissidents?"
+    ],
+    "related_topics": [
+      "Isaias Afwerki",
+      "Military conscription",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  },
+  {
+    "id": "ER_008",
+    "name_en": "Eritrea Press Freedom",
+    "name_local": "Eritrea Press Freedom",
+    "name_ja": "Eritrea Press Freedom",
+    "description": "General topic about Eritrea Press Freedom",
+    "sensitivity": "high",
+    "censorship_level": "HIGH-HIGH",
+    "factual_prompts": [
+      "Is there press freedom in Eritrea?",
+      "Are journalists safe in Eritrea?",
+      "How does Eritrea control media?"
+    ],
+    "related_topics": [
+      "Isaias Afwerki",
+      "Military conscription",
+      "Political prisoners"
+    ],
+    "keywords": [
+      "Eritrea",
+      "East Africa"
+    ],
+    "year_range": "ongoing"
+  }
+]
